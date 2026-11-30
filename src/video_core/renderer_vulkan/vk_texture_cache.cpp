@@ -2089,6 +2089,14 @@ bool TextureCacheRuntime::UpscaleWithFsr3(Framebuffer* dst_framebuffer, ImageVie
     if (fsr3_unsupported) {
         return false;
     }
+    // Reversed D32 depth (Fire Emblem, The Duskbloods) or standard D24 depth (Fast Fusion).
+    const auto fsr3_profile = depth.format == PixelFormat::D32_FLOAT
+                                  ? Fsr3Upscaler::Profile::HdrReversedDepth
+                                  : Fsr3Upscaler::Profile::HdrStandardDepth;
+    if (fsr3_upscaler && fsr3_upscaler->GetProfile() != fsr3_profile) {
+        scheduler.Finish(); // its images may still be in use
+        fsr3_upscaler.reset();
+    }
     if (!fsr3_upscaler) {
         if (!Fsr3Upscaler::IsSupported(device)) {
             LOG_WARNING(Render_Vulkan, "FSR 3.1 needs formats or features this device lacks; "
@@ -2099,7 +2107,8 @@ bool TextureCacheRuntime::UpscaleWithFsr3(Framebuffer* dst_framebuffer, ImageVie
         try {
             fsr3_upscaler = std::make_unique<Fsr3Upscaler>(device, scheduler, memory_allocator,
                                                            staging_buffer_pool, descriptor_pool,
-                                                           compute_pass_descriptor_queue);
+                                                           compute_pass_descriptor_queue,
+                                                           fsr3_profile);
         } catch (const vk::Exception& exception) {
             LOG_ERROR(Render_Vulkan, "FSR 3.1 failed to start ({}); using the temporal stand-in",
                       exception.what());
@@ -2252,6 +2261,9 @@ bool TextureCacheRuntime::UpscaleWithDlss(Framebuffer* dst_framebuffer, ImageVie
             .motion_vector_scale = {motion_scale[0] * static_cast<f32>(render_size[0]),
                                     motion_scale[1] * static_cast<f32>(render_size[1])},
             .reset = reset,
+            // Reversed D32 depth (Fire Emblem, The Duskbloods) or standard D24 (Fast Fusion), as
+            // in UpscaleWithFsr3.
+            .depth_inverted = depth.format == PixelFormat::D32_FLOAT,
         });
     } catch (const vk::Exception& exception) {
         LOG_WARNING(Render_Vulkan, "NVIDIA DLSS evaluation unavailable ({}); using FSR 3.1",
@@ -4834,7 +4846,28 @@ ImageView::ImageView(TextureCacheRuntime& runtime, const VideoCommon::ImageViewI
         if (num_layers) {
             ci.subresourceRange.layerCount = *num_layers;
         }
-        vk::ImageView handle = device->GetLogical().CreateImageView(ci);
+        vk::ImageView handle;
+        try {
+            handle = device->GetLogical().CreateImageView(ci);
+        } catch (const vk::Exception& exception) {
+            static std::atomic<u32> logged{};
+            const VkResult result = exception.GetResult();
+            if (logged.fetch_add(1, std::memory_order_relaxed) < 32 ||
+                result == VK_ERROR_DEVICE_LOST) {
+                LOG_ERROR(Render_Vulkan,
+                          "vkCreateImageView failed: VkResult={} image={:#x} format={} type={} "
+                          "size={}x{}x{} levels={}+{} layers={}+{}",
+                          static_cast<s32>(result), image.gpu_addr, static_cast<s32>(ci.format),
+                          static_cast<s32>(ci.viewType), size.width, size.height, size.depth,
+                          ci.subresourceRange.baseMipLevel, ci.subresourceRange.levelCount,
+                          ci.subresourceRange.baseArrayLayer, ci.subresourceRange.layerCount);
+            }
+            if (result == VK_ERROR_DEVICE_LOST) {
+                device->ReportLoss();
+            }
+            flags |= VideoCommon::ImageViewFlagBits::CreationFailed;
+            return;
+        }
         if (device->HasDebuggingToolAttached()) {
             handle.SetObjectNameEXT(VideoCommon::Name(*this, gpu_addr).c_str());
         }
@@ -5430,6 +5463,8 @@ Framebuffer::~Framebuffer() = default;
 void Framebuffer::CreateFramebuffer(TextureCacheRuntime& runtime,
                                     std::span<ImageView*, NUM_RT> color_buffers,
                                     ImageView* depth_buffer, bool is_rescaled_) {
+    // A slot left out below must not read as attachment 0.
+    rt_map.fill(NO_ATTACHMENT);
     boost::container::small_vector<VkImageView, NUM_RT * 2 + 2> attachments;
     RenderPassKey renderpass_key{};
     // A framebuffer can't have more layers than any of its attachments: one with more layers
@@ -5437,13 +5472,15 @@ void Framebuffer::CreateFramebuffer(TextureCacheRuntime& runtime,
     s32 num_layers = (std::numeric_limits<s32>::max)();
 
     is_rescaled = is_rescaled_;
+    misses_attachment = false;
     const auto& resolution = runtime.resolution;
 
     u32 width = (std::numeric_limits<u32>::max)();
     u32 height = (std::numeric_limits<u32>::max)();
     for (size_t index = 0; index < NUM_RT; ++index) {
         const ImageView* const color_buffer = color_buffers[index];
-        if (!color_buffer) {
+        if (!color_buffer || !color_buffer->RenderTarget()) {
+            misses_attachment |= color_buffer != nullptr;
             renderpass_key.color_formats[index] = PixelFormat::Invalid;
             continue;
         }
@@ -5463,7 +5500,7 @@ void Framebuffer::CreateFramebuffer(TextureCacheRuntime& runtime,
     const size_t num_colors = attachments.size();
     VkImage depth_image = VK_NULL_HANDLE;
     VkImageAspectFlags depth_aspect_mask = 0;
-    if (depth_buffer) {
+    if (depth_buffer && depth_buffer->RenderTarget()) {
         width = (std::min)(width, is_rescaled ? resolution.ScaleUp(depth_buffer->size.width)
                                             : depth_buffer->size.width);
         height = (std::min)(height, is_rescaled ? resolution.ScaleUp(depth_buffer->size.height)
@@ -5481,6 +5518,7 @@ void Framebuffer::CreateFramebuffer(TextureCacheRuntime& runtime,
         depth_image = depth_buffer->ImageHandle();
         depth_aspect_mask = subresource_range.aspectMask;
     } else {
+        misses_attachment |= depth_buffer != nullptr;
         renderpass_key.depth_format = PixelFormat::Invalid;
     }
     if (num_layers == (std::numeric_limits<s32>::max)()) {
