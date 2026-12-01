@@ -14905,6 +14905,10 @@ This is recommended on devices with space constraints.</source>
         <source>Back to mod list</source>
         <translation>返回 mod 列表</translation>
     </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -22076,6 +22080,70 @@ Would you like to manually select a portable folder to use?</source>
         <source>Changes rewrite the archive in place. Close the game first if it is running.</source>
         <translation>更改会原地重写归档。如果游戏正在运行，请先关闭。</translation>
     </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -22146,6 +22214,26 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Local mod actions</source>
         <translation>本地 mod 操作</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
     </message>
 </context>
 <context>
@@ -22747,12 +22835,522 @@ Would you like to manually select a portable folder to use?</source>
         <source>The NUP was created:\n%1\n\nThe original files are untouched; delete them if you no longer need them.</source>
         <translation>已创建 NUP：\n%1\n\n原始文件未被改动；如不再需要可删除。</translation>
     </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
 </context>
 <context>
     <name>QString</name>
     <message>
         <source>Another archive job is running. Pick the icon again when it finishes.</source>
         <translation>另一个归档任务正在运行。完成后请重新选择图标。</translation>
+    </message>
+</context>
+<context>
+    <name>FullscreenHint</name>
+    <message>
+        <source>Building %1 shaders</source>
+        <translation>正在构建 %1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building 1 shader</source>
+        <translation>正在构建 1 个着色器</translation>
+    </message>
+    <message>
+        <source>Open the in-game menu</source>
+        <translation>打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>Leave fullscreen</source>
+        <translation>离开全屏</translation>
+    </message>
+    <message>
+        <source>· leave fullscreen</source>
+        <translation>· 离开全屏</translation>
+    </message>
+</context>
+<context>
+    <name>Hero</name>
+    <message>
+        <source>Play</source>
+        <translation>开始游戏</translation>
+    </message>
+    <message>
+        <source>Add game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Selected game actions</source>
+        <translation>所选游戏操作</translation>
+    </message>
+    <message>
+        <source>Not played yet</source>
+        <translation>尚未游玩</translation>
+    </message>
+    <message>
+        <source>Add your games</source>
+        <translation>添加你的游戏</translation>
+    </message>
+    <message>
+        <source>No games found</source>
+        <translation>未找到游戏</translation>
+    </message>
+    <message>
+        <source>Select a game</source>
+        <translation>选择游戏</translation>
+    </message>
+</context>
+<context>
+    <name>InGameBar</name>
+    <message>
+        <source>Show the bar</source>
+        <translation>显示状态条</translation>
+    </message>
+</context>
+<context>
+    <name>InGameMenu</name>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Launcher</name>
+    <message>
+        <source>Show menu bar\tAlt</source>
+        <translation>显示菜单栏\tAlt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+</context>
+<context>
+    <name>QPixmapCache</name>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+</context>
+<context>
+    <name>ViewButtons</name>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+</context>
+<context>
+    <name>LibraryHeader</name>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（最长优先）</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（最大优先）</translation>
+    </message>
+</context>
+<context>
+    <name>NextendoGameLine</name>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+</context>
+<context>
+    <name>NextendoGameChip</name>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+</context>
+<context>
+    <name>NextendoBar</name>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+</context>
+<context>
+    <name>GetStarted</name>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+</context>
+<context>
+    <name>SettingsColor</name>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+</context>
+<context>
+    <name>Choice</name>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+</context>
+<context>
+    <name>ShaderChip</name>
+    <message>
+        <source>Short stutters are normal while this runs. The next launch precaches them.</source>
+        <translation>运行期间短暂卡顿属正常。下次启动会预编译它们。</translation>
+    </message>
+    <message>
+        <source>Precompile All Shaders for this game</source>
+        <translation>为此游戏预编译所有着色器</translation>
+    </message>
+    <message>
+        <source>Shader settings</source>
+        <translation>着色器设置</translation>
+    </message>
+    <message>
+        <source>Shaders %1</source>
+        <translation>着色器 %1</translation>
+    </message>
+    <message>
+        <source>Building: %1 shaders</source>
+        <translation>正在构建：%1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building: 1 shader</source>
+        <translation>正在构建：1 个着色器</translation>
+    </message>
+    <message>
+        <source>%1, %2 left</source>
+        <translation>%1，剩余 %2</translation>
+    </message>
+</context>
+<context>
+    <name>StoppingOverlay</name>
+    <message>
+        <source>Closing software…</source>
+        <translation>正在关闭软件…</translation>
+    </message>
+</context>
+<context>
+    <name>WindowDragBar</name>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>TopBar</name>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
     </message>
 </context>
 </TS>
