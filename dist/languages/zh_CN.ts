@@ -3012,6 +3012,22 @@ Takes effect after restarting the game.</source>
         <source>Uses your global settings, except %n changes. Presets never overwrite these.</source>
         <translation><numerusform>使用你的全局设置，仅有 %n 处不同。预设不会覆盖它们。</numerusform></translation>
     </message>
+    <message>
+        <source>Scale: %1×</source>
+        <translation>缩放：%1×</translation>
+    </message>
+    <message>
+        <source>Speed unlocked</source>
+        <translation>速度已解锁</translation>
+    </message>
+    <message>
+        <source>Speed %1%</source>
+        <translation>速度 %1%</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -9594,6 +9610,122 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <source>%1 games</source>
         <translation>%1 个游戏</translation>
     </message>
+    <message>
+        <source>Play\tEnter</source>
+        <translation>游玩\tEnter</translation>
+    </message>
+    <message>
+        <source>Play with a custom setup</source>
+        <translation>使用自定义设置游玩</translation>
+    </message>
+    <message>
+        <source>Play with global settings</source>
+        <translation>使用全局设置游玩</translation>
+    </message>
+    <message>
+        <source>Game settings\tCtrl+E</source>
+        <translation>游戏设置\tCtrl+E</translation>
+    </message>
+    <message>
+        <source>Transferable pipeline cache</source>
+        <translation>可传输管线缓存</translation>
+    </message>
+    <message>
+        <source>Remove installed update</source>
+        <translation>移除已安装的更新</translation>
+    </message>
+    <message>
+        <source>Remove all installed DLC</source>
+        <translation>移除所有已安装的 DLC</translation>
+    </message>
+    <message>
+        <source>Archive</source>
+        <translation>归档</translation>
+    </message>
+    <message>
+        <source>Convert to NUP…</source>
+        <translation>转换为 NUP…</translation>
+    </message>
+    <message>
+        <source>Convert to NX…</source>
+        <translation>转换为 NX…</translation>
+    </message>
+    <message>
+        <source>Dump NUP…</source>
+        <translation>转储 NUP…</translation>
+    </message>
+    <message>
+        <source>Edit title and icon…</source>
+        <translation>编辑标题和图标…</translation>
+    </message>
+    <message>
+        <source>Manage NX archive</source>
+        <translation>管理 NX 归档</translation>
+    </message>
+    <message>
+        <source>Add update or DLC…</source>
+        <translation>添加更新或 DLC…</translation>
+    </message>
+    <message>
+        <source>Remove update or DLC…</source>
+        <translation>移除更新或 DLC…</translation>
+    </message>
+    <message>
+        <source>Add to desktop</source>
+        <translation>添加到桌面</translation>
+    </message>
+    <message>
+        <source>Desktop</source>
+        <translation>桌面</translation>
+    </message>
+    <message>
+        <source>Applications menu</source>
+        <translation>应用菜单</translation>
+    </message>
+    <message>
+        <source>Add to favourites\tF</source>
+        <translation>添加到收藏夹\tF</translation>
+    </message>
+    <message>
+        <source>Copy title ID</source>
+        <translation>复制标题 ID</translation>
+    </message>
+    <message>
+        <source>Dump and verify</source>
+        <translation>转储并校验</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>Set play time</source>
+        <translation>设置游玩时间</translation>
+    </message>
+    <message>
+        <source>Remove play time</source>
+        <translation>移除游玩时间</translation>
+    </message>
+    <message>
+        <source>Verify integrity</source>
+        <translation>校验完整性</translation>
+    </message>
+    <message>
+        <source>Clear favourites</source>
+        <translation>清除收藏夹</translation>
+    </message>
+    <message>
+        <source>Remove from library\tDel</source>
+        <translation>从库中移除\tDel</translation>
+    </message>
+    <message>
+        <source>Remove data</source>
+        <translation>移除数据</translation>
+    </message>
+    <message>
+        <source>No games in your library yet</source>
+        <translation>游戏库中还没有游戏</translation>
+    </message>
 </context>
 <context>
     <name>GameListItemCompat</name>
@@ -9692,6 +9824,10 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <location filename="../../src/lichii/game/game_list.cpp" line="785"/>
         <source>Double-click to add a new folder to the game list</source>
         <translation>双击添加新的游戏文件夹</translation>
+    </message>
+    <message>
+        <source>No games in your library yet</source>
+        <translation>游戏库中还没有游戏</translation>
     </message>
 </context>
 <context>
@@ -12453,6 +12589,258 @@ Remove and sign out those sign-ins? Keep them if the profiles are in another NAN
         <source>This game may use system files from firmware, and none is installed. Install firmware, or start without it.</source>
         <translation>此游戏可能使用固件中的系统文件，但未安装固件。请安装固件，或不使用固件启动。</translation>
     </message>
+    <message>
+        <source>Install firmware…</source>
+        <translation>安装固件…</translation>
+    </message>
+    <message>
+        <source>Installing %1 of %2</source>
+        <translation>正在安装 %1 / %2</translation>
+    </message>
+    <message>
+        <source>Nothing was installed</source>
+        <translation>未安装任何内容</translation>
+    </message>
+    <message numerus="yes">
+        <source>Installed %n file(s)</source>
+        <translation><numerusform>已安装 %n 个文件</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n new</source>
+        <translation><numerusform>新增 %n 个</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n replaced</source>
+        <translation><numerusform>替换 %n 个</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n failed</source>
+        <translation><numerusform>失败 %n 个</numerusform></translation>
+    </message>
+    <message>
+        <source>%1 starts again when this finishes</source>
+        <translation>此操作完成后会重新启动 %1</translation>
+    </message>
+    <message>
+        <source>Returning to the library</source>
+        <translation>正在返回游戏库</translation>
+    </message>
+    <message>
+        <source>Resume conversion</source>
+        <translation>继续转换</translation>
+    </message>
+    <message>
+        <source>An earlier conversion of this game was interrupted. Pick up where it stopped?</source>
+        <translation>此游戏之前的转换被中断。要从停止处继续吗？</translation>
+    </message>
+    <message>
+        <source>Resume</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Base game</source>
+        <translation>基础游戏</translation>
+    </message>
+    <message>
+        <source>ExeFS and RomFS of the dump</source>
+        <translation>转储的 ExeFS 与 RomFS</translation>
+    </message>
+    <message>
+        <source>Update %1</source>
+        <translation>更新 %1</translation>
+    </message>
+    <message>
+        <source>Stored next to the base, kept as dumped</source>
+        <translation>存放在基础游戏旁边，保持转储原样</translation>
+    </message>
+    <message>
+        <source>DLC %1</source>
+        <translation>DLC %1</translation>
+    </message>
+    <message>
+        <source>Add-on content</source>
+        <translation>附加内容</translation>
+    </message>
+    <message>
+        <source>This game cannot be read.</source>
+        <translation>无法读取此游戏。</translation>
+    </message>
+    <message>
+        <source>This game cannot be converted: %1</source>
+        <translation>无法转换此游戏：%1</translation>
+    </message>
+    <message>
+        <source>v%1 · only the files it changes are stored</source>
+        <translation>v%1 · 只存储其更改的文件</translation>
+    </message>
+    <message>
+        <source>DLC</source>
+        <translation>DLC</translation>
+    </message>
+    <message>
+        <source>Step 1 of 2 · Reading the game</source>
+        <translation>第 1 步，共 2 步 · 读取游戏</translation>
+    </message>
+    <message>
+        <source>Step 2 of 2 · Packing the NUP</source>
+        <translation>第 2 步，共 2 步 · 打包 NUP</translation>
+    </message>
+    <message>
+        <source>The NUP was created:\n%1\n\nThe original files are untouched; delete them if you no longer need them.</source>
+        <translation>已创建 NUP：\n%1\n\n原始文件未被改动；如不再需要可删除。</translation>
+    </message>
+    <message>
+        <source>Stop the game before changing its file.</source>
+        <translation>更改游戏文件前请先停止游戏。</translation>
+    </message>
+    <message>
+        <source>Edit title and icon</source>
+        <translation>编辑标题和图标</translation>
+    </message>
+    <message>
+        <source>Saving into the NUP writes a new copy of it next to the old one first: %1 MB is needed and %2 MB is free on its drive.</source>
+        <translation>保存到 NUP 会先在旁边写入一个新副本：需要 %1 MB，所在驱动器剩余 %2 MB。</translation>
+    </message>
+    <message>
+        <source>Saving into the NUP</source>
+        <translation>正在保存到 NUP</translation>
+    </message>
+    <message>
+        <source>Saved into the NUP</source>
+        <translation>已保存到 NUP</translation>
+    </message>
+    <message>
+        <source>The new details were written into the NUP file, so they show on every PC that opens it.</source>
+        <translation>新信息已写入 NUP 文件，所有打开它的 PC 都能看到。</translation>
+    </message>
+    <message>
+        <source>Saving into the NUP failed</source>
+        <translation>保存到 NUP 失败</translation>
+    </message>
+    <message>
+        <source>%1\n\nThe NUP was not changed.</source>
+        <translation>%1\n\nNUP 未被更改。</translation>
+    </message>
+    <message>
+        <source>Another archive job is running. Pick the icon again when it finishes.</source>
+        <translation>另一个归档任务正在运行。完成后请重新选择图标。</translation>
+    </message>
+    <message>
+        <source>This test or development build (%1) has no published release tag. Download a release from GitHub to get updates.</source>
+        <translation>此测试或开发版本（%1）没有已发布的版本标签。请从 GitHub 下载发行版以获取更新。</translation>
+    </message>
+    <message>
+        <source>GitHub is limiting requests from your network right now. Try again later.</source>
+        <translation>GitHub 当前限制了来自你网络的请求。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>GitHub answered with HTTP error %1. Try again later.</source>
+        <translation>GitHub 返回了 HTTP 错误 %1。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Scale: %1×</source>
+        <translation>缩放：%1×</translation>
+    </message>
+    <message>
+        <source>Speed unlocked</source>
+        <translation>速度已解锁</translation>
+    </message>
+    <message>
+        <source>Speed %1%</source>
+        <translation>速度 %1%</translation>
+    </message>
+    <message>
+        <source>%1h %2m played</source>
+        <translation>已游玩 %1 小时 %2 分</translation>
+    </message>
+    <message>
+        <source>%1m played</source>
+        <translation>已游玩 %1 分</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>GPU accuracy: %1</source>
+        <translation>GPU 精度：%1</translation>
+    </message>
+    <message>
+        <source>Console mode: %1</source>
+        <translation>主机模式：%1</translation>
+    </message>
+    <message>
+        <source>Renderer: %1</source>
+        <translation>渲染器：%1</translation>
+    </message>
+    <message>
+        <source>Scaling filter: %1</source>
+        <translation>缩放滤镜：%1</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing: %1</source>
+        <translation>抗锯齿：%1</translation>
+    </message>
+    <message>
+        <source>%1 ×%2</source>
+        <translation>%1 ×%2</translation>
+    </message>
+    <message>
+        <source>%1 Auto</source>
+        <translation>%1 自动</translation>
+    </message>
+    <message>
+        <source>Unavailable</source>
+        <translation>不可用</translation>
+    </message>
+    <message>
+        <source>%1 (idle)</source>
+        <translation>%1（空闲）</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>是</translation>
+    </message>
+    <message>
+        <source>Wayland can cause performance problems. Use X11 for future launches?</source>
+        <translation>Wayland 可能导致性能问题。以后启动改用 X11 吗？</translation>
+    </message>
+    <message>
+        <source>Firmware: %1</source>
+        <translation>固件：%1</translation>
+    </message>
+    <message>
+        <source>Close Lichii?</source>
+        <translation>关闭 Lichii？</translation>
+    </message>
+    <message>
+        <source>The game is still running. Any unsaved progress will be lost.</source>
+        <translation>游戏仍在运行。未保存的进度将会丢失。</translation>
+    </message>
+    <message>
+        <source>Any unsaved progress will be lost.</source>
+        <translation>未保存的进度将会丢失。</translation>
+    </message>
+    <message>
+        <source>Stop the game?</source>
+        <translation>停止游戏？</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Exit anyway?</source>
+        <translation>仍要退出？</translation>
+    </message>
+    <message>
+        <source>The running game asked Lichii not to exit. Any unsaved progress will be lost.</source>
+        <translation>正在运行的游戏要求 Lichii 不要退出。未保存的进度将会丢失。</translation>
+    </message>
+    <message>
+        <source>Exit anyway</source>
+        <translation>仍要退出</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -14456,6 +14844,66 @@ This is recommended on devices with space constraints.</source>
     <message>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n mod(s)</source>
+        <translation><numerusform>%n 个 mod</numerusform></translation>
+    </message>
+    <message>
+        <source>today</source>
+        <translation>今天</translation>
+    </message>
+    <message>
+        <source>yesterday</source>
+        <translation>昨天</translation>
+    </message>
+    <message>
+        <source>by %1 · %2 · updated %3</source>
+        <translation>作者 %1 · %2 · 更新于 %3</translation>
+    </message>
+    <message>
+        <source>by %1 · %2 · %3</source>
+        <translation>作者 %1 · %2 · %3</translation>
+    </message>
+    <message>
+        <source>1 result</source>
+        <translation>1 个结果</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n results</source>
+        <translation><numerusform>%n 个结果</numerusform></translation>
+    </message>
+    <message>
+        <source>View details for %1</source>
+        <translation>查看 %1 的详细信息</translation>
+    </message>
+    <message>
+        <source>Release %1</source>
+        <translation>版本 %1</translation>
+    </message>
+    <message>
+        <source>Enable %1</source>
+        <translation>启用 %1</translation>
+    </message>
+    <message>
+        <source>Enable or disable %1</source>
+        <translation>启用或禁用 %1</translation>
+    </message>
+    <message>
+        <source>Actions for %1</source>
+        <translation>%1 的操作</translation>
+    </message>
+    <message>
+        <source>View details</source>
+        <translation>查看详情</translation>
+    </message>
+    <message numerus="yes">
+        <source>From the Mod Store · %n</source>
+        <translation><numerusform>来自 Mod 商店 · %n</numerusform></translation>
+    </message>
+    <message>
+        <source>Back to mod list</source>
+        <translation>返回 mod 列表</translation>
     </message>
 </context>
 <context>
@@ -18731,6 +19179,90 @@ License: Not declared</source>
         <source>Checking and installing the patch…</source>
         <translation>正在检查并安装补丁…</translation>
     </message>
+    <message>
+        <source>Mod category</source>
+        <translation>Mod 分类</translation>
+    </message>
+    <message>
+        <source>Sort mods</source>
+        <translation>Mod 排序</translation>
+    </message>
+    <message>
+        <source>Turn mods on or off. Changes apply on the next launch.</source>
+        <translation>开关 mod。更改在下次启动时生效。</translation>
+    </message>
+    <message>
+        <source>Target game</source>
+        <translation>目标游戏</translation>
+    </message>
+    <message>
+        <source>Game to install this mod for</source>
+        <translation>为此 mod 安装到的游戏</translation>
+    </message>
+    <message>
+        <source>Release or file</source>
+        <translation>版本或文件</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n mod(s)</source>
+        <translation><numerusform>%n 个 mod</numerusform></translation>
+    </message>
+    <message>
+        <source>today</source>
+        <translation>今天</translation>
+    </message>
+    <message>
+        <source>yesterday</source>
+        <translation>昨天</translation>
+    </message>
+    <message>
+        <source>by %1 · %2 · updated %3</source>
+        <translation>作者 %1 · %2 · 更新于 %3</translation>
+    </message>
+    <message>
+        <source>by %1 · %2 · %3</source>
+        <translation>作者 %1 · %2 · %3</translation>
+    </message>
+    <message>
+        <source>1 result</source>
+        <translation>1 个结果</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n results</source>
+        <translation><numerusform>%n 个结果</numerusform></translation>
+    </message>
+    <message>
+        <source>View details for %1</source>
+        <translation>查看 %1 的详细信息</translation>
+    </message>
+    <message>
+        <source>Release %1</source>
+        <translation>版本 %1</translation>
+    </message>
+    <message>
+        <source>Enable %1</source>
+        <translation>启用 %1</translation>
+    </message>
+    <message>
+        <source>Enable or disable %1</source>
+        <translation>启用或禁用 %1</translation>
+    </message>
+    <message>
+        <source>Actions for %1</source>
+        <translation>%1 的操作</translation>
+    </message>
+    <message>
+        <source>View details</source>
+        <translation>查看详情</translation>
+    </message>
+    <message numerus="yes">
+        <source>From the Mod Store · %n</source>
+        <translation><numerusform>来自 Mod 商店 · %n</numerusform></translation>
+    </message>
+    <message>
+        <source>Back to mod list</source>
+        <translation>返回 mod 列表</translation>
+    </message>
 </context>
 <context>
     <name>ArtworkDialog</name>
@@ -19877,6 +20409,18 @@ Would you like to manually select a portable folder to use?</source>
         <source>Exporting data. This may take a while...</source>
         <translation>正在导出数据。这可能需要一些时间...</translation>
     </message>
+    <message>
+        <source>Mod category</source>
+        <translation>Mod 分类</translation>
+    </message>
+    <message>
+        <source>Sort mods</source>
+        <translation>Mod 排序</translation>
+    </message>
+    <message>
+        <source>Turn mods on or off. Changes apply on the next launch.</source>
+        <translation>开关 mod。更改在下次启动时生效。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -20075,6 +20619,34 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>More for %1</source>
         <translation>%1 的更多内容</translation>
+    </message>
+    <message>
+        <source>Close Mod Store</source>
+        <translation>关闭 Mod 商店</translation>
+    </message>
+    <message>
+        <source>Installed mods</source>
+        <translation>已安装的 mod</translation>
+    </message>
+    <message>
+        <source>Refresh catalog</source>
+        <translation>刷新目录</translation>
+    </message>
+    <message>
+        <source>More Mod Store actions</source>
+        <translation>更多 Mod 商店操作</translation>
+    </message>
+    <message>
+        <source>Installed mods and catalog refresh</source>
+        <translation>已安装的 mod 与目录刷新</translation>
+    </message>
+    <message>
+        <source>Search mods</source>
+        <translation>搜索 mod</translation>
+    </message>
+    <message>
+        <source>Name, author or description</source>
+        <translation>名称、作者或描述</translation>
     </message>
 </context>
 <context>
@@ -20281,6 +20853,26 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Enable effects</source>
         <translation>启用效果</translation>
+    </message>
+    <message>
+        <source>Remove from library\tDel</source>
+        <translation>从库中移除\tDel</translation>
+    </message>
+    <message>
+        <source>Remove data</source>
+        <translation>移除数据</translation>
+    </message>
+    <message>
+        <source>Target game</source>
+        <translation>目标游戏</translation>
+    </message>
+    <message>
+        <source>Game to install this mod for</source>
+        <translation>为此 mod 安装到的游戏</translation>
+    </message>
+    <message>
+        <source>Release or file</source>
+        <translation>版本或文件</translation>
     </message>
 </context>
 <context>
@@ -21780,6 +22372,38 @@ Would you like to manually select a portable folder to use?</source>
         <source>This game plays online through NextRupees. Sign in to Nextendo again in Configure &gt; Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
         <translation>此游戏通过 NextRupees 在线游玩。请在 配置 &gt; 网络 中重新登录 Nextendo 并允许，然后在 Nextendo 应用的 NextRupees 页面开启在线游玩。</translation>
     </message>
+    <message>
+        <source>Nothing was installed</source>
+        <translation>未安装任何内容</translation>
+    </message>
+    <message numerus="yes">
+        <source>Installed %n file(s)</source>
+        <translation><numerusform>已安装 %n 个文件</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n new</source>
+        <translation><numerusform>新增 %n 个</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n replaced</source>
+        <translation><numerusform>替换 %n 个</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n failed</source>
+        <translation><numerusform>失败 %n 个</numerusform></translation>
+    </message>
+    <message>
+        <source>This test or development build (%1) has no published release tag. Download a release from GitHub to get updates.</source>
+        <translation>此测试或开发版本（%1）没有已发布的版本标签。请从 GitHub 下载发行版以获取更新。</translation>
+    </message>
+    <message>
+        <source>GitHub is limiting requests from your network right now. Try again later.</source>
+        <translation>GitHub 当前限制了来自你网络的请求。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>GitHub answered with HTTP error %1. Try again later.</source>
+        <translation>GitHub 返回了 HTTP 错误 %1。请稍后再试。</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -22095,6 +22719,40 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Toggle speed limit</source>
         <translation>切换速度限制</translation>
+    </message>
+</context>
+<context>
+    <name>QApplication</name>
+    <message>
+        <source>This game cannot be converted: %1</source>
+        <translation>无法转换此游戏：%1</translation>
+    </message>
+    <message>
+        <source>v%1 · only the files it changes are stored</source>
+        <translation>v%1 · 只存储其更改的文件</translation>
+    </message>
+    <message>
+        <source>DLC</source>
+        <translation>DLC</translation>
+    </message>
+    <message>
+        <source>Step 1 of 2 · Reading the game</source>
+        <translation>第 1 步，共 2 步 · 读取游戏</translation>
+    </message>
+    <message>
+        <source>Step 2 of 2 · Packing the NUP</source>
+        <translation>第 2 步，共 2 步 · 打包 NUP</translation>
+    </message>
+    <message>
+        <source>The NUP was created:\n%1\n\nThe original files are untouched; delete them if you no longer need them.</source>
+        <translation>已创建 NUP：\n%1\n\n原始文件未被改动；如不再需要可删除。</translation>
+    </message>
+</context>
+<context>
+    <name>QString</name>
+    <message>
+        <source>Another archive job is running. Pick the icon again when it finishes.</source>
+        <translation>另一个归档任务正在运行。完成后请重新选择图标。</translation>
     </message>
 </context>
 </TS>
