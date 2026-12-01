@@ -5470,6 +5470,14 @@ Would you like to delete the old save data?</source>
         <source>Lichii</source>
         <translation>Lichii</translation>
     </message>
+    <message>
+        <source>Reset all settings?</source>
+        <translation>重置所有设置？</translation>
+    </message>
+    <message>
+        <source>This removes your global settings and all per-game overrides. It does not delete your games or saves. A running game must stop first.</source>
+        <translation>这会删除你的全局设置和所有游戏单独覆盖。不会删除游戏或存档。正在运行的游戏需先停止。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureGraphics</name>
@@ -5543,6 +5551,10 @@ Would you like to delete the old save data?</source>
         <location line="+4"/>
         <source> Hz</source>
         <translation> Hz</translation>
+    </message>
+    <message>
+        <source>Resolution: Locked to 1x so turf points and the special gauge count correctly.</source>
+        <translation>分辨率：锁定为 1x，以便正确计算涂地分数和特殊量表。</translation>
     </message>
 </context>
 <context>
@@ -5701,6 +5713,34 @@ Would you like to delete the old save data?</source>
         <location filename="../../src/lichii/configuration/configure_hotkeys.cpp" line="422"/>
         <source>The default key sequence is already assigned to: %1</source>
         <translation>默认的按键序列已分配给: %1</translation>
+    </message>
+    <message>
+        <source>%1 is already assigned to %2. %3 remains unbound.</source>
+        <translation>%1 已分配给 %2。%3 仍未绑定。</translation>
+    </message>
+    <message>
+        <source>%1 is already assigned to %2. %3 still uses %4.</source>
+        <translation>%1 已分配给 %2。%3 仍使用 %4。</translation>
+    </message>
+    <message>
+        <source>Controller binding</source>
+        <translation>手柄绑定</translation>
+    </message>
+    <message>
+        <source>Press a controller chord</source>
+        <translation>按下手柄组合键</translation>
+    </message>
+    <message>
+        <source>Waiting…</source>
+        <translation>等待中…</translation>
+    </message>
+    <message>
+        <source>Lichii restores the prior binding if no input arrives within 2.5 seconds.</source>
+        <translation>如果 2.5 秒内没有输入，Lichii 会恢复原有绑定。</translation>
+    </message>
+    <message>
+        <source>%1 is already assigned to %2. The previous binding was kept.</source>
+        <translation>%1 已分配给 %2。已保留原有绑定。</translation>
     </message>
 </context>
 <context>
@@ -6645,6 +6685,18 @@ To invert the axes, first move your joystick vertically, and then horizontally.<
         <source>Failed to save the input profile &quot;%1&quot;</source>
         <translation>保存输入配置文件 &quot;%1&quot; 失败</translation>
     </message>
+    <message>
+        <source>ONLY WHEN THE GAME SUPPORTS THEM</source>
+        <translation>仅在游戏支持时生效</translation>
+    </message>
+    <message>
+        <source> %</source>
+        <translation> %</translation>
+    </message>
+    <message>
+        <source>Right-click a binding for its options. Prefixes: $ turbo, ~ toggle, ! inverted button, - inverted axis.</source>
+        <translation>右键点击绑定可查看选项。前缀：$ 连发、~ 切换、! 反向按键、- 反向轴。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputProfileDialog</name>
@@ -6912,6 +6964,22 @@ Current values are %1% and %2% respectively.</source>
         <location filename="../../src/lichii/configuration/configure_mouse_panning.cpp" line="84"/>
         <source>Real mouse input and mouse panning are incompatible. Please disable the emulated mouse in input advanced settings to allow mouse panning.</source>
         <translation>实体鼠标输入与鼠标平移不兼容。请在高级输入设置中禁用模拟鼠标以使用鼠标平移。</translation>
+    </message>
+    <message>
+        <source>Move the camera with the mouse</source>
+        <translation>用鼠标移动视角</translation>
+    </message>
+    <message>
+        <source>Horizontal sensitivity</source>
+        <translation>水平灵敏度</translation>
+    </message>
+    <message>
+        <source>Minimum decay</source>
+        <translation>最小衰减</translation>
+    </message>
+    <message>
+        <source>Vertical sensitivity</source>
+        <translation>垂直灵敏度</translation>
     </message>
 </context>
 <context>
@@ -7274,6 +7342,10 @@ Current values are %1% and %2% respectively.</source>
     <message>
         <source>nextendo.network doesn&apos;t recognise this account.</source>
         <translation>nextendo.network 无法识别此账号。</translation>
+    </message>
+    <message>
+        <source>Remove friend?</source>
+        <translation>移除好友？</translation>
     </message>
 </context>
 <context>
@@ -7862,6 +7934,18 @@ Current values are %1% and %2% respectively.</source>
         <source>The game name could not be saved. Game Settings remains open so you can try again.</source>
         <translation>无法保存游戏名称。游戏设置保持打开，你可以重试。</translation>
     </message>
+    <message>
+        <source>Choose online artwork using your own iiDB API key. Saved when you close Game Settings.</source>
+        <translation>使用你自己的 iiDB API 密钥选择在线封面图。关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Preview a local icon next to the archive. Online lookup is optional. Saved when you close Game Settings.</source>
+        <translation>在归档旁预览本地图标。在线查询可选。关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Preview a local image as the game icon. Saved when you close Game Settings.</source>
+        <translation>预览本地图片作为游戏图标。关闭游戏设置时保存。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -8123,6 +8207,30 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
         <source>No usable ReShade FX effects were found. Place .fx files in the post_shaders folder.</source>
         <translation>找不到可用的 ReShade FX 效果。请将 .fx 文件放到 post_shaders 文件夹中。</translation>
     </message>
+    <message>
+        <source>Preset name</source>
+        <translation>预设名称</translation>
+    </message>
+    <message>
+        <source>Enter a name</source>
+        <translation>输入名称</translation>
+    </message>
+    <message>
+        <source>Collapse</source>
+        <translation>折叠</translation>
+    </message>
+    <message>
+        <source>Expand</source>
+        <translation>展开</translation>
+    </message>
+    <message>
+        <source>Effect file missing</source>
+        <translation>效果文件缺失</translation>
+    </message>
+    <message>
+        <source>Effect failed to compile</source>
+        <translation>效果编译失败</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureProfileManager</name>
@@ -8229,6 +8337,10 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
         <source>Edit User</source>
         <translation>编辑用户</translation>
     </message>
+    <message>
+        <source>Edit profile</source>
+        <translation>编辑配置档</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureProfileManagerDeleteDialog</name>
@@ -8248,6 +8360,18 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
 UUID: %2</source>
         <translation>名称: %1
 UUID: %2</translation>
+    </message>
+    <message>
+        <source>Every game save of this profile is deleted from this PC. This cannot be undone.</source>
+        <translation>此配置档的所有游戏存档都会从本机删除。此操作无法撤销。</translation>
+    </message>
+    <message>
+        <source>Delete profile</source>
+        <translation>删除配置档</translation>
+    </message>
+    <message>
+        <source>Delete %1?</source>
+        <translation>删除 %1？</translation>
     </message>
 </context>
 <context>
@@ -8377,6 +8501,18 @@ UUID: %2</translation>
         <source>[waiting]</source>
         <translation>[请按键]</translation>
     </message>
+    <message>
+        <source>Map the flex sensor</source>
+        <translation>映射弹性传感器</translation>
+    </message>
+    <message>
+        <source>Ring-Con</source>
+        <translation>Ring-Con</translation>
+    </message>
+    <message>
+        <source>Sensor</source>
+        <translation>传感器</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureSystem</name>
@@ -8464,6 +8600,30 @@ UUID: %2</translation>
         <source>...</source>
         <translation>...</translation>
     </message>
+    <message>
+        <source>Enable TAS</source>
+        <translation>启用 TAS</translation>
+    </message>
+    <message>
+        <source>Loop the script</source>
+        <translation>循环脚本</translation>
+    </message>
+    <message>
+        <source>Pause during loads</source>
+        <translation>加载时暂停</translation>
+    </message>
+    <message>
+        <source>Reads controller input from scripts in the same format as TAS-nx scripts.&lt;br/&gt;For a more detailed explanation, please consult the user handbook.</source>
+        <translation>从脚本读取手柄输入，格式与 TAS-nx 脚本相同。&lt;br/&gt;更详细的说明请查阅用户手册。</translation>
+    </message>
+    <message>
+        <source>Script folder</source>
+        <translation>脚本文件夹</translation>
+    </message>
+    <message>
+        <source>Show the recording dialog</source>
+        <translation>显示录制对话框</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureTasDialog</name>
@@ -8476,6 +8636,10 @@ UUID: %2</translation>
         <location filename="../../src/lichii/configuration/configure_tas.cpp" line="55"/>
         <source>Select TAS Load Directory...</source>
         <translation>选择 TAS 载入目录...</translation>
+    </message>
+    <message>
+        <source>Tool-assisted input scripts</source>
+        <translation>工具辅助输入脚本</translation>
     </message>
 </context>
 <context>
@@ -8923,6 +9087,14 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Trigger rumble</source>
         <translation>扳机震动</translation>
     </message>
+    <message>
+        <source>Intensity: 1–150%</source>
+        <translation>强度：1–150%</translation>
+    </message>
+    <message>
+        <source>Trigger intensity: 1–100% in steps of 5. Available when Trigger rumble is on.</source>
+        <translation>扳机强度：1–100%，步进 5。开启扳机振动时可用。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureWeb</name>
@@ -9054,6 +9226,50 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Saves</source>
         <translation>存档</translation>
     </message>
+    <message>
+        <source>Storage</source>
+        <translation>存储</translation>
+    </message>
+    <message>
+        <source>Pipeline caches. Safe to clear; games rebuild them.</source>
+        <translation>管线缓存。可以安全清除；游戏会重新构建。</translation>
+    </message>
+    <message>
+        <source>Installed games, updates and DLC</source>
+        <translation>已安装的游戏、更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Firmware and system</source>
+        <translation>固件与系统</translation>
+    </message>
+    <message>
+        <source>System NAND. Clearing removes firmware and applets.</source>
+        <translation>系统 NAND。清除会删除固件和小程序。</translation>
+    </message>
+    <message>
+        <source>Mods, patches and cheats</source>
+        <translation>Mod、补丁和作弊</translation>
+    </message>
+    <message>
+        <source>Every profile’s saves. Export before clearing.</source>
+        <translation>每个配置档的存档。清除前请先导出。</translation>
+    </message>
+    <message>
+        <source>Clearing cannot be undone. Export first if you might want it back.</source>
+        <translation>清除无法撤销。如果以后可能需要，请先导出。</translation>
+    </message>
+    <message>
+        <source>Open · Export · Import · Clear</source>
+        <translation>打开 · 导出 · 导入 · 清除</translation>
+    </message>
+    <message>
+        <source>%1 used by Lichii</source>
+        <translation>Lichii 使用了 %1</translation>
+    </message>
+    <message>
+        <source>Calculating…</source>
+        <translation>正在计算…</translation>
+    </message>
 </context>
 <context>
     <name>DataWidget</name>
@@ -9133,6 +9349,10 @@ Drag points to change position, or double-click table cells to edit values.</sou
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:28pt;&quot;&gt;Lichii Dependencies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:28pt;&quot;&gt;Lichii 依赖项&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <source>The projects that make Lichii possible</source>
+        <translation>让 Lichii 得以实现的那些项目</translation>
     </message>
 </context>
 <context>
@@ -12933,6 +13153,18 @@ Data and settings are shared with %1. The source shader cache was not cleared.</
         <source>The specified folder or archive contains the following mods. Select which ones to install.</source>
         <translation>指定的文件夹或归档包含以下模组。选择安装哪些。</translation>
     </message>
+    <message>
+        <source>Select mods to import</source>
+        <translation>选择要导入的 mod</translation>
+    </message>
+    <message>
+        <source>Lichii found more than one mod in this file or folder.</source>
+        <translation>Lichii 在此文件或文件夹中发现多个 mod。</translation>
+    </message>
+    <message>
+        <source>Discovered mods</source>
+        <translation>发现的 mod</translation>
+    </message>
 </context>
 <context>
     <name>ModerationDialog</name>
@@ -13191,6 +13423,26 @@ Proceed anyway?</source>
         <source>Lichii</source>
         <translation>Lichii</translation>
     </message>
+    <message>
+        <source>A local profile. Games keep a save per profile.</source>
+        <translation>本地配置档。游戏会为每个配置档保留存档。</translation>
+    </message>
+    <message>
+        <source>Console avatars…</source>
+        <translation>主机头像…</translation>
+    </message>
+    <message>
+        <source>Image file…</source>
+        <translation>图片文件…</translation>
+    </message>
+    <message>
+        <source>Locked for existing profiles. 32 hex characters.</source>
+        <translation>现有配置档锁定。32 个十六进制字符。</translation>
+    </message>
+    <message>
+        <source>Profile ID</source>
+        <translation>配置档 ID</translation>
+    </message>
 </context>
 <context>
     <name>OverlayDialog</name>
@@ -13337,6 +13589,26 @@ p, li { white-space: pre-wrap; }
         <location filename="../../src/lichii/configuration/system/profile_avatar_dialog.cpp" line="41"/>
         <source>Select Firmware Avatar</source>
         <translation>选择固件自带头像</translation>
+    </message>
+    <message>
+        <source>Choose an avatar</source>
+        <translation>选择头像</translation>
+    </message>
+    <message>
+        <source>Pictures from your console firmware</source>
+        <translation>来自主机固件的图片</translation>
+    </message>
+    <message>
+        <source>Background</source>
+        <translation>背景</translation>
+    </message>
+    <message>
+        <source>Custom…</source>
+        <translation>自定义…</translation>
+    </message>
+    <message>
+        <source>Use avatar</source>
+        <translation>使用头像</translation>
     </message>
 </context>
 <context>
@@ -17570,6 +17842,10 @@ Would you like to manually select a portable folder to use?</source>
         <source>&lt;b&gt;Send this report privately to the Lichii maintainers&lt;/b&gt; (the log bot&apos;s /bug command or a direct message), not to a public channel or issue. It holds the game&apos;s textures and shaders from one frame. Your user name is removed from paths and online service settings are left out.</source>
         <translation>&lt;b&gt;请将这份报告私下发送给 Lichii 维护者&lt;/b&gt;（日志机器人的 /bug 命令或私信），不要发到公开频道或 issue。其中包含某一帧的游戏纹理和着色器。路径中的用户名已被移除，在线服务设置不会包含在内。</translation>
     </message>
+    <message>
+        <source>No frame capture: %1.</source>
+        <translation>未捕获帧：%1。</translation>
+    </message>
 </context>
 <context>
     <name>RecommendedSettingsDialog</name>
@@ -19406,6 +19682,10 @@ License: Not declared</source>
         <source>Showing up to %1 pages in this category.</source>
         <translation>此分类最多显示 %1 页。</translation>
     </message>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的封面图。</translation>
+    </message>
 </context>
 <context>
     <name>KeyDialog</name>
@@ -19480,6 +19760,14 @@ License: Not declared</source>
     <message>
         <source>Use Key</source>
         <translation>使用密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -20472,6 +20760,26 @@ Would you like to manually select a portable folder to use?</source>
         <source>Use FlyHigh</source>
         <translation>使用 FlyHigh</translation>
     </message>
+    <message>
+        <source>FlyHigh configuration</source>
+        <translation>FlyHigh 配置</translation>
+    </message>
+    <message>
+        <source>In-game menu → Frame Generation</source>
+        <translation>游戏内菜单 → 帧生成</translation>
+    </message>
+    <message>
+        <source>One generated frame per game frame.</source>
+        <translation>每个游戏帧生成一帧。</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n generated frames per game frame.</source>
+        <translation><numerusform>每个游戏帧生成 %n 帧。</numerusform></translation>
+    </message>
+    <message>
+        <source>0–240 FPS. Off uses the multiplier.</source>
+        <translation>0–240 FPS。关闭时使用倍率。</translation>
+    </message>
 </context>
 <context>
     <name>ModStoreClient</name>
@@ -20651,6 +20959,30 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Name, author or description</source>
         <translation>名称、作者或描述</translation>
+    </message>
+    <message>
+        <source>Share your experience with the latest completed session. Review the report before submitting.</source>
+        <translation>分享你在最近一次完成会话中的体验。提交前请检查报告。</translation>
+    </message>
+    <message>
+        <source>Fill required fields within their length limits and remove control characters.</source>
+        <translation>请在长度限制内填写必填字段，并移除控制字符。</translation>
+    </message>
+    <message>
+        <source>Use 1–15 letters, digits or underscores, with an optional @.</source>
+        <translation>使用 1–15 个字母、数字或下划线，可带一个 @。</translation>
+    </message>
+    <message>
+        <source>Searching catalog… Cancel closes the dialog and stops the request.</source>
+        <translation>正在搜索目录…取消会关闭对话框并停止请求。</translation>
+    </message>
+    <message>
+        <source>Submitting… Closing stops waiting, but cannot retract a report the server has received.</source>
+        <translation>正在提交…关闭会停止等待，但无法撤回服务器已收到的报告。</translation>
+    </message>
+    <message>
+        <source>Wait %1 seconds, then retry explicitly. Nothing will be retried automatically.</source>
+        <translation>请等待 %1 秒后手动重试。不会自动重试任何内容。</translation>
     </message>
 </context>
 <context>
@@ -20877,6 +21209,74 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Release or file</source>
         <translation>版本或文件</translation>
+    </message>
+    <message>
+        <source>Search sends only this text to lichii.zortos.me, not your local title ID or files.</source>
+        <translation>搜索只会把这段文字发送到 lichii.zortos.me，不会发送你的本地标题 ID 或文件。</translation>
+    </message>
+    <message>
+        <source>Catalog results</source>
+        <translation>目录结果</translation>
+    </message>
+    <message>
+        <source>These are the settings recorded when the game started. They are not performance measurements.</source>
+        <translation>这些是游戏启动时记录的设置，不是性能测量数据。</translation>
+    </message>
+    <message>
+        <source>All preview fields will be public. Logs, files, local title IDs and play history are not sent. The server uses your IP address for rate limiting.</source>
+        <translation>所有预览字段都会公开。日志、文件、本地标题 ID 和游玩历史不会发送。服务器会使用你的 IP 地址进行限流。</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Use the default picture</source>
+        <translation>使用默认头像</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1：%2</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>打开</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>导出</translation>
     </message>
 </context>
 <context>
@@ -22144,6 +22544,18 @@ Would you like to manually select a portable folder to use?</source>
         <source>Use global setting</source>
         <translation>使用全局设置</translation>
     </message>
+    <message>
+        <source>Technique</source>
+        <translation>技术</translation>
+    </message>
+    <message>
+        <source>The file for this effect, %1, is no longer in the post_shaders folder.</source>
+        <translation>此效果的文件 %1 已不在 post_shaders 文件夹中。</translation>
+    </message>
+    <message>
+        <source>Effect values</source>
+        <translation>效果数值</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -22492,6 +22904,10 @@ Would you like to manually select a portable folder to use?</source>
         <source>GitHub answered with HTTP error %1. Try again later.</source>
         <translation>GitHub 返回了 HTTP 错误 %1。请稍后再试。</translation>
     </message>
+    <message>
+        <source>Enable Ring-Con with Joy-Con driver</source>
+        <translation>使用 Joy-Con 驱动启用 Ring-Con</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -22808,6 +23224,10 @@ Would you like to manually select a portable folder to use?</source>
         <source>Toggle speed limit</source>
         <translation>切换速度限制</translation>
     </message>
+    <message>
+        <source>Effects</source>
+        <translation>效果</translation>
+    </message>
 </context>
 <context>
     <name>QApplication</name>
@@ -22849,6 +23269,38 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Another archive job is running. Pick the icon again when it finishes.</source>
         <translation>另一个归档任务正在运行。完成后请重新选择图标。</translation>
+    </message>
+    <message>
+        <source>Source Code</source>
+        <translation>源代码</translation>
+    </message>
+    <message>
+        <source>Report an Issue</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>Credits and License</source>
+        <translation>致谢与许可</translation>
+    </message>
+    <message>
+        <source>&quot;Nintendo Switch&quot; is a trademark of Nintendo. Lichii is not affiliated with Nintendo in any way.</source>
+        <translation>“Nintendo Switch”是任天堂的商标。Lichii 与任天堂没有任何关联。</translation>
+    </message>
+    <message>
+        <source>Describe what went wrong and what you expected. Lichii saves the log, settings, a screenshot and the next frame with its shaders to a local ZIP.</source>
+        <translation>描述出了什么问题、你期望什么。Lichii 会把日志、设置、截图以及下一帧及其着色器保存到本地 ZIP。</translation>
+    </message>
+    <message>
+        <source>Installed techniques</source>
+        <translation>已安装的技术</translation>
+    </message>
+    <message>
+        <source>Effect chain</source>
+        <translation>效果链</translation>
+    </message>
+    <message>
+        <source>Rendered in order</source>
+        <translation>按顺序渲染</translation>
     </message>
 </context>
 <context>
@@ -23351,6 +23803,36 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>More menus</source>
         <translation>更多菜单</translation>
+    </message>
+</context>
+<context>
+    <name>std</name>
+    <message numerus="yes">
+        <source>%n Connected</source>
+        <translation><numerusform>已连接 %n 个</numerusform></translation>
+    </message>
+    <message>
+        <source>Page %1 of %2</source>
+        <translation>第 %1 页，共 %2 页</translation>
+    </message>
+</context>
+<context>
+    <name>QJsonDocument</name>
+    <message>
+        <source>Edit the draft to start a new submission. Check whether the original report was already accepted first.</source>
+        <translation>编辑草稿以开始新的提交。先检查原报告是否已被接受。</translation>
+    </message>
+    <message>
+        <source>Delivery may have succeeded. Explicitly retry this unchanged draft with the same identity. Closing loses that identity; do not create a duplicate.</source>
+        <translation>可能已发送成功。请用相同身份手动重试这份未改动的草稿。关闭会丢失该身份；不要创建重复报告。</translation>
+    </message>
+    <message>
+        <source>Check your connection and retry explicitly.</source>
+        <translation>检查网络连接后手动重试。</translation>
+    </message>
+    <message>
+        <source>The report may have been accepted. Only retry this unchanged draft explicitly.</source>
+        <translation>报告可能已被接受。只能手动重试这份未改动的草稿。</translation>
     </message>
 </context>
 </TS>
