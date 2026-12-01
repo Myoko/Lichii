@@ -2904,6 +2904,114 @@ Takes effect after restarting the game.</source>
         <translation>GPU 渲染线程在 GPU 后端线程之外录制 Vulkan 命令，因此在 Switch 2 游戏上两者可以并行运行。实验性功能，默认关闭。
 重启游戏后生效。</translation>
     </message>
+    <message>
+        <source>Graphics · Device</source>
+        <translation>图形 · 设备</translation>
+    </message>
+    <message>
+        <source>Depends on the renderer and whether a game is running</source>
+        <translation>取决于渲染器和游戏是否正在运行</translation>
+    </message>
+    <message>
+        <source>Graphics · Picture and display</source>
+        <translation>图形 · 画面与显示</translation>
+    </message>
+    <message>
+        <source>Graphics · Frame generation</source>
+        <translation>图形 · 帧生成</translation>
+    </message>
+    <message>
+        <source>Graphics · Upscaling and effects</source>
+        <translation>图形 · 上采样与效果</translation>
+    </message>
+    <message>
+        <source>On supported builds and devices</source>
+        <translation>在受支持的构建和设备上</translation>
+    </message>
+    <message>
+        <source>Advanced graphics · Accuracy and memory</source>
+        <translation>高级图形 · 精度与内存</translation>
+    </message>
+    <message>
+        <source>Change when this game draws incorrectly</source>
+        <translation>此游戏绘制异常时修改</translation>
+    </message>
+    <message>
+        <source>Advanced graphics · Pacing and shaders</source>
+        <translation>高级图形 · 节奏与着色器</translation>
+    </message>
+    <message>
+        <source>Extra graphics · Hacks and Vulkan extensions</source>
+        <translation>额外图形 · Hack 与 Vulkan 扩展</translation>
+    </message>
+    <message>
+        <source>Mario Kart World</source>
+        <translation>马力欧卡丁车 世界</translation>
+    </message>
+    <message>
+        <source>Advanced native modes</source>
+        <translation>高级原生模式</translation>
+    </message>
+    <message>
+        <source>Title-specific settings</source>
+        <translation>标题专属设置</translation>
+    </message>
+    <message>
+        <source>Hyrule Warriors: Age of Imprisonment</source>
+        <translation>塞尔达无双 封印战记</translation>
+    </message>
+    <message>
+        <source>The Legend of Zelda: Ocarina of Time</source>
+        <translation>塞尔达传说 时之笛</translation>
+    </message>
+    <message>
+        <source>What this game sees</source>
+        <translation>此游戏看到的内容</translation>
+    </message>
+    <message>
+        <source>Core and clocks</source>
+        <translation>核心与时钟</translation>
+    </message>
+    <message>
+        <source>Hypervisor requires multicore.</source>
+        <translation>Hypervisor 需要多核。</translation>
+    </message>
+    <message>
+        <source>Unsafe exposes the Dynarmic options.</source>
+        <translation>“不安全”会显示 Dynarmic 选项。</translation>
+    </message>
+    <message>
+        <source>77–65535</source>
+        <translation>77–65535</translation>
+    </message>
+    <message>
+        <source>Unsafe CPU optimization settings</source>
+        <translation>不安全的 CPU 优化设置</translation>
+    </message>
+    <message>
+        <source>Dynarmic + Unsafe only</source>
+        <translation>仅 Dynarmic + 不安全</translation>
+    </message>
+    <message>
+        <source>Faster ASIMD instructions (32-bit)</source>
+        <translation>更快的 ASIMD 指令（32 位）</translation>
+    </message>
+    <message>
+        <source>The output engine determines the device list</source>
+        <translation>输出引擎决定设备列表</translation>
+    </message>
+    <message>
+        <source>Uses your global settings.</source>
+        <translation>使用你的全局设置。</translation>
+    </message>
+    <message>
+        <source>Uses your global settings, except 1 change. Presets never overwrite these.</source>
+        <translation>使用你的全局设置，仅有 1 处不同。预设不会覆盖它们。</translation>
+    </message>
+    <message numerus="yes">
+        <source>Uses your global settings, except %n changes. Presets never overwrite these.</source>
+        <translation><numerusform>使用你的全局设置，仅有 %n 处不同。预设不会覆盖它们。</numerusform></translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -7393,6 +7501,350 @@ Current values are %1% and %2% respectively.</source>
     <message>
         <source>Update NUP Metadata</source>
         <translation>更新 NUP 元数据</translation>
+    </message>
+    <message>
+        <source>Game Settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Edit title and icon in the file</source>
+        <translation>在文件中编辑标题和图标</translation>
+    </message>
+    <message>
+        <source>Saves and closes Game Settings, then opens the editor</source>
+        <translation>保存并关闭游戏设置，然后打开编辑器</translation>
+    </message>
+    <message>
+        <source>Upload an image or enable online lookup.</source>
+        <translation>上传图片或启用在线查询。</translation>
+    </message>
+    <message>
+        <source>Overview</source>
+        <translation>概览</translation>
+    </message>
+    <message>
+        <source>Everything about this game in one place</source>
+        <translation>关于此游戏的一切，集中一处</translation>
+    </message>
+    <message>
+        <source>Picture and guest frame-rate settings for this game</source>
+        <translation>此游戏的画面与客户机帧率设置</translation>
+    </message>
+    <message>
+        <source>Picture settings for this game</source>
+        <translation>此游戏的画面设置</translation>
+    </message>
+    <message>
+        <source>Advanced: rows say Global until you change them for this game.</source>
+        <translation>高级：改动前各行显示“全局”。</translation>
+    </message>
+    <message>
+        <source>Set a guest FPS cap for this game.</source>
+        <translation>为此游戏设置客户机 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Choose a saved profile for each slot. Button mapping is in global Controls.</source>
+        <translation>为每个槽位选择已保存的配置档。按键映射在全局“控制”中。</translation>
+    </message>
+    <message>
+        <source>Mods and cheats</source>
+        <translation>Mod 与作弊</translation>
+    </message>
+    <message>
+        <source>Turn mods and cheats on per game. Changes apply next launch.</source>
+        <translation>按游戏开关 mod 和作弊。更改在下次启动时生效。</translation>
+    </message>
+    <message>
+        <source>Choose which update runs and which DLC is on</source>
+        <translation>选择运行哪个更新以及启用哪些 DLC</translation>
+    </message>
+    <message>
+        <source>Only what you change here differs from global.</source>
+        <translation>此处只有你改动过的项才与全局不同。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons go into the game file.</source>
+        <translation>此游戏在库中的外观。图标写入游戏文件。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Stays on this PC.</source>
+        <translation>此游戏在库中的外观。仅保存在本机。</translation>
+    </message>
+    <message>
+        <source>What Lichii knows about this game and its file</source>
+        <translation>Lichii 对此游戏及其文件的了解</translation>
+    </message>
+    <message>
+        <source>Info and file</source>
+        <translation>信息与文件</translation>
+    </message>
+    <message>
+        <source>CPU choices apply to this game only. Available backends depend on the host and build.</source>
+        <translation>CPU 选项仅对此游戏生效。可用后端取决于主机和构建。</translation>
+    </message>
+    <message>
+        <source>Reset all</source>
+        <translation>全部重置</translation>
+    </message>
+    <message>
+        <source>Reset game settings</source>
+        <translation>重置游戏设置</translation>
+    </message>
+    <message>
+        <source>%1 FPS</source>
+        <translation>%1 FPS</translation>
+    </message>
+    <message>
+        <source>Guest FPS cap</source>
+        <translation>客户机 FPS 上限</translation>
+    </message>
+    <message>
+        <source>0–480 FPS. Explicit Auto follows the game; Global inherits your Graphics setting.</source>
+        <translation>0–480 FPS。“自动”跟随游戏；“全局”继承你的图形设置。</translation>
+    </message>
+    <message>
+        <source>global is %1</source>
+        <translation>全局为 %1</translation>
+    </message>
+    <message>
+        <source>Follows global · %1</source>
+        <translation>跟随全局 · %1</translation>
+    </message>
+    <message>
+        <source>Explicit Auto follows the game · %1</source>
+        <translation>自动跟随游戏 · %1</translation>
+    </message>
+    <message>
+        <source>Capped at %1 · %2</source>
+        <translation>上限 %1 · %2</translation>
+    </message>
+    <message>
+        <source>Keeps turf points and special gauge gain accurate.</source>
+        <translation>保持涂地分数和特殊量表增长准确。</translation>
+    </message>
+    <message>
+        <source>Locked to 1x</source>
+        <translation>锁定为 1x</translation>
+    </message>
+    <message>
+        <source>Global is %1</source>
+        <translation>全局为 %1</translation>
+    </message>
+    <message>
+        <source>Follows global · global is %1</source>
+        <translation>跟随全局 · 全局为 %1</translation>
+    </message>
+    <message>
+        <source>%1× · %2p handheld / %3p docked · global is %4</source>
+        <translation>%1× · 掌机 %2p / 底座 %3p · 全局为 %4</translation>
+    </message>
+    <message>
+        <source>Manage installed mods and cheats</source>
+        <translation>管理已安装的 mod 和作弊</translation>
+    </message>
+    <message>
+        <source>Review installed updates and DLC</source>
+        <translation>查看已安装的更新和 DLC</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>Reset all is unavailable while emulation runs.</source>
+        <translation>模拟运行时无法全部重置。</translation>
+    </message>
+    <message>
+        <source>Changed for this game</source>
+        <translation>已为此游戏更改</translation>
+    </message>
+    <message>
+        <source>Inherits from Global</source>
+        <translation>继承自全局</translation>
+    </message>
+    <message>
+        <source>Guest FPS cap · also shown in Frame rate</source>
+        <translation>客户机 FPS 上限 · 也显示在“帧率”中</translation>
+    </message>
+    <message>
+        <source>Auto follows the game; other values cap how often it presents.</source>
+        <translation>自动跟随游戏；其它值限制呈现频率。</translation>
+    </message>
+    <message>
+        <source>The Frame rate page appears for Switch 2 games with an available cap editor. The same setting is on Overview and Graphics.</source>
+        <translation>对于有可用上限编辑器的 Switch 2 游戏会显示“帧率”页。同一设置也在概览和图形中。</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>打开文件夹</translation>
+    </message>
+    <message>
+        <source>Save data folder</source>
+        <translation>存档文件夹</translation>
+    </message>
+    <message>
+        <source>Opens the saves for the applicable profile.</source>
+        <translation>打开对应配置档的存档。</translation>
+    </message>
+    <message>
+        <source>Unavailable for files without a game title ID.</source>
+        <translation>对没有游戏标题 ID 的文件不可用。</translation>
+    </message>
+    <message>
+        <source>If a profile no longer exists, Lichii falls back to its usual input configuration.</source>
+        <translation>如果配置档已不存在，Lichii 会回退到常规输入配置。</translation>
+    </message>
+    <message>
+        <source>Select a compatible language and region if a game starts with the wrong locale.</source>
+        <translation>如果游戏以错误的区域设置启动，请选择兼容的语言和区域。</translation>
+    </message>
+    <message>
+        <source>Extra graphics</source>
+        <translation>额外图形</translation>
+    </message>
+    <message>
+        <source>30 FPS mode</source>
+        <translation>30 FPS 模式</translation>
+    </message>
+    <message>
+        <source>60 FPS mode</source>
+        <translation>60 FPS 模式</translation>
+    </message>
+    <message>
+        <source>Native game modes</source>
+        <translation>原生游戏模式</translation>
+    </message>
+    <message>
+        <source>Native game modes are separate from the guest cap, VSync and generated display frames.</source>
+        <translation>原生游戏模式与客户机上限、VSync 和生成的显示帧相互独立。</translation>
+    </message>
+    <message>
+        <source>NUP archive</source>
+        <translation>NUP 归档</translation>
+    </message>
+    <message>
+        <source>%1 file</source>
+        <translation>%1 文件</translation>
+    </message>
+    <message>
+        <source>Use the name from the game file</source>
+        <translation>使用游戏文件中的名称</translation>
+    </message>
+    <message>
+        <source>Clear the custom name to use the name from the game file.</source>
+        <translation>清除自定义名称以使用游戏文件中的名称。</translation>
+    </message>
+    <message>
+        <source>Lichii is looking for an icon. Wait for detection before closing Game Settings.</source>
+        <translation>Lichii 正在查找图标。请等待检测完成再关闭游戏设置。</translation>
+    </message>
+    <message>
+        <source>Global clears resolution, scaling filter, anti-aliasing and frame generation overrides.</source>
+        <translation>全局会清除分辨率、缩放滤镜、抗锯齿和帧生成的覆盖。</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <source>Global (%1)</source>
+        <translation>全局（%1）</translation>
+    </message>
+    <message>
+        <source>Currently detected version</source>
+        <translation>当前检测到的版本</translation>
+    </message>
+    <message>
+        <source>Add ZIP</source>
+        <translation>添加 ZIP</translation>
+    </message>
+    <message>
+        <source>Browse the Mod Store</source>
+        <translation>浏览 Mod 商店</translation>
+    </message>
+    <message>
+        <source>Removing a mod asks for confirmation. Installed updates and DLC are managed separately.</source>
+        <translation>移除 mod 会请求确认。已安装的更新和 DLC 单独管理。</translation>
+    </message>
+    <message>
+        <source>Embedded Update (NUP)</source>
+        <translation>内嵌更新（NUP）</translation>
+    </message>
+    <message>
+        <source>An update inside the game file cannot be disabled.</source>
+        <translation>游戏文件内的更新无法禁用。</translation>
+    </message>
+    <message>
+        <source>Embedded</source>
+        <translation>内嵌</translation>
+    </message>
+    <message>
+        <source>Local mod actions</source>
+        <translation>本地 mod 操作</translation>
+    </message>
+    <message>
+        <source>by %1</source>
+        <translation>作者 %1</translation>
+    </message>
+    <message>
+        <source>From the Mod Store · %1</source>
+        <translation>来自 Mod 商店 · %1</translation>
+    </message>
+    <message>
+        <source>Your own files · %1</source>
+        <translation>你自己的文件 · %1</translation>
+    </message>
+    <message>
+        <source>Add a folder or ZIP, or browse the Mod Store.</source>
+        <translation>添加文件夹或 ZIP，或浏览 Mod 商店。</translation>
+    </message>
+    <message>
+        <source>No mods yet</source>
+        <translation>还没有 mod</translation>
+    </message>
+    <message>
+        <source>No updates or DLC</source>
+        <translation>没有更新或 DLC</translation>
+    </message>
+    <message>
+        <source>No mods installed</source>
+        <translation>未安装 mod</translation>
+    </message>
+    <message>
+        <source>%1 of %2 on</source>
+        <translation>%1 / %2 已启用</translation>
+    </message>
+    <message>
+        <source>Icons you pick are written into the NUP file when you close Game Settings, so they show on every PC.</source>
+        <translation>你选择的图标会在关闭游戏设置时写入 NUP 文件，因此在任何 PC 上都显示。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are written into the NX archive when you close Game Settings, so they show on every PC.</source>
+        <translation>你选择的图标会在关闭游戏设置时写入 NX 归档，因此在任何 PC 上都显示。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: %1 files are never changed.</source>
+        <translation>你选择的图标仅保存在本机：绝不修改 %1 文件。</translation>
+    </message>
+    <message>
+        <source>game</source>
+        <translation>游戏</translation>
+    </message>
+    <message>
+        <source>Detecting icon…</source>
+        <translation>正在检测图标…</translation>
+    </message>
+    <message>
+        <source>The artwork could not be removed. Game Settings remains open so you can try again.</source>
+        <translation>无法移除封面图。游戏设置保持打开，你可以重试。</translation>
+    </message>
+    <message>
+        <source>The artwork could not be saved. Game Settings remains open so you can try again.</source>
+        <translation>无法保存封面图。游戏设置保持打开，你可以重试。</translation>
+    </message>
+    <message>
+        <source>The game name could not be saved. Game Settings remains open so you can try again.</source>
+        <translation>无法保存游戏名称。游戏设置保持打开，你可以重试。</translation>
     </message>
 </context>
 <context>
@@ -19534,6 +19986,54 @@ Would you like to manually select a portable folder to use?</source>
         <source>Scan subfolders</source>
         <translation>扫描子文件夹</translation>
     </message>
+    <message>
+        <source>Game Settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Edit title and icon in the file</source>
+        <translation>在文件中编辑标题和图标</translation>
+    </message>
+    <message>
+        <source>Saves and closes Game Settings, then opens the editor</source>
+        <translation>保存并关闭游戏设置，然后打开编辑器</translation>
+    </message>
+    <message>
+        <source>Upload an image or enable online lookup.</source>
+        <translation>上传图片或启用在线查询。</translation>
+    </message>
+    <message>
+        <source>Overview</source>
+        <translation>概览</translation>
+    </message>
+    <message>
+        <source>Everything about this game in one place</source>
+        <translation>关于此游戏的一切，集中一处</translation>
+    </message>
+    <message>
+        <source>Reset all</source>
+        <translation>全部重置</translation>
+    </message>
+    <message>
+        <source>Reset game settings</source>
+        <translation>重置游戏设置</translation>
+    </message>
+    <message>
+        <source>Global clears resolution, scaling filter, anti-aliasing and frame generation overrides.</source>
+        <translation>全局会清除分辨率、缩放滤镜、抗锯齿和帧生成的覆盖。</translation>
+    </message>
+    <message>
+        <source>Embedded Update (NUP)</source>
+        <translation>内嵌更新（NUP）</translation>
+    </message>
+    <message>
+        <source>An update inside the game file cannot be disabled.</source>
+        <translation>游戏文件内的更新无法禁用。</translation>
+    </message>
+    <message>
+        <source>Embedded</source>
+        <translation>内嵌</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -20616,6 +21116,102 @@ Would you like to manually select a portable folder to use?</source>
         <source>Subfolders scanned</source>
         <translation>已扫描子文件夹</translation>
     </message>
+    <message>
+        <source>Global is %1</source>
+        <translation>全局为 %1</translation>
+    </message>
+    <message>
+        <source>Follows global · global is %1</source>
+        <translation>跟随全局 · 全局为 %1</translation>
+    </message>
+    <message>
+        <source>Review installed updates and DLC</source>
+        <translation>查看已安装的更新和 DLC</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>Reset all is unavailable while emulation runs.</source>
+        <translation>模拟运行时无法全部重置。</translation>
+    </message>
+    <message>
+        <source>Changed for this game</source>
+        <translation>已为此游戏更改</translation>
+    </message>
+    <message>
+        <source>Inherits from Global</source>
+        <translation>继承自全局</translation>
+    </message>
+    <message>
+        <source>Guest FPS cap · also shown in Frame rate</source>
+        <translation>客户机 FPS 上限 · 也显示在“帧率”中</translation>
+    </message>
+    <message>
+        <source>Auto follows the game; other values cap how often it presents.</source>
+        <translation>自动跟随游戏；其它值限制呈现频率。</translation>
+    </message>
+    <message>
+        <source>The Frame rate page appears for Switch 2 games with an available cap editor. The same setting is on Overview and Graphics.</source>
+        <translation>对于有可用上限编辑器的 Switch 2 游戏会显示“帧率”页。同一设置也在概览和图形中。</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>打开文件夹</translation>
+    </message>
+    <message>
+        <source>Save data folder</source>
+        <translation>存档文件夹</translation>
+    </message>
+    <message>
+        <source>Opens the saves for the applicable profile.</source>
+        <translation>打开对应配置档的存档。</translation>
+    </message>
+    <message>
+        <source>Unavailable for files without a game title ID.</source>
+        <translation>对没有游戏标题 ID 的文件不可用。</translation>
+    </message>
+    <message>
+        <source>If a profile no longer exists, Lichii falls back to its usual input configuration.</source>
+        <translation>如果配置档已不存在，Lichii 会回退到常规输入配置。</translation>
+    </message>
+    <message>
+        <source>Select a compatible language and region if a game starts with the wrong locale.</source>
+        <translation>如果游戏以错误的区域设置启动，请选择兼容的语言和区域。</translation>
+    </message>
+    <message>
+        <source>Native game modes are separate from the guest cap, VSync and generated display frames.</source>
+        <translation>原生游戏模式与客户机上限、VSync 和生成的显示帧相互独立。</translation>
+    </message>
+    <message>
+        <source>Clear the custom name to use the name from the game file.</source>
+        <translation>清除自定义名称以使用游戏文件中的名称。</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <source>Global (%1)</source>
+        <translation>全局（%1）</translation>
+    </message>
+    <message>
+        <source>Currently detected version</source>
+        <translation>当前检测到的版本</translation>
+    </message>
+    <message>
+        <source>Add ZIP</source>
+        <translation>添加 ZIP</translation>
+    </message>
+    <message>
+        <source>Browse the Mod Store</source>
+        <translation>浏览 Mod 商店</translation>
+    </message>
+    <message>
+        <source>Removing a mod asks for confirmation. Installed updates and DLC are managed separately.</source>
+        <translation>移除 mod 会请求确认。已安装的更新和 DLC 单独管理。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -20667,6 +21263,26 @@ Would you like to manually select a portable folder to use?</source>
         <source>Controller profile</source>
         <translation>手柄配置档</translation>
     </message>
+    <message>
+        <source>How this game looks in your library. Icons go into the game file.</source>
+        <translation>此游戏在库中的外观。图标写入游戏文件。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Stays on this PC.</source>
+        <translation>此游戏在库中的外观。仅保存在本机。</translation>
+    </message>
+    <message>
+        <source>What Lichii knows about this game and its file</source>
+        <translation>Lichii 对此游戏及其文件的了解</translation>
+    </message>
+    <message>
+        <source>Lichii is looking for an icon. Wait for detection before closing Game Settings.</source>
+        <translation>Lichii 正在查找图标。请等待检测完成再关闭游戏设置。</translation>
+    </message>
+    <message>
+        <source>Local mod actions</source>
+        <translation>本地 mod 操作</translation>
+    </message>
 </context>
 <context>
     <name>Tints</name>
@@ -20702,6 +21318,42 @@ Would you like to manually select a portable folder to use?</source>
         <source>Unavailable without an HDR-capable display and Vulkan.</source>
         <translation>需要支持 HDR 的显示器和 Vulkan。</translation>
     </message>
+    <message>
+        <source>Info and file</source>
+        <translation>信息与文件</translation>
+    </message>
+    <message>
+        <source>CPU choices apply to this game only. Available backends depend on the host and build.</source>
+        <translation>CPU 选项仅对此游戏生效。可用后端取决于主机和构建。</translation>
+    </message>
+    <message>
+        <source>0–480 FPS. Explicit Auto follows the game; Global inherits your Graphics setting.</source>
+        <translation>0–480 FPS。“自动”跟随游戏；“全局”继承你的图形设置。</translation>
+    </message>
+    <message>
+        <source>global is %1</source>
+        <translation>全局为 %1</translation>
+    </message>
+    <message>
+        <source>Follows global · %1</source>
+        <translation>跟随全局 · %1</translation>
+    </message>
+    <message>
+        <source>Explicit Auto follows the game · %1</source>
+        <translation>自动跟随游戏 · %1</translation>
+    </message>
+    <message>
+        <source>Capped at %1 · %2</source>
+        <translation>上限 %1 · %2</translation>
+    </message>
+    <message>
+        <source>Keeps turf points and special gauge gain accurate.</source>
+        <translation>保持涂地分数和特殊量表增长准确。</translation>
+    </message>
+    <message>
+        <source>Locked to 1x</source>
+        <translation>锁定为 1x</translation>
+    </message>
 </context>
 <context>
     <name>Settings</name>
@@ -20712,6 +21364,117 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>RCAS sharpness</source>
         <translation>RCAS 锐化</translation>
+    </message>
+    <message>
+        <source>%1 FPS</source>
+        <translation>%1 FPS</translation>
+    </message>
+    <message>
+        <source>Guest FPS cap</source>
+        <translation>客户机 FPS 上限</translation>
+    </message>
+    <message>
+        <source>%1× · %2p handheld / %3p docked · global is %4</source>
+        <translation>%1× · 掌机 %2p / 底座 %3p · 全局为 %4</translation>
+    </message>
+    <message>
+        <source>Manage installed mods and cheats</source>
+        <translation>管理已安装的 mod 和作弊</translation>
+    </message>
+</context>
+<context>
+    <name>Core</name>
+    <message>
+        <source>Picture and guest frame-rate settings for this game</source>
+        <translation>此游戏的画面与客户机帧率设置</translation>
+    </message>
+    <message>
+        <source>Picture settings for this game</source>
+        <translation>此游戏的画面设置</translation>
+    </message>
+    <message>
+        <source>Advanced: rows say Global until you change them for this game.</source>
+        <translation>高级：改动前各行显示“全局”。</translation>
+    </message>
+    <message>
+        <source>Set a guest FPS cap for this game.</source>
+        <translation>为此游戏设置客户机 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Choose a saved profile for each slot. Button mapping is in global Controls.</source>
+        <translation>为每个槽位选择已保存的配置档。按键映射在全局“控制”中。</translation>
+    </message>
+    <message>
+        <source>Mods and cheats</source>
+        <translation>Mod 与作弊</translation>
+    </message>
+    <message>
+        <source>Turn mods and cheats on per game. Changes apply next launch.</source>
+        <translation>按游戏开关 mod 和作弊。更改在下次启动时生效。</translation>
+    </message>
+    <message>
+        <source>Choose which update runs and which DLC is on</source>
+        <translation>选择运行哪个更新以及启用哪些 DLC</translation>
+    </message>
+    <message>
+        <source>Only what you change here differs from global.</source>
+        <translation>此处只有你改动过的项才与全局不同。</translation>
+    </message>
+</context>
+<context>
+    <name>QTimer</name>
+    <message>
+        <source>Extra graphics</source>
+        <translation>额外图形</translation>
+    </message>
+</context>
+<context>
+    <name>Mode</name>
+    <message>
+        <source>30 FPS mode</source>
+        <translation>30 FPS 模式</translation>
+    </message>
+    <message>
+        <source>60 FPS mode</source>
+        <translation>60 FPS 模式</translation>
+    </message>
+    <message>
+        <source>Native game modes</source>
+        <translation>原生游戏模式</translation>
+    </message>
+</context>
+<context>
+    <name>QDesktopServices</name>
+    <message>
+        <source>by %1</source>
+        <translation>作者 %1</translation>
+    </message>
+    <message>
+        <source>From the Mod Store · %1</source>
+        <translation>来自 Mod 商店 · %1</translation>
+    </message>
+    <message>
+        <source>Your own files · %1</source>
+        <translation>你自己的文件 · %1</translation>
+    </message>
+    <message>
+        <source>Add a folder or ZIP, or browse the Mod Store.</source>
+        <translation>添加文件夹或 ZIP，或浏览 Mod 商店。</translation>
+    </message>
+    <message>
+        <source>No mods yet</source>
+        <translation>还没有 mod</translation>
+    </message>
+    <message>
+        <source>No updates or DLC</source>
+        <translation>没有更新或 DLC</translation>
+    </message>
+</context>
+<context>
+    <name>QMessageBox</name>
+    <message>
+        <source>Detecting icon…</source>
+        <translation>正在检测图标…</translation>
     </message>
 </context>
 </TS>
