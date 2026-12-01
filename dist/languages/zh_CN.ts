@@ -225,6 +225,14 @@ This would ban both their forum username and their IP address.</source>
 
 这将封禁他们的用户名和 IP 地址。</translation>
     </message>
+    <message>
+        <source>Chat</source>
+        <translation>聊天</translation>
+    </message>
+    <message>
+        <source>MEMBERS</source>
+        <translation>成员</translation>
+    </message>
 </context>
 <context>
     <name>ClientRoom</name>
@@ -10067,6 +10075,14 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <source>Enter pattern to filter</source>
         <translation>搜索游戏</translation>
     </message>
+    <message>
+        <source>Search games</source>
+        <translation>搜索游戏</translation>
+    </message>
+    <message>
+        <source>Clear search</source>
+        <translation>清除搜索</translation>
+    </message>
 </context>
 <context>
     <name>HostRoom</name>
@@ -10134,6 +10150,10 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <location filename="../../src/lichii/multiplayer/host_room.ui" line="197"/>
         <source>Host Room</source>
         <translation>创建房间</translation>
+    </message>
+    <message>
+        <source>2–16 players</source>
+        <translation>2–16 名玩家</translation>
     </message>
 </context>
 <context>
@@ -10398,6 +10418,26 @@ Debug Message: </source>
         <source>Install Files to NAND</source>
         <translation>安装文件到 NAND</translation>
     </message>
+    <message>
+        <source>Install to the system</source>
+        <translation>安装到系统</translation>
+    </message>
+    <message>
+        <source>Copies games, updates and DLC into Lichii’s system storage (NAND).</source>
+        <translation>将游戏、更新和 DLC 复制到 Lichii 的系统存储（NAND）。</translation>
+    </message>
+    <message>
+        <source>Updates and DLC that are already installed are replaced. Games run fine from a game folder without installing.</source>
+        <translation>已安装的更新和 DLC 会被替换。游戏可直接从游戏文件夹运行，无需安装。</translation>
+    </message>
+    <message>
+        <source>Add more files…</source>
+        <translation>添加更多文件…</translation>
+    </message>
+    <message>
+        <source>%1 of %2 selected · %3</source>
+        <translation>已选择 %1 / %2 · %3</translation>
+    </message>
 </context>
 <context>
     <name>LimitableInputDialog</name>
@@ -10460,6 +10500,46 @@ Debug Message: </source>
         <location line="+1"/>
         <source>Precaching shaders %1 / %2</source>
         <translation>正在预编译着色器 %1 / %2</translation>
+    </message>
+    <message>
+        <source>Start anyway</source>
+        <translation>仍然开始</translation>
+    </message>
+    <message>
+        <source>Start anyway: starts the game now. Shaders not precached yet are precached on a later launch.</source>
+        <translation>仍然开始：立即启动游戏。尚未预编译的着色器会在以后启动时预编译。</translation>
+    </message>
+    <message>
+        <source>Estimated Time %1:%2</source>
+        <translation>预计时间 %1:%2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Loading Shaders</source>
+        <translation>正在加载着色器</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>正在加载…</translation>
+    </message>
+    <message>
+        <source>Precaching shaders</source>
+        <translation>预编译着色器</translation>
+    </message>
+    <message>
+        <source>Launching…</source>
+        <translation>正在启动…</translation>
+    </message>
+    <message>
+        <source>%1 / %2</source>
+        <translation>%1 / %2</translation>
     </message>
 </context>
 <context>
@@ -13559,6 +13639,22 @@ p, li { white-space: pre-wrap; }
         <source> (+%1)</source>
         <translation>（+%1）</translation>
     </message>
+    <message numerus="yes">
+        <source>%n shader(s) building</source>
+        <translation><numerusform>正在构建 %n 个着色器</numerusform></translation>
+    </message>
+    <message>
+        <source>FPS · 1% low %1</source>
+        <translation>FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>+%1 generated</source>
+        <translation>+%1 已生成</translation>
+    </message>
+    <message>
+        <source>Frame</source>
+        <translation>帧</translation>
+    </message>
 </context>
 <context>
     <name>PlayerControlPreview</name>
@@ -15181,6 +15277,74 @@ This is recommended on devices with space constraints.</source>
         <source>Lichii · build %1</source>
         <translation>Lichii · 构建 %1</translation>
     </message>
+    <message>
+        <source>View on %1</source>
+        <translation>在 %1 上查看</translation>
+    </message>
+    <message>
+        <source>Preview %1 of %2</source>
+        <translation>预览 %1 / %2</translation>
+    </message>
+    <message>
+        <source>Loading preview…</source>
+        <translation>正在加载预览…</translation>
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation>已上传</translation>
+    </message>
+    <message>
+        <source>Not installed</source>
+        <translation>未安装</translation>
+    </message>
+    <message>
+        <source>Saved into the NX archive</source>
+        <translation>已保存到 NX 归档</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>重试</translation>
+    </message>
+    <message>
+        <source>Bring your data along</source>
+        <translation>带上你的数据</translation>
+    </message>
+    <message>
+        <source>We found another emulator on this PC. Import its saves, games and settings?</source>
+        <translation>我们在此电脑上发现了另一个模拟器。要导入它的存档、游戏和设置吗？</translation>
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation>复制</translation>
+    </message>
+    <message>
+        <source>Keeps the old folder as it is. Uses the most space.</source>
+        <translation>保持旧文件夹不变，占用空间最多。</translation>
+    </message>
+    <message>
+        <source>Move</source>
+        <translation>移动</translation>
+    </message>
+    <message>
+        <source>Moves the data and keeps a backup.</source>
+        <translation>移动数据并保留备份。</translation>
+    </message>
+    <message>
+        <source>Both apps use the same folder.</source>
+        <translation>两个应用使用同一个文件夹。</translation>
+    </message>
+    <message>
+        <source>Share the folder</source>
+        <translation>共享文件夹</translation>
+    </message>
+    <message>
+        <source>Clear the shader cache (recommended when coming from Yuzu or Suyu)</source>
+        <translation>清除着色器缓存（从 Yuzu 或 Suyu 迁移时推荐）</translation>
+    </message>
+    <message>
+        <source>Decryption Keys were successfully installed.</source>
+        <translation>解密密钥已成功安装。</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -16675,6 +16839,14 @@ By selecting &quot;From Lichii&quot;, previous save data stored in Ryujinx will 
 
 选择 “来自 Lichii” 时，Ryujinx 中存储的上一个保存数据将被删除,反之选择“从 Ryujinx 开始”时亦然。</translation>
     </message>
+    <message>
+        <source>Share saves with Ryujinx</source>
+        <translation>与 Ryujinx 共享存档</translation>
+    </message>
+    <message>
+        <source>Both apps will use one save. The one you don’t pick is kept as a backup.</source>
+        <translation>两个应用将使用同一个存档。未选中的那份会保留为备份。</translation>
+    </message>
 </context>
 <context>
     <name>SequenceDialog</name>
@@ -16682,6 +16854,14 @@ By selecting &quot;From Lichii&quot;, previous save data stored in Ryujinx will 
         <location filename="../../src/lichii/util/sequence_dialog/sequence_dialog.cpp" line="10"/>
         <source>Enter a hotkey</source>
         <translation>输入热键</translation>
+    </message>
+    <message>
+        <source>%1 · Press the new key combination</source>
+        <translation>%1 · 按下新的按键组合</translation>
+    </message>
+    <message>
+        <source>Press the new key combination</source>
+        <translation>按下新的按键组合</translation>
     </message>
 </context>
 <context>
@@ -16710,6 +16890,18 @@ By selecting &quot;From Lichii&quot;, previous save data stored in Ryujinx will 
         <location filename="../../src/lichii/set_play_time_dialog.cpp" line="49"/>
         <source>Total play time reached maximum.</source>
         <translation>总计游戏时间已到达最大值。</translation>
+    </message>
+    <message>
+        <source>Hours</source>
+        <translation>小时</translation>
+    </message>
+    <message>
+        <source>Minutes</source>
+        <translation>分钟</translation>
+    </message>
+    <message>
+        <source>Seconds</source>
+        <translation>秒</translation>
     </message>
 </context>
 <context>
@@ -16917,6 +17109,26 @@ Restart now?</source>
         <location line="+1"/>
         <source>The downloaded file does not match the checksum GitHub published for it, so it was discarded. Try again later.</source>
         <translation>下载的文件与 GitHub 公布的校验和不符，已丢弃。请稍后重试。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;%1&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;View on GitHub&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;%1&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;在 GitHub 上查看&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous version was kept as %1. Restart now?</source>
+        <translation>新版本已安装。旧版本保留为 %1。现在重启？</translation>
+    </message>
+    <message>
+        <source>Could not open %1 for writing.</source>
+        <translation>无法打开 %1 进行写入。</translation>
+    </message>
+    <message>
+        <source>Release notes</source>
+        <translation>更新日志</translation>
+    </message>
+    <message>
+        <source>ghost</source>
+        <translation>ghost</translation>
     </message>
 </context>
 <context>
@@ -17347,6 +17559,22 @@ or click to browse</source>
     <message>
         <source>Searching for an icon failed unexpectedly: %1</source>
         <translation>查找图标时发生意外错误：%1</translation>
+    </message>
+    <message>
+        <source>Icon %1</source>
+        <translation>图标 %1</translation>
+    </message>
+    <message>
+        <source>Double-click an icon to accept it.</source>
+        <translation>双击图标即可使用。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB API preferences</source>
+        <translation>SteamGridDB API 偏好</translation>
+    </message>
+    <message>
+        <source>Create a free key on the SteamGridDB API preferences page.</source>
+        <translation>在 SteamGridDB API 偏好页面创建免费密钥。</translation>
     </message>
 </context>
 <context>
@@ -17920,6 +18148,18 @@ Would you like to manually select a portable folder to use?</source>
         <source>Off</source>
         <translation>关闭</translation>
     </message>
+    <message>
+        <source>Use recommended</source>
+        <translation>使用推荐设置</translation>
+    </message>
+    <message>
+        <source>They improve performance for most games. You can go back any time.</source>
+        <translation>它们能提升大多数游戏的性能。你可以随时还原。</translation>
+    </message>
+    <message>
+        <source>Games with their own value for one of these settings use the recommended value too; other per-game settings do not change. Your previous settings are saved: Help › Restore My Previous Settings brings them back.</source>
+        <translation>若某个设置游戏已有自己的值，也会改用推荐值；其它游戏单独设置不变。你之前的设置已保存：帮助 › 恢复我之前的设置 可还原。</translation>
+    </message>
 </context>
 <context>
     <name>WhatsNewDialog</name>
@@ -18435,6 +18675,26 @@ Would you like to manually select a portable folder to use?</source>
         <source>This game keeps its shaders in a format Lichii can&apos;t read, so none are prepared from the game files.</source>
         <translation>该游戏的着色器使用了 Lichii 无法读取的格式，因此没有从游戏文件中准备任何内容。</translation>
     </message>
+    <message>
+        <source>Reading asset packs</source>
+        <translation>正在读取资源包</translation>
+    </message>
+    <message>
+        <source>Preparing shaders</source>
+        <translation>正在准备着色器</translation>
+    </message>
+    <message>
+        <source>%1 · fewer hitches the first time you play</source>
+        <translation>%1 · 首次游玩卡顿更少</translation>
+    </message>
+    <message>
+        <source>Stopping…</source>
+        <translation>正在停止…</translation>
+    </message>
+    <message>
+        <source>%L1</source>
+        <translation>%L1</translation>
+    </message>
 </context>
 <context>
     <name>NxTools</name>
@@ -18809,6 +19069,58 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>NX converter unavailable: could not load nxformat.dll. Error %1: %2</source>
         <translation>NX 转换器不可用：无法加载 nxformat.dll。错误 %1：%2</translation>
+    </message>
+    <message>
+        <source>The NX tools need nxformat.dll next to the Lichii executable.\n\n%1</source>
+        <translation>NX 工具需要 Lichii 可执行文件旁有 nxformat.dll。\n\n%1</translation>
+    </message>
+    <message>
+        <source>Updates and DLC</source>
+        <translation>更新与 DLC</translation>
+    </message>
+    <message>
+        <source>Base game · v%1</source>
+        <translation>基础游戏 · v%1</translation>
+    </message>
+    <message>
+        <source>DLC · %1</source>
+        <translation>DLC · %1</translation>
+    </message>
+    <message>
+        <source>Update v%1</source>
+        <translation>更新 v%1</translation>
+    </message>
+    <message>
+        <source>Version %1</source>
+        <translation>版本 %1</translation>
+    </message>
+    <message>
+        <source>Remove %1?</source>
+        <translation>移除 %1？</translation>
+    </message>
+    <message>
+        <source>It is removed from the archive in place. The base game and the other content stay.</source>
+        <translation>将从归档中就地移除。基础游戏和其它内容保留。</translation>
+    </message>
+    <message>
+        <source>%1 was removed from the NX archive.</source>
+        <translation>已从 NX 归档中移除 %1。</translation>
+    </message>
+    <message>
+        <source>Saving into the NX archive</source>
+        <translation>正在保存到 NX 归档</translation>
+    </message>
+    <message>
+        <source>Preparing</source>
+        <translation>正在准备</translation>
+    </message>
+    <message>
+        <source>Finishing</source>
+        <translation>正在收尾</translation>
+    </message>
+    <message>
+        <source>%1 · %2 elapsed</source>
+        <translation>%1 · 已用 %2</translation>
     </message>
 </context>
 <context>
@@ -21278,6 +21590,34 @@ Would you like to manually select a portable folder to use?</source>
         <source>Export</source>
         <translation>导出</translation>
     </message>
+    <message>
+        <source>Ryujinx save %1</source>
+        <translation>Ryujinx 存档 %1</translation>
+    </message>
+    <message>
+        <source>Keep Lichii’s save</source>
+        <translation>保留 Lichii 的存档</translation>
+    </message>
+    <message>
+        <source>Keep Ryujinx’s save</source>
+        <translation>保留 Ryujinx 的存档</translation>
+    </message>
+    <message>
+        <source>Close the game in both apps first.</source>
+        <translation>请先关闭两个应用中的游戏。</translation>
+    </message>
+    <message>
+        <source>Link saves</source>
+        <translation>链接存档</translation>
+    </message>
+    <message>
+        <source>Reset to zero…</source>
+        <translation>重置为零…</translation>
+    </message>
+    <message>
+        <source>Closing this stops the build</source>
+        <translation>关闭会停止构建</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -22647,6 +22987,18 @@ Would you like to manually select a portable folder to use?</source>
         <source>Lichii scans it and lists its games in your library</source>
         <translation>Lichii 会扫描并列出其中的游戏</translation>
     </message>
+    <message>
+        <source>First launch after a driver update takes longer</source>
+        <translation>驱动更新后的首次启动会更久</translation>
+    </message>
+    <message>
+        <source>Precompile All Shaders is on for this game · right-click it in the library to turn off</source>
+        <translation>此游戏已开启“预编译所有着色器” · 在库中右键可关闭</translation>
+    </message>
+    <message>
+        <source>Precache Shaders is on in Graphics settings</source>
+        <translation>图形设置中已开启“预编译着色器”</translation>
+    </message>
 </context>
 <context>
     <name>Tints</name>
@@ -22819,6 +23171,10 @@ Would you like to manually select a portable folder to use?</source>
         <source>Extra graphics</source>
         <translation>额外图形</translation>
     </message>
+    <message>
+        <source>Could not download %1.\nError code: %2.</source>
+        <translation>无法下载 %1。\n错误代码：%2。</translation>
+    </message>
 </context>
 <context>
     <name>Mode</name>
@@ -22860,6 +23216,18 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>No updates or DLC</source>
         <translation>没有更新或 DLC</translation>
+    </message>
+    <message>
+        <source>Downloading from %1…</source>
+        <translation>正在从 %1 下载…</translation>
+    </message>
+    <message>
+        <source>Starting the download…</source>
+        <translation>正在开始下载…</translation>
+    </message>
+    <message>
+        <source>Then checking the ZIP and installing the mod…</source>
+        <translation>接着检查 ZIP 并安装 mod…</translation>
     </message>
 </context>
 <context>
@@ -22907,6 +23275,18 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Enable Ring-Con with Joy-Con driver</source>
         <translation>使用 Joy-Con 驱动启用 Ring-Con</translation>
+    </message>
+    <message>
+        <source>To go back, use Help › Restore My Previous Settings.</source>
+        <translation>要还原，请使用 帮助 › 恢复我之前的设置。</translation>
+    </message>
+    <message>
+        <source>To use the recommended settings again, use Help › Apply Recommended Settings.</source>
+        <translation>要再次使用推荐设置，请使用 帮助 › 应用推荐设置。</translation>
+    </message>
+    <message>
+        <source>Enter a game name first so the icon can be found.</source>
+        <translation>请先输入游戏名称，以便查找图标。</translation>
     </message>
 </context>
 <context>
@@ -23301,6 +23681,26 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Rendered in order</source>
         <translation>按顺序渲染</translation>
+    </message>
+    <message>
+        <source>%1/%2 members · connected</source>
+        <translation>%1/%2 名成员 · 已连接</translation>
+    </message>
+    <message>
+        <source>The file does not match the checksum GitHub published for it, so it was not saved.</source>
+        <translation>文件与 GitHub 发布的校验和不符，因此未保存。</translation>
+    </message>
+    <message>
+        <source>Could not commit to %1.</source>
+        <translation>无法提交到 %1。</translation>
+    </message>
+    <message>
+        <source>Could not reach the icon sources. Check your connection and try again.</source>
+        <translation>无法访问图标来源。请检查网络连接后重试。</translation>
+    </message>
+    <message>
+        <source>Searching for an icon failed unexpectedly: %1.</source>
+        <translation>搜索图标时发生意外错误：%1。</translation>
     </message>
 </context>
 <context>
@@ -23815,6 +24215,10 @@ Would you like to manually select a portable folder to use?</source>
         <source>Page %1 of %2</source>
         <translation>第 %1 页，共 %2 页</translation>
     </message>
+    <message>
+        <source>Frame time %1 ms · min %2 · max %3</source>
+        <translation>帧时间 %1 ms · 最小 %2 · 最大 %3</translation>
+    </message>
 </context>
 <context>
     <name>QJsonDocument</name>
@@ -23833,6 +24237,65 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>The report may have been accepted. Only retry this unchanged draft explicitly.</source>
         <translation>报告可能已被接受。只能手动重试这份未改动的草稿。</translation>
+    </message>
+</context>
+<context>
+    <name>GameTree</name>
+    <message>
+        <source>Columns</source>
+        <translation>列</translation>
+    </message>
+</context>
+<context>
+    <name>HeroArt</name>
+    <message>
+        <source>Starting game</source>
+        <translation>正在启动游戏</translation>
+    </message>
+    <message>
+        <source>v%1</source>
+        <translation>v%1</translation>
+    </message>
+</context>
+<context>
+    <name>OfferSet</name>
+    <message>
+        <source>%1 @ %2</source>
+        <translation>%1 @ %2</translation>
+    </message>
+    <message>
+        <source>Source</source>
+        <translation>来源</translation>
+    </message>
+    <message>
+        <source>License</source>
+        <translation>许可</translation>
+    </message>
+    <message>
+        <source>Not declared</source>
+        <translation>未声明</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>文件</translation>
+    </message>
+</context>
+<context>
+    <name>QDir</name>
+    <message>
+        <source>The new details were written into the NX archive, so they show on every PC that opens it.</source>
+        <translation>新信息已写入 NX 归档，所有打开它的 PC 都能看到。</translation>
+    </message>
+</context>
+<context>
+    <name>QGuiApplication</name>
+    <message>
+        <source>Lichii will close, install the update and start again. The previous version, settings and data are kept. Restart now?</source>
+        <translation>Lichii 将关闭、安装更新并重新启动。旧版本、设置和数据都会保留。现在重启？</translation>
+    </message>
+    <message>
+        <source>Could not write to %1.</source>
+        <translation>无法写入 %1。</translation>
     </message>
 </context>
 </TS>
