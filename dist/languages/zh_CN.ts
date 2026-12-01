@@ -4580,6 +4580,486 @@ Takes effect after restarting the game.</source>
         <source>Add a profile</source>
         <translation>添加配置档</translation>
     </message>
+    <message>
+        <source>Changes reach the running game after it restarts.</source>
+        <translation>更改会在游戏重启后生效。</translation>
+    </message>
+    <message>
+        <source>Current</source>
+        <translation>当前</translation>
+    </message>
+    <message>
+        <source>Make current</source>
+        <translation>设为当前</translation>
+    </message>
+    <message>
+        <source>Clear all</source>
+        <translation>全部清除</translation>
+    </message>
+    <message>
+        <source>Restore defaults</source>
+        <translation>恢复默认值</translation>
+    </message>
+    <message>
+        <source>Clear all\nRestore defaults</source>
+        <translation>全部清除\n恢复默认值</translation>
+    </message>
+    <message>
+        <source>Display, speed and audio</source>
+        <translation>显示、速度和音频</translation>
+    </message>
+    <message>
+        <source>Multiplayer and TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Window and library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Restore default</source>
+        <translation>恢复默认</translation>
+    </message>
+    <message>
+        <source>Not set</source>
+        <translation>未设置</translation>
+    </message>
+    <message>
+        <source>Keyboard: %1</source>
+        <translation>键盘：%1</translation>
+    </message>
+    <message>
+        <source>not set</source>
+        <translation>未设置</translation>
+    </message>
+    <message>
+        <source>Controller: %1</source>
+        <translation>手柄：%1</translation>
+    </message>
+    <message>
+        <source>Binding actions</source>
+        <translation>绑定操作</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>编辑</translation>
+    </message>
+    <message>
+        <source>Press a controller chord while its binding is waiting. A timeout or conflict keeps the prior binding.</source>
+        <translation>保持绑定等待时按下手柄组合键。超时或冲突会保留原绑定。</translation>
+    </message>
+    <message>
+        <source>Controller chord</source>
+        <translation>手柄组合键</translation>
+    </message>
+    <message>
+        <source>Picks for your GPU</source>
+        <translation>为你的 GPU 推荐</translation>
+    </message>
+    <message>
+        <source>Older or integrated GPUs</source>
+        <translation>较旧或集成 GPU</translation>
+    </message>
+    <message>
+        <source>Most gaming laptops</source>
+        <translation>大多数游戏笔记本</translation>
+    </message>
+    <message>
+        <source>Desktop GPUs</source>
+        <translation>台式机 GPU</translation>
+    </message>
+    <message>
+        <source>No GPU identified</source>
+        <translation>未识别到 GPU</translation>
+    </message>
+    <message>
+        <source> → %1</source>
+        <translation> → %1</translation>
+    </message>
+    <message>
+        <source>Look and language</source>
+        <translation>外观与语言</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>深色</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>浅色</translation>
+    </message>
+    <message>
+        <source>Choose the launcher appearance</source>
+        <translation>选择启动器外观</translation>
+    </message>
+    <message>
+        <source>Look</source>
+        <translation>外观</translation>
+    </message>
+    <message>
+        <source>Launcher language</source>
+        <translation>启动器语言</translation>
+    </message>
+    <message>
+        <source>Menus and settings. Games use System › Language.</source>
+        <translation>菜单与设置。游戏使用 系统 › 语言。</translation>
+    </message>
+    <message>
+        <source>While you play</source>
+        <translation>游玩时</translation>
+    </message>
+    <message>
+        <source>Pause when Lichii is in the background</source>
+        <translation>Lichii 在后台时暂停</translation>
+    </message>
+    <message>
+        <source>The game waits while you use another window</source>
+        <translation>使用其它窗口时游戏会暂停</translation>
+    </message>
+    <message>
+        <source>Ask before stopping a game</source>
+        <translation>停止游戏前询问</translation>
+    </message>
+    <message>
+        <source>Unsaved progress is lost when a game stops</source>
+        <translation>停止游戏会丢失未保存进度</translation>
+    </message>
+    <message>
+        <source>Updates and privacy</source>
+        <translation>更新与隐私</translation>
+    </message>
+    <message>
+        <source>Check for updates when Lichii starts</source>
+        <translation>Lichii 启动时检查更新</translation>
+    </message>
+    <message>
+        <source>Show the current game in Discord</source>
+        <translation>在 Discord 中显示当前游戏</translation>
+    </message>
+    <message>
+        <source>Your friends see what you play</source>
+        <translation>好友能看到你在玩什么</translation>
+    </message>
+    <message>
+        <source>Find screenshots, diagnostics, Gamemode and Reset all settings under Advanced.</source>
+        <translation>截图、诊断、游戏模式和“重置所有设置”在“高级”中。</translation>
+    </message>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Run the setup again: keys, firmware, folders, controller, preset</source>
+        <translation>重新运行设置向导：密钥、固件、文件夹、手柄、预设</translation>
+    </message>
+    <message>
+        <source>Add folder</source>
+        <translation>添加文件夹</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Update and DLC folders</source>
+        <translation>更新与 DLC 文件夹</translation>
+    </message>
+    <message>
+        <source>Open location</source>
+        <translation>打开位置</translation>
+    </message>
+    <message>
+        <source>Remove folder</source>
+        <translation>移除文件夹</translation>
+    </message>
+    <message>
+        <source>Updates and DLC here apply without installing</source>
+        <translation>这里的更新和 DLC 无需安装即可生效</translation>
+    </message>
+    <message>
+        <source>No update and DLC folders</source>
+        <translation>没有更新和 DLC 文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii reads updates and DLC from them without installing</source>
+        <translation>Lichii 会从中读取更新和 DLC，无需安装</translation>
+    </message>
+    <message>
+        <source>Removing a folder does not delete its files.</source>
+        <translation>移除文件夹不会删除其中的文件。</translation>
+    </message>
+    <message>
+        <source>Removing a folder</source>
+        <translation>移除文件夹</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Custom graphics settings</source>
+        <translation>自定义图形设置</translation>
+    </message>
+    <message>
+        <source>%1: %2 resolution, %3, %4. Game overrides stay.</source>
+        <translation>%1：%2 分辨率，%3，%4。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>FPS limit</source>
+        <translation>FPS 上限</translation>
+    </message>
+    <message>
+        <source>VSync mode</source>
+        <translation>VSync 模式</translation>
+    </message>
+    <message>
+        <source>Picture</source>
+        <translation>画面</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>%1× native · %2p handheld / %3p docked</source>
+        <translation>%1× 原生 · %2p 掌机 / %3p 底座</translation>
+    </message>
+    <message>
+        <source>RCAS sharpness</source>
+        <translation>RCAS 锐化</translation>
+    </message>
+    <message>
+        <source>How the image fits the window</source>
+        <translation>画面如何适应窗口</translation>
+    </message>
+    <message>
+        <source>Game DLSS</source>
+        <translation>游戏 DLSS</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS</source>
+        <translation>NVIDIA DLSS</translation>
+    </message>
+    <message>
+        <source>FSR 4</source>
+        <translation>FSR 4</translation>
+    </message>
+    <message>
+        <source>Game upscaling</source>
+        <translation>游戏上采样</translation>
+    </message>
+    <message>
+        <source>Replaces the upscaler a game ships with. Only what this PC supports.</source>
+        <translation>替换游戏自带的上采样器。仅限本机支持的方式。</translation>
+    </message>
+    <message>
+        <source>Smoothness and display</source>
+        <translation>流畅度与显示</translation>
+    </message>
+    <message>
+        <source>HDR output</source>
+        <translation>HDR 输出</translation>
+    </message>
+    <message>
+        <source>Unavailable without an HDR-capable display and Vulkan.</source>
+        <translation>需要支持 HDR 的显示器和 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Fullscreen when a game starts</source>
+        <translation>游戏启动时全屏</translation>
+    </message>
+    <message>
+        <source>Click a binding, then press the button on your controller</source>
+        <translation>点击一个绑定，然后按下手柄上的按键</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>P%1</source>
+        <translation>P%1</translation>
+    </message>
+    <message>
+        <source>Player %1</source>
+        <translation>玩家 %1</translation>
+    </message>
+    <message>
+        <source>Profile: none</source>
+        <translation>配置档：无</translation>
+    </message>
+    <message>
+        <source>Profile: %1</source>
+        <translation>配置档：%1</translation>
+    </message>
+    <message>
+        <source>Controller profile</source>
+        <translation>手柄配置档</translation>
+    </message>
+    <message>
+        <source>Controller type</source>
+        <translation>手柄类型</translation>
+    </message>
+    <message>
+        <source>What the game sees</source>
+        <translation>游戏看到的内容</translation>
+    </message>
+    <message>
+        <source>Input device</source>
+        <translation>输入设备</translation>
+    </message>
+    <message>
+        <source>Choose a connected controller</source>
+        <translation>选择一个已连接的手柄</translation>
+    </message>
+    <message>
+        <source>Gyro and touch from your controllers</source>
+        <translation>手柄的陀螺仪和触摸</translation>
+    </message>
+    <message>
+        <source>Rumble strength for this player</source>
+        <translation>此玩家的振动强度</translation>
+    </message>
+    <message>
+        <source>Player</source>
+        <translation>玩家</translation>
+    </message>
+    <message>
+        <source>1 controller connected</source>
+        <translation>已连接 1 个手柄</translation>
+    </message>
+    <message>
+        <source>%1 controllers connected</source>
+        <translation>已连接 %1 个手柄</translation>
+    </message>
+    <message>
+        <source>Controller and profile</source>
+        <translation>手柄与配置档</translation>
+    </message>
+    <message>
+        <source>All players</source>
+        <translation>所有玩家</translation>
+    </message>
+    <message>
+        <source>The player picked above; players connect in order</source>
+        <translation>上面选中的玩家；玩家按顺序连接</translation>
+    </message>
+    <message>
+        <source>Rumble on or off, and per-controller tests</source>
+        <translation>振动开关，以及每个手柄的测试</translation>
+    </message>
+    <message>
+        <source>Choose docked or handheld mode</source>
+        <translation>选择底座或掌机模式</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Overlay</source>
+        <translation>覆盖层</translation>
+    </message>
+    <message>
+        <source>Edit keyboard and controller shortcuts</source>
+        <translation>编辑键盘和手柄快捷键</translation>
+    </message>
+    <message>
+        <source>Controller colours</source>
+        <translation>手柄颜色</translation>
+    </message>
+    <message>
+        <source>Left body</source>
+        <translation>左侧机身</translation>
+    </message>
+    <message>
+        <source>Left buttons</source>
+        <translation>左侧按键</translation>
+    </message>
+    <message>
+        <source>Right body</source>
+        <translation>右侧机身</translation>
+    </message>
+    <message>
+        <source>Right buttons</source>
+        <translation>右侧按键</translation>
+    </message>
+    <message>
+        <source>Left body, left buttons, right body, right buttons</source>
+        <translation>左侧机身、左侧按键、右侧机身、右侧按键</translation>
+    </message>
+    <message>
+        <source>Input devices</source>
+        <translation>输入设备</translation>
+    </message>
+    <message>
+        <source>The microphone games hear</source>
+        <translation>游戏能听到的麦克风</translation>
+    </message>
+    <message>
+        <source>Gain applied to the input</source>
+        <translation>输入增益</translation>
+    </message>
+    <message>
+        <source>Microphone volume</source>
+        <translation>麦克风音量</translation>
+    </message>
+    <message>
+        <source>Start a test and speak to check the input level</source>
+        <translation>开始测试并说话以检查输入电平</translation>
+    </message>
+    <message>
+        <source>Input level</source>
+        <translation>输入电平</translation>
+    </message>
+    <message>
+        <source>Move up</source>
+        <translation>上移</translation>
+    </message>
+    <message>
+        <source>Move down</source>
+        <translation>下移</translation>
+    </message>
+    <message>
+        <source>Scan subfolders</source>
+        <translation>扫描子文件夹</translation>
+    </message>
+    <message>
+        <source>Built-in location</source>
+        <translation>内置位置</translation>
+    </message>
+    <message>
+        <source>Subfolders</source>
+        <translation>子文件夹</translation>
+    </message>
+    <message>
+        <source>Subfolders scanned</source>
+        <translation>已扫描子文件夹</translation>
+    </message>
+    <message>
+        <source>%1 folders added</source>
+        <translation>已添加 %1 个文件夹</translation>
+    </message>
+    <message>
+        <source>1 folder added</source>
+        <translation>已添加 1 个文件夹</translation>
+    </message>
+    <message>
+        <source>Select game folder</source>
+        <translation>选择游戏文件夹</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -19002,6 +19482,58 @@ Would you like to manually select a portable folder to use?</source>
         <source>More for %1</source>
         <translation>%1 的更多内容</translation>
     </message>
+    <message>
+        <source>Restore default</source>
+        <translation>恢复默认</translation>
+    </message>
+    <message>
+        <source>Not set</source>
+        <translation>未设置</translation>
+    </message>
+    <message>
+        <source>Keyboard: %1</source>
+        <translation>键盘：%1</translation>
+    </message>
+    <message>
+        <source>not set</source>
+        <translation>未设置</translation>
+    </message>
+    <message>
+        <source>Controller: %1</source>
+        <translation>手柄：%1</translation>
+    </message>
+    <message>
+        <source>Binding actions</source>
+        <translation>绑定操作</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>编辑</translation>
+    </message>
+    <message>
+        <source>Look and language</source>
+        <translation>外观与语言</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>深色</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>浅色</translation>
+    </message>
+    <message>
+        <source>Move up</source>
+        <translation>上移</translation>
+    </message>
+    <message>
+        <source>Move down</source>
+        <translation>下移</translation>
+    </message>
+    <message>
+        <source>Scan subfolders</source>
+        <translation>扫描子文件夹</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -19844,6 +20376,246 @@ Would you like to manually select a portable folder to use?</source>
         <source>Manage profiles</source>
         <translation>管理配置档</translation>
     </message>
+    <message>
+        <source>Current</source>
+        <translation>当前</translation>
+    </message>
+    <message>
+        <source>Make current</source>
+        <translation>设为当前</translation>
+    </message>
+    <message>
+        <source>Press a controller chord while its binding is waiting. A timeout or conflict keeps the prior binding.</source>
+        <translation>保持绑定等待时按下手柄组合键。超时或冲突会保留原绑定。</translation>
+    </message>
+    <message>
+        <source>Controller chord</source>
+        <translation>手柄组合键</translation>
+    </message>
+    <message>
+        <source>Choose the launcher appearance</source>
+        <translation>选择启动器外观</translation>
+    </message>
+    <message>
+        <source>Look</source>
+        <translation>外观</translation>
+    </message>
+    <message>
+        <source>Launcher language</source>
+        <translation>启动器语言</translation>
+    </message>
+    <message>
+        <source>Menus and settings. Games use System › Language.</source>
+        <translation>菜单与设置。游戏使用 系统 › 语言。</translation>
+    </message>
+    <message>
+        <source>While you play</source>
+        <translation>游玩时</translation>
+    </message>
+    <message>
+        <source>Pause when Lichii is in the background</source>
+        <translation>Lichii 在后台时暂停</translation>
+    </message>
+    <message>
+        <source>The game waits while you use another window</source>
+        <translation>使用其它窗口时游戏会暂停</translation>
+    </message>
+    <message>
+        <source>Show the current game in Discord</source>
+        <translation>在 Discord 中显示当前游戏</translation>
+    </message>
+    <message>
+        <source>Your friends see what you play</source>
+        <translation>好友能看到你在玩什么</translation>
+    </message>
+    <message>
+        <source>Find screenshots, diagnostics, Gamemode and Reset all settings under Advanced.</source>
+        <translation>截图、诊断、游戏模式和“重置所有设置”在“高级”中。</translation>
+    </message>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Run the setup again: keys, firmware, folders, controller, preset</source>
+        <translation>重新运行设置向导：密钥、固件、文件夹、手柄、预设</translation>
+    </message>
+    <message>
+        <source>Updates and DLC here apply without installing</source>
+        <translation>这里的更新和 DLC 无需安装即可生效</translation>
+    </message>
+    <message>
+        <source>No update and DLC folders</source>
+        <translation>没有更新和 DLC 文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii reads updates and DLC from them without installing</source>
+        <translation>Lichii 会从中读取更新和 DLC，无需安装</translation>
+    </message>
+    <message>
+        <source>Removing a folder does not delete its files.</source>
+        <translation>移除文件夹不会删除其中的文件。</translation>
+    </message>
+    <message>
+        <source>Removing a folder</source>
+        <translation>移除文件夹</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>How the image fits the window</source>
+        <translation>画面如何适应窗口</translation>
+    </message>
+    <message>
+        <source>Game upscaling</source>
+        <translation>游戏上采样</translation>
+    </message>
+    <message>
+        <source>Replaces the upscaler a game ships with. Only what this PC supports.</source>
+        <translation>替换游戏自带的上采样器。仅限本机支持的方式。</translation>
+    </message>
+    <message>
+        <source>Smoothness and display</source>
+        <translation>流畅度与显示</translation>
+    </message>
+    <message>
+        <source>Fullscreen when a game starts</source>
+        <translation>游戏启动时全屏</translation>
+    </message>
+    <message>
+        <source>Controller type</source>
+        <translation>手柄类型</translation>
+    </message>
+    <message>
+        <source>What the game sees</source>
+        <translation>游戏看到的内容</translation>
+    </message>
+    <message>
+        <source>Input device</source>
+        <translation>输入设备</translation>
+    </message>
+    <message>
+        <source>Choose a connected controller</source>
+        <translation>选择一个已连接的手柄</translation>
+    </message>
+    <message>
+        <source>Gyro and touch from your controllers</source>
+        <translation>手柄的陀螺仪和触摸</translation>
+    </message>
+    <message>
+        <source>Rumble strength for this player</source>
+        <translation>此玩家的振动强度</translation>
+    </message>
+    <message>
+        <source>Player</source>
+        <translation>玩家</translation>
+    </message>
+    <message>
+        <source>1 controller connected</source>
+        <translation>已连接 1 个手柄</translation>
+    </message>
+    <message>
+        <source>%1 controllers connected</source>
+        <translation>已连接 %1 个手柄</translation>
+    </message>
+    <message>
+        <source>Controller and profile</source>
+        <translation>手柄与配置档</translation>
+    </message>
+    <message>
+        <source>All players</source>
+        <translation>所有玩家</translation>
+    </message>
+    <message>
+        <source>The player picked above; players connect in order</source>
+        <translation>上面选中的玩家；玩家按顺序连接</translation>
+    </message>
+    <message>
+        <source>Rumble on or off, and per-controller tests</source>
+        <translation>振动开关，以及每个手柄的测试</translation>
+    </message>
+    <message>
+        <source>Choose docked or handheld mode</source>
+        <translation>选择底座或掌机模式</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Overlay</source>
+        <translation>覆盖层</translation>
+    </message>
+    <message>
+        <source>Edit keyboard and controller shortcuts</source>
+        <translation>编辑键盘和手柄快捷键</translation>
+    </message>
+    <message>
+        <source>Controller colours</source>
+        <translation>手柄颜色</translation>
+    </message>
+    <message>
+        <source>Left body</source>
+        <translation>左侧机身</translation>
+    </message>
+    <message>
+        <source>Left buttons</source>
+        <translation>左侧按键</translation>
+    </message>
+    <message>
+        <source>Right body</source>
+        <translation>右侧机身</translation>
+    </message>
+    <message>
+        <source>Right buttons</source>
+        <translation>右侧按键</translation>
+    </message>
+    <message>
+        <source>Left body, left buttons, right body, right buttons</source>
+        <translation>左侧机身、左侧按键、右侧机身、右侧按键</translation>
+    </message>
+    <message>
+        <source>Input devices</source>
+        <translation>输入设备</translation>
+    </message>
+    <message>
+        <source>The microphone games hear</source>
+        <translation>游戏能听到的麦克风</translation>
+    </message>
+    <message>
+        <source>Gain applied to the input</source>
+        <translation>输入增益</translation>
+    </message>
+    <message>
+        <source>Microphone volume</source>
+        <translation>麦克风音量</translation>
+    </message>
+    <message>
+        <source>Start a test and speak to check the input level</source>
+        <translation>开始测试并说话以检查输入电平</translation>
+    </message>
+    <message>
+        <source>Input level</source>
+        <translation>输入电平</translation>
+    </message>
+    <message>
+        <source>Built-in location</source>
+        <translation>内置位置</translation>
+    </message>
+    <message>
+        <source>Subfolders</source>
+        <translation>子文件夹</translation>
+    </message>
+    <message>
+        <source>Subfolders scanned</source>
+        <translation>已扫描子文件夹</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -19854,6 +20626,92 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>New profile</source>
         <translation>新建配置档</translation>
+    </message>
+    <message>
+        <source>Updates and privacy</source>
+        <translation>更新与隐私</translation>
+    </message>
+    <message>
+        <source>Check for updates when Lichii starts</source>
+        <translation>Lichii 启动时检查更新</translation>
+    </message>
+    <message>
+        <source>Custom graphics settings</source>
+        <translation>自定义图形设置</translation>
+    </message>
+    <message>
+        <source>%1: %2 resolution, %3, %4. Game overrides stay.</source>
+        <translation>%1：%2 分辨率，%3，%4。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>FPS limit</source>
+        <translation>FPS 上限</translation>
+    </message>
+    <message>
+        <source>VSync mode</source>
+        <translation>VSync 模式</translation>
+    </message>
+    <message>
+        <source>Player %1</source>
+        <translation>玩家 %1</translation>
+    </message>
+    <message>
+        <source>Profile: none</source>
+        <translation>配置档：无</translation>
+    </message>
+    <message>
+        <source>Profile: %1</source>
+        <translation>配置档：%1</translation>
+    </message>
+    <message>
+        <source>Controller profile</source>
+        <translation>手柄配置档</translation>
+    </message>
+</context>
+<context>
+    <name>Tints</name>
+    <message>
+        <source>Ask before stopping a game</source>
+        <translation>停止游戏前询问</translation>
+    </message>
+    <message>
+        <source>Unsaved progress is lost when a game stops</source>
+        <translation>停止游戏会丢失未保存进度</translation>
+    </message>
+    <message>
+        <source>Picture</source>
+        <translation>画面</translation>
+    </message>
+    <message>
+        <source>Game DLSS</source>
+        <translation>游戏 DLSS</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS</source>
+        <translation>NVIDIA DLSS</translation>
+    </message>
+    <message>
+        <source>FSR 4</source>
+        <translation>FSR 4</translation>
+    </message>
+    <message>
+        <source>HDR output</source>
+        <translation>HDR 输出</translation>
+    </message>
+    <message>
+        <source>Unavailable without an HDR-capable display and Vulkan.</source>
+        <translation>需要支持 HDR 的显示器和 Vulkan。</translation>
+    </message>
+</context>
+<context>
+    <name>Settings</name>
+    <message>
+        <source>%1× native · %2p handheld / %3p docked</source>
+        <translation>%1× 原生 · %2p 掌机 / %3p 底座</translation>
+    </message>
+    <message>
+        <source>RCAS sharpness</source>
+        <translation>RCAS 锐化</translation>
     </message>
 </context>
 </TS>
