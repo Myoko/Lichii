@@ -5192,6 +5192,16 @@ Takes effect after restarting the game.</source>
         <source>Select game folder</source>
         <translation>选择游戏文件夹</translation>
     </message>
+    <message>
+        <source>Clear all
+Restore defaults</source>
+        <translation>全部清除
+恢复默认值</translation>
+    </message>
+    <message>
+        <source>Clear all Restore defaults</source>
+        <translation>全部清除 恢复默认值</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -7954,6 +7964,10 @@ Current values are %1% and %2% respectively.</source>
         <source>Preview a local image as the game icon. Saved when you close Game Settings.</source>
         <translation>预览本地图片作为游戏图标。关闭游戏设置时保存。</translation>
     </message>
+    <message>
+        <source>Show the game&apos;s own icon again. Saved when you close Game Settings.</source>
+        <translation>重新显示游戏自带的图标。关闭游戏设置时保存。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -9953,6 +9967,30 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
     <message>
         <source>No games in your library yet</source>
         <translation>游戏库中还没有游戏</translation>
+    </message>
+    <message>
+        <source>Play	Enter</source>
+        <translation>游玩	Enter</translation>
+    </message>
+    <message>
+        <source>Play Enter</source>
+        <translation>游玩 Enter</translation>
+    </message>
+    <message>
+        <source>Game settings	Ctrl+E</source>
+        <translation>游戏设置	Ctrl+E</translation>
+    </message>
+    <message>
+        <source>Game settings Ctrl+E</source>
+        <translation>游戏设置 Ctrl+E</translation>
+    </message>
+    <message>
+        <source>Add to favourites	F</source>
+        <translation>添加到收藏夹	F</translation>
+    </message>
+    <message>
+        <source>Add to favourites F</source>
+        <translation>添加到收藏夹 F</translation>
     </message>
 </context>
 <context>
@@ -13141,6 +13179,22 @@ Remove and sign out those sign-ins? Keep them if the profiles are in another NAN
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
     </message>
+    <message>
+        <source>%1
+
+The NUP was not changed.</source>
+        <translation>%1
+
+NUP 未被更改。</translation>
+    </message>
+    <message>
+        <source>%1  The NUP was not changed.</source>
+        <translation>%1  NUP 未被更改。</translation>
+    </message>
+    <message>
+        <source> FlyHigh can&apos;t run yet (its model is not downloaded, or the log says why), so Lichii Optical Flow runs instead. Use the gear next to FlyHigh to open its settings.</source>
+        <translation> FlyHigh 暂时无法运行（模型尚未下载，或日志中已说明原因），因此改用 Lichii 光流。点击 FlyHigh 旁的齿轮可打开其设置。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -15344,6 +15398,26 @@ This is recommended on devices with space constraints.</source>
     <message>
         <source>Decryption Keys were successfully installed.</source>
         <translation>解密密钥已成功安装。</translation>
+    </message>
+    <message>
+        <source>Unable to read the key directory.</source>
+        <translation>无法读取密钥目录。</translation>
+    </message>
+    <message>
+        <source>Verify your key file has a .keys extension and try again.</source>
+        <translation>请确认密钥文件扩展名为 .keys 后重试。</translation>
+    </message>
+    <message>
+        <source>Decryption Keys failed to initialize. Update your dumping tools and dump the keys again.</source>
+        <translation>解密密钥初始化失败。请更新转储工具并重新转储密钥。</translation>
+    </message>
+    <message>
+        <source>1 file is corrupt or missing: %1</source>
+        <translation>1 个文件损坏或缺失：%1</translation>
+    </message>
+    <message>
+        <source>%1 files are corrupt or missing: %2</source>
+        <translation>%1 个文件损坏或缺失：%2</translation>
     </message>
 </context>
 <context>
@@ -19122,6 +19196,18 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>%1 · %2 elapsed</source>
         <translation>%1 · 已用 %2</translation>
     </message>
+    <message>
+        <source>The NX tools need nxformat.dll next to the Lichii executable.
+
+%1</source>
+        <translation>NX 工具需要 Lichii 可执行文件旁有 nxformat.dll。
+
+%1</translation>
+    </message>
+    <message>
+        <source>The NX tools need nxformat.dll next to the Lichii executable.  %1</source>
+        <translation>NX 工具需要 Lichii 可执行文件旁有 nxformat.dll。  %1</translation>
+    </message>
 </context>
 <context>
     <name>ModStore::Dialog</name>
@@ -21618,6 +21704,26 @@ Would you like to manually select a portable folder to use?</source>
         <source>Closing this stops the build</source>
         <translation>关闭会停止构建</translation>
     </message>
+    <message>
+        <source>Send the report privately to the Lichii maintainers. It includes a frame&apos;s game textures and shaders. User names in paths and online service settings are left out.</source>
+        <translation>私下把报告发送给 Lichii 维护者。其中包含一帧的游戏纹理和着色器。路径中的用户名和在线服务设置会被排除。</translation>
+    </message>
+    <message>
+        <source>Remove this game&apos;s custom configuration</source>
+        <translation>移除此游戏的自定义配置</translation>
+    </message>
+    <message>
+        <source>Remove this game&apos;s custom configuration and close Game Settings?</source>
+        <translation>移除此游戏的自定义配置并关闭游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove from library	Del</source>
+        <translation>从库中移除	Del</translation>
+    </message>
+    <message>
+        <source>Remove from library Del</source>
+        <translation>从库中移除 Del</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -22896,6 +23002,14 @@ Would you like to manually select a portable folder to use?</source>
         <source>Effect values</source>
         <translation>效果数值</translation>
     </message>
+    <message>
+        <source>If there are no updates or DLC installed, use the game&apos;s Library menu to install content.</source>
+        <translation>如果未安装更新或 DLC，请使用游戏的“库”菜单安装内容。</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -22998,6 +23112,10 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Precache Shaders is on in Graphics settings</source>
         <translation>图形设置中已开启“预编译着色器”</translation>
+    </message>
+    <message>
+        <source>Auto follows the game. The cap does not change a game&apos;s native frame rate.</source>
+        <translation>自动跟随游戏。上限不会改变游戏的原生帧率。</translation>
     </message>
 </context>
 <context>
@@ -23164,6 +23282,10 @@ Would you like to manually select a portable folder to use?</source>
         <source>Only what you change here differs from global.</source>
         <translation>此处只有你改动过的项才与全局不同。</translation>
     </message>
+    <message>
+        <source>Open this game&apos;s saves in the file manager.</source>
+        <translation>在文件管理器中打开此游戏的存档。</translation>
+    </message>
 </context>
 <context>
     <name>QTimer</name>
@@ -23174,6 +23296,16 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Could not download %1.\nError code: %2.</source>
         <translation>无法下载 %1。\n错误代码：%2。</translation>
+    </message>
+    <message>
+        <source>Could not download %1.
+Error code: %2.</source>
+        <translation>无法下载 %1。
+错误代码：%2。</translation>
+    </message>
+    <message>
+        <source>Could not download %1. Error code: %2.</source>
+        <translation>无法下载 %1。 错误代码：%2。</translation>
     </message>
 </context>
 <context>
@@ -23228,6 +23360,10 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Then checking the ZIP and installing the mod…</source>
         <translation>接着检查 ZIP 并安装 mod…</translation>
+    </message>
+    <message>
+        <source>Install them using the game&apos;s Library menu.</source>
+        <translation>使用游戏的“库”菜单进行安装。</translation>
     </message>
 </context>
 <context>
@@ -23441,6 +23577,10 @@ Would you like to manually select a portable folder to use?</source>
         <source>Detected from the game · %1 × %1</source>
         <translation>从游戏检测到 · %1 × %1</translation>
     </message>
+    <message>
+        <source>Use the game&apos;s icon</source>
+        <translation>使用游戏自带的图标</translation>
+    </message>
 </context>
 <context>
     <name>NxConvertDialog</name>
@@ -23643,6 +23783,20 @@ Would you like to manually select a portable folder to use?</source>
         <source>No matching settings</source>
         <translation>没有匹配的设置</translation>
     </message>
+    <message>
+        <source>The NUP was created:
+%1
+
+The original files are untouched; delete them if you no longer need them.</source>
+        <translation>已创建 NUP：
+%1
+
+原始文件未被改动；如不再需要可删除。</translation>
+    </message>
+    <message>
+        <source>The NUP was created: %1  The original files are untouched; delete them if you no longer need them.</source>
+        <translation>已创建 NUP： %1  原始文件未被改动；如不再需要可删除。</translation>
+    </message>
 </context>
 <context>
     <name>QString</name>
@@ -23701,6 +23855,58 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Searching for an icon failed unexpectedly: %1.</source>
         <translation>搜索图标时发生意外错误：%1。</translation>
+    </message>
+    <message>
+        <source>Firmware verification failed</source>
+        <translation>固件校验失败</translation>
+    </message>
+    <message>
+        <source>Copy list</source>
+        <translation>复制列表</translation>
+    </message>
+    <message>
+        <source>Clear this data?</source>
+        <translation>清除此数据？</translation>
+    </message>
+    <message>
+        <source>Clear saves?</source>
+        <translation>清除存档？</translation>
+    </message>
+    <message>
+        <source>Clear saves</source>
+        <translation>清除存档</translation>
+    </message>
+    <message>
+        <source>Clear installed games, updates and DLC?</source>
+        <translation>清除已安装的游戏、更新和 DLC？</translation>
+    </message>
+    <message>
+        <source>Clear firmware and system data?</source>
+        <translation>清除固件和系统数据？</translation>
+    </message>
+    <message>
+        <source>Clear mods?</source>
+        <translation>清除 mod？</translation>
+    </message>
+    <message>
+        <source>Clear mods</source>
+        <translation>清除 mod</translation>
+    </message>
+    <message>
+        <source>Clear shaders?</source>
+        <translation>清除着色器？</translation>
+    </message>
+    <message>
+        <source>Clear shaders</source>
+        <translation>清除着色器</translation>
+    </message>
+    <message>
+        <source>The selected profile&apos;s saves are deleted. This cannot be undone, and Lichii asks once more.</source>
+        <translation>所选配置档的存档将被删除。此操作无法撤销，Lichii 会再确认一次。</translation>
+    </message>
+    <message>
+        <source>These files are deleted. This cannot be undone, and Lichii asks once more.</source>
+        <translation>这些文件将被删除。此操作无法撤销，Lichii 会再确认一次。</translation>
     </message>
 </context>
 <context>
@@ -23820,6 +24026,14 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Install files to NAND…</source>
         <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Show menu bar Alt</source>
+        <translation>显示菜单栏 Alt</translation>
     </message>
 </context>
 <context>
@@ -24098,6 +24312,10 @@ Would you like to manually select a portable folder to use?</source>
         <source>Now</source>
         <translation>现在</translation>
     </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
 </context>
 <context>
     <name>SettingsColor</name>
@@ -24128,6 +24346,10 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Now</source>
         <translation>现在</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
     </message>
 </context>
 <context>
@@ -24296,6 +24518,10 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Could not write to %1.</source>
         <translation>无法写入 %1。</translation>
+    </message>
+    <message>
+        <source>Verification failed</source>
+        <translation>校验失败</translation>
     </message>
 </context>
 </TS>
