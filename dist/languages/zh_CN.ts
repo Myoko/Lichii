@@ -12333,6 +12333,126 @@ Remove and sign out those sign-ins? Keep them if the profiles are in another NAN
         <source>Preserve Window Size Across Sessions</source>
         <translation>跨会话保持窗口大小</translation>
     </message>
+    <message>
+        <source>This game plays online through NextRupees. Sign in to Nextendo again in Configure &gt; Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
+        <translation>此游戏通过 NextRupees 在线游玩。请在 配置 &gt; 网络 中重新登录 Nextendo 并允许，然后在 Nextendo 应用的 NextRupees 页面开启在线游玩。</translation>
+    </message>
+    <message>
+        <source>In-game Menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Quick controls</source>
+        <translation>快速控制</translation>
+    </message>
+    <message>
+        <source>Renderer</source>
+        <translation>渲染器</translation>
+    </message>
+    <message>
+        <source>Cycle renderer</source>
+        <translation>切换渲染器</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Scaling filter</source>
+        <translation>缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Cycle anti-aliasing</source>
+        <translation>切换抗锯齿</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Enable frame generation</source>
+        <translation>启用帧生成</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Enable effects</source>
+        <translation>启用效果</translation>
+    </message>
+    <message>
+        <source>Configure Effects…</source>
+        <translation>配置效果…</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Reset volume</source>
+        <translation>重置音量</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Toggle speed limit</source>
+        <translation>切换速度限制</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Firmware not installed</source>
+        <translation>未安装固件</translation>
+    </message>
+    <message>
+        <source>Multiplayer</source>
+        <translation>多人游戏</translation>
+    </message>
+    <message>
+        <source>No recent messages</source>
+        <translation>没有最近消息</translation>
+    </message>
+    <message>
+        <source>Emulation</source>
+        <translation>模拟</translation>
+    </message>
+    <message>
+        <source>View</source>
+        <translation>视图</translation>
+    </message>
+    <message>
+        <source>The next game starts when this finishes</source>
+        <translation>完成此操作后启动下一个游戏</translation>
+    </message>
+    <message>
+        <source>This game needs firmware</source>
+        <translation>此游戏需要固件</translation>
+    </message>
+    <message>
+        <source>This game may use system files from firmware, and none is installed. Install firmware, or start without it.</source>
+        <translation>此游戏可能使用固件中的系统文件，但未安装固件。请安装固件，或不使用固件启动。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -14324,6 +14444,18 @@ This is recommended on devices with space constraints.</source>
     <message>
         <source>Who plays</source>
         <translation>谁来游玩</translation>
+    </message>
+    <message>
+        <source>%1 GB</source>
+        <translation>%1 GB</translation>
+    </message>
+    <message>
+        <source>%1 MB</source>
+        <translation>%1 MB</translation>
+    </message>
+    <message>
+        <source>%1 KB</source>
+        <translation>%1 KB</translation>
     </message>
 </context>
 <context>
@@ -16417,6 +16549,26 @@ or click to browse</source>
         <translation>把图标拖到这里
 或点击选择</translation>
     </message>
+    <message>
+        <source>Drop an image here or click to choose one</source>
+        <translation>将图片拖到这里，或点击选择</translation>
+    </message>
+    <message>
+        <source>Change</source>
+        <translation>更改</translation>
+    </message>
+    <message>
+        <source>Drop to use</source>
+        <translation>放开以使用</translation>
+    </message>
+    <message>
+        <source>Add an icon</source>
+        <translation>添加图标</translation>
+    </message>
+    <message>
+        <source>Release to use</source>
+        <translation>松开以使用</translation>
+    </message>
 </context>
 <context>
     <name>IconSearch</name>
@@ -16763,6 +16915,34 @@ or click to browse</source>
         <location line="+23"/>
         <source>%1%</source>
         <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Preparing…</source>
+        <translation>正在准备…</translation>
+    </message>
+    <message>
+        <source>%1 of %2</source>
+        <translation>%1 / %2</translation>
+    </message>
+    <message>
+        <source> · %1 of %2 files</source>
+        <translation> · %1 / %2 个文件</translation>
+    </message>
+    <message>
+        <source> · %1 MB/s</source>
+        <translation> · %1 MB/s</translation>
+    </message>
+    <message>
+        <source>About %1 s left</source>
+        <translation>约剩 %1 秒</translation>
+    </message>
+    <message>
+        <source>About %1 min left</source>
+        <translation>约剩 %1 分钟</translation>
+    </message>
+    <message>
+        <source>Cancelling…</source>
+        <translation>正在取消…</translation>
     </message>
 </context>
 <context>
@@ -20034,6 +20214,74 @@ Would you like to manually select a portable folder to use?</source>
         <source>Embedded</source>
         <translation>内嵌</translation>
     </message>
+    <message>
+        <source>Base</source>
+        <translation>基础</translation>
+    </message>
+    <message>
+        <source>Remove from the archive</source>
+        <translation>从归档中移除</translation>
+    </message>
+    <message>
+        <source>Remove %1</source>
+        <translation>移除 %1</translation>
+    </message>
+    <message>
+        <source>Add update folder…</source>
+        <translation>添加更新文件夹…</translation>
+    </message>
+    <message>
+        <source>Add NSP or XCI…</source>
+        <translation>添加 NSP 或 XCI…</translation>
+    </message>
+    <message>
+        <source>Changes rewrite the archive in place. Close the game first if it is running.</source>
+        <translation>更改会原地重写归档。如果游戏正在运行，请先关闭。</translation>
+    </message>
+    <message>
+        <source>Renderer</source>
+        <translation>渲染器</translation>
+    </message>
+    <message>
+        <source>Cycle renderer</source>
+        <translation>切换渲染器</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Scaling filter</source>
+        <translation>缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Cycle anti-aliasing</source>
+        <translation>切换抗锯齿</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Enable frame generation</source>
+        <translation>启用帧生成</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Enable effects</source>
+        <translation>启用效果</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -21212,6 +21460,30 @@ Would you like to manually select a portable folder to use?</source>
         <source>Removing a mod asks for confirmation. Installed updates and DLC are managed separately.</source>
         <translation>移除 mod 会请求确认。已安装的更新和 DLC 单独管理。</translation>
     </message>
+    <message>
+        <source>Base</source>
+        <translation>基础</translation>
+    </message>
+    <message>
+        <source>Remove from the archive</source>
+        <translation>从归档中移除</translation>
+    </message>
+    <message>
+        <source>Remove %1</source>
+        <translation>移除 %1</translation>
+    </message>
+    <message>
+        <source>Add update folder…</source>
+        <translation>添加更新文件夹…</translation>
+    </message>
+    <message>
+        <source>Add NSP or XCI…</source>
+        <translation>添加 NSP 或 XCI…</translation>
+    </message>
+    <message>
+        <source>Changes rewrite the archive in place. Close the game first if it is running.</source>
+        <translation>更改会原地重写归档。如果游戏正在运行，请先关闭。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -21381,6 +21653,34 @@ Would you like to manually select a portable folder to use?</source>
         <source>Manage installed mods and cheats</source>
         <translation>管理已安装的 mod 和作弊</translation>
     </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Firmware not installed</source>
+        <translation>未安装固件</translation>
+    </message>
+    <message>
+        <source>Multiplayer</source>
+        <translation>多人游戏</translation>
+    </message>
+    <message>
+        <source>No recent messages</source>
+        <translation>没有最近消息</translation>
+    </message>
+    <message>
+        <source>Emulation</source>
+        <translation>模拟</translation>
+    </message>
+    <message>
+        <source>View</source>
+        <translation>视图</translation>
+    </message>
 </context>
 <context>
     <name>Core</name>
@@ -21475,6 +21775,326 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Detecting icon…</source>
         <translation>正在检测图标…</translation>
+    </message>
+    <message>
+        <source>This game plays online through NextRupees. Sign in to Nextendo again in Configure &gt; Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
+        <translation>此游戏通过 NextRupees 在线游玩。请在 配置 &gt; 网络 中重新登录 Nextendo 并允许，然后在 Nextendo 应用的 NextRupees 页面开启在线游玩。</translation>
+    </message>
+</context>
+<context>
+    <name>CropDialog</name>
+    <message>
+        <source>Crop icon</source>
+        <translation>裁剪图标</translation>
+    </message>
+    <message>
+        <source>Drag the square to pick the part that becomes the icon.</source>
+        <translation>拖动方框选择作为图标的部分。</translation>
+    </message>
+    <message>
+        <source>Zoom</source>
+        <translation>缩放</translation>
+    </message>
+    <message>
+        <source>Zoom out</source>
+        <translation>缩小</translation>
+    </message>
+    <message>
+        <source>Zoom in</source>
+        <translation>放大</translation>
+    </message>
+    <message>
+        <source>Use this crop</source>
+        <translation>使用此裁剪</translation>
+    </message>
+</context>
+<context>
+    <name>ArchiveConvertDialog</name>
+    <message>
+        <source>Convert to a single file</source>
+        <translation>转换为单个文件</translation>
+    </message>
+    <message>
+        <source>Packs this game into one archive. The game itself is not changed.</source>
+        <translation>将此游戏打包为单个归档。游戏本身不会更改。</translation>
+    </message>
+    <message>
+        <source>NUP</source>
+        <translation>NUP</translation>
+    </message>
+    <message>
+        <source>Lichii archive for loose dumps. Fast to load, keeps updates.</source>
+        <translation>用于散装转储的 Lichii 归档。加载快，保留更新。</translation>
+    </message>
+    <message>
+        <source>NX</source>
+        <translation>NX</translation>
+    </message>
+    <message>
+        <source>Compressed archive from a dump, NUP, NSP or XCI.</source>
+        <translation>由转储、NUP、NSP 或 XCI 生成的压缩归档。</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation>文件</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>更改…</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>从</translation>
+    </message>
+    <message>
+        <source>To</source>
+        <translation>到</translation>
+    </message>
+    <message>
+        <source>Delete the original files while packing</source>
+        <translation>打包时删除原始文件</translation>
+    </message>
+    <message>
+        <source>Deletes each loose file once it is in the archive. This cannot be undone.</source>
+        <translation>每个散装文件进入归档后即删除。此操作无法撤销。</translation>
+    </message>
+    <message>
+        <source>Save the NUP as</source>
+        <translation>将 NUP 另存为</translation>
+    </message>
+    <message>
+        <source>Save the NX archive as</source>
+        <translation>将 NX 归档另存为</translation>
+    </message>
+    <message>
+        <source>NUP archive (*.nup)</source>
+        <translation>NUP 归档 (*.nup)</translation>
+    </message>
+    <message>
+        <source>A file with this name already exists.</source>
+        <translation>已存在同名文件。</translation>
+    </message>
+    <message>
+        <source>Not enough free space on this drive.</source>
+        <translation>此驱动器可用空间不足。</translation>
+    </message>
+    <message>
+        <source>About %1 · %2 free on this drive</source>
+        <translation>约 %1 · 此驱动器剩余 %2</translation>
+    </message>
+</context>
+<context>
+    <name>NupConvertDialog</name>
+    <message>
+        <source>Crop again</source>
+        <translation>重新裁剪</translation>
+    </message>
+    <message>
+        <source>Choose image…</source>
+        <translation>选择图片…</translation>
+    </message>
+    <message>
+        <source>Game name</source>
+        <translation>游戏名称</translation>
+    </message>
+    <message>
+        <source>Auto-detect: not found</source>
+        <translation>自动检测：未找到</translation>
+    </message>
+    <message>
+        <source>Auto-detect: %1</source>
+        <translation>自动检测：%1</translation>
+    </message>
+    <message>
+        <source>from the %1</source>
+        <translation>来自 %1</translation>
+    </message>
+    <message>
+        <source>Set manually</source>
+        <translation>手动设置</translation>
+    </message>
+    <message>
+        <source>Packed into the NUP</source>
+        <translation>已打包进 NUP</translation>
+    </message>
+    <message>
+        <source>That image could not be read.</source>
+        <translation>无法读取该图片。</translation>
+    </message>
+    <message>
+        <source>Custom image · %1 × %1</source>
+        <translation>自定义图片 · %1 × %1</translation>
+    </message>
+    <message>
+        <source>No icon found. Drop an image on the square.</source>
+        <translation>未找到图标。将图片拖到方框上。</translation>
+    </message>
+    <message>
+        <source>Detected from the game · %1 × %1</source>
+        <translation>从游戏检测到 · %1 × %1</translation>
+    </message>
+</context>
+<context>
+    <name>NxConvertDialog</name>
+    <message>
+        <source>Also pack these, found in the same folder</source>
+        <translation>同时打包同文件夹中发现的这些</translation>
+    </message>
+</context>
+<context>
+    <name>ArchiveEditDialog</name>
+    <message>
+        <source>Title and icon</source>
+        <translation>标题与图标</translation>
+    </message>
+    <message>
+        <source>Saved into %1, so every app that reads the file shows them.</source>
+        <translation>保存到 %1，所有读取该文件的应用都会显示它们。</translation>
+    </message>
+    <message>
+        <source>Find online…</source>
+        <translation>在线查找…</translation>
+    </message>
+    <message>
+        <source>Restore</source>
+        <translation>恢复</translation>
+    </message>
+    <message>
+        <source>Searching…</source>
+        <translation>正在搜索…</translation>
+    </message>
+    <message>
+        <source>256 × 256</source>
+        <translation>256 × 256</translation>
+    </message>
+    <message>
+        <source>Pixels per side of the icon stored in the archive</source>
+        <translation>归档中图标每边的像素数</translation>
+    </message>
+    <message>
+        <source>%1 × %1</source>
+        <translation>%1 × %1</translation>
+    </message>
+    <message>
+        <source>Icon size</source>
+        <translation>图标尺寸</translation>
+    </message>
+    <message>
+        <source>Names in other languages</source>
+        <translation>其它语言的名称</translation>
+    </message>
+    <message>
+        <source>None set · every language uses the name above</source>
+        <translation>未设置 · 所有语言都使用上面的名称</translation>
+    </message>
+    <message>
+        <source>%1 set · others use the name above</source>
+        <translation>已设置 %1 种 · 其它语言使用上面的名称</translation>
+    </message>
+    <message>
+        <source>Writes into the archive file. Game data stays untouched. Lichii-only artwork lives in Game settings → Artwork.</source>
+        <translation>写入归档文件。游戏数据不受影响。仅 Lichii 使用的封面图在“游戏设置 → 封面图”。</translation>
+    </message>
+    <message>
+        <source>Save to file</source>
+        <translation>保存到文件</translation>
+    </message>
+    <message>
+        <source>That image could not be converted.</source>
+        <translation>无法转换该图片。</translation>
+    </message>
+    <message>
+        <source>NX archive</source>
+        <translation>NX 归档</translation>
+    </message>
+    <message>
+        <source>Removed from the %1 when you save</source>
+        <translation>保存时从 %1 中移除</translation>
+    </message>
+    <message>
+        <source>Stored in the %1 · %2 × %2</source>
+        <translation>存储在 %1 · %2 × %2</translation>
+    </message>
+    <message>
+        <source>No icon. Drop an image on the square.</source>
+        <translation>没有图标。将图片拖到方框上。</translation>
+    </message>
+    <message>
+        <source>Undo the icon change</source>
+        <translation>撤销图标更改</translation>
+    </message>
+    <message>
+        <source>Use the icon the archive was made with</source>
+        <translation>使用归档创建时的图标</translation>
+    </message>
+</context>
+<context>
+    <name>ArchiveContentsDialog</name>
+    <message>
+        <source>Updates and DLC in this archive</source>
+        <translation>此归档中的更新和 DLC</translation>
+    </message>
+</context>
+<context>
+    <name>NupExtractDialog</name>
+    <message>
+        <source>Extract to a folder</source>
+        <translation>解压到文件夹</translation>
+    </message>
+    <message>
+        <source>Unpacks the archive into loose files. The .nup stays as it is.</source>
+        <translation>将归档解包为散装文件。.nup 保持不变。</translation>
+    </message>
+    <message>
+        <source>Destination</source>
+        <translation>目标位置</translation>
+    </message>
+    <message>
+        <source>Browse…</source>
+        <translation>浏览…</translation>
+    </message>
+    <message>
+        <source>Extract</source>
+        <translation>解压</translation>
+    </message>
+    <message>
+        <source>Extract to</source>
+        <translation>解压到</translation>
+    </message>
+    <message>
+        <source>This folder already exists.</source>
+        <translation>此文件夹已存在。</translation>
+    </message>
+    <message>
+        <source>Needs about %1 · %2 free</source>
+        <translation>需要约 %1 · 剩余 %2</translation>
+    </message>
+</context>
+<context>
+    <name>VideoCore</name>
+    <message>
+        <source>Configure Effects…</source>
+        <translation>配置效果…</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Reset volume</source>
+        <translation>重置音量</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Toggle speed limit</source>
+        <translation>切换速度限制</translation>
     </message>
 </context>
 </TS>
