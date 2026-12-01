@@ -4100,6 +4100,486 @@ Takes effect after restarting the game.</source>
         <source>Change only when a game shows broken graphics</source>
         <translation>仅在游戏画面异常时修改</translation>
     </message>
+    <message>
+        <source>Video decoding (NVDEC)</source>
+        <translation>视频解码（NVDEC）</translation>
+    </message>
+    <message>
+        <source>ASTC decoding</source>
+        <translation>ASTC 解码</translation>
+    </message>
+    <message>
+        <source>Skip CPU inner invalidation</source>
+        <translation>跳过 CPU 内部失效</translation>
+    </message>
+    <message>
+        <source>Sync memory operations</source>
+        <translation>同步内存操作</translation>
+    </message>
+    <message>
+        <source>Compute pipelines</source>
+        <translation>计算管线</translation>
+    </message>
+    <message>
+        <source>Intel Vulkan driver only</source>
+        <translation>仅限 Intel Vulkan 驱动</translation>
+    </message>
+    <message>
+        <source>Reactive flushing</source>
+        <translation>被动刷新</translation>
+    </message>
+    <message>
+        <source>Buffer history</source>
+        <translation>缓冲区历史</translation>
+    </message>
+    <message>
+        <source>For games with incorrect bloom</source>
+        <translation>用于泛光异常的游戏</translation>
+    </message>
+    <message>
+        <source>Extended dynamic state</source>
+        <translation>扩展动态状态</translation>
+    </message>
+    <message>
+        <source>Unavailable on macOS</source>
+        <translation>macOS 上不可用</translation>
+    </message>
+    <message>
+        <source>Vertex input dynamic state</source>
+        <translation>顶点输入动态状态</translation>
+    </message>
+    <message>
+        <source>Mesh shaders</source>
+        <translation>网格着色器</translation>
+    </message>
+    <message>
+        <source>Sample shading</source>
+        <translation>采样着色</translation>
+    </message>
+    <message>
+        <source>Memory</source>
+        <translation>内存</translation>
+    </message>
+    <message>
+        <source>For GPUs with little video memory</source>
+        <translation>用于显存较少的 GPU</translation>
+    </message>
+    <message>
+        <source>ASTC recompression</source>
+        <translation>ASTC 重压缩</translation>
+    </message>
+    <message>
+        <source>VRAM use</source>
+        <translation>显存占用</translation>
+    </message>
+    <message>
+        <source>Device</source>
+        <translation>设备</translation>
+    </message>
+    <message>
+        <source>Only for PCs with more than one GPU</source>
+        <translation>仅适用于多 GPU 的 PC</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>帧率</translation>
+    </message>
+    <message>
+        <source>Pacing and caps beyond the Everyday frame rate</source>
+        <translation>日常帧率之外的节奏与上限</translation>
+    </message>
+    <message>
+        <source>Switch 2 refresh limit</source>
+        <translation>Switch 2 刷新率上限</translation>
+    </message>
+    <message>
+        <source>Sets the guest display refresh, not the FPS cap</source>
+        <translation>设置客户机显示刷新率，而非 FPS 上限</translation>
+    </message>
+    <message>
+        <source>Frame pacing (Vulkan)</source>
+        <translation>帧节奏（Vulkan）</translation>
+    </message>
+    <message>
+        <source>Asynchronous presentation</source>
+        <translation>异步呈现</translation>
+    </message>
+    <message>
+        <source>Match video playback frame rate</source>
+        <translation>匹配视频播放帧率</translation>
+    </message>
+    <message>
+        <source>Fine-tuning for the FlyHigh and FSR methods</source>
+        <translation>FlyHigh 与 FSR 方式的微调</translation>
+    </message>
+    <message>
+        <source>Off uses the multiplier</source>
+        <translation>关闭时使用倍率</translation>
+    </message>
+    <message>
+        <source>Flow scale</source>
+        <translation>光流缩放</translation>
+    </message>
+    <message>
+        <source>With Auto off, set the scale manually</source>
+        <translation>关闭自动时手动设置缩放</translation>
+    </message>
+    <message>
+        <source>Queue target</source>
+        <translation>队列目标</translation>
+    </message>
+    <message>
+        <source>FlyHigh only</source>
+        <translation>仅 FlyHigh</translation>
+    </message>
+    <message>
+        <source>Keep the HUD still</source>
+        <translation>保持 HUD 静止</translation>
+    </message>
+    <message>
+        <source>Display and HDR</source>
+        <translation>显示与 HDR</translation>
+    </message>
+    <message>
+        <source>How the picture reaches your screen</source>
+        <translation>画面如何到达屏幕</translation>
+    </message>
+    <message>
+        <source>Fullscreen mode</source>
+        <translation>全屏模式</translation>
+    </message>
+    <message>
+        <source>Aspect ratio</source>
+        <translation>宽高比</translation>
+    </message>
+    <message>
+        <source>Anisotropic filtering</source>
+        <translation>各向异性过滤</translation>
+    </message>
+    <message>
+        <source>HDR format</source>
+        <translation>HDR 格式</translation>
+    </message>
+    <message>
+        <source>Reference white</source>
+        <translation>参考白</translation>
+    </message>
+    <message>
+        <source>Peak brightness</source>
+        <translation>峰值亮度</translation>
+    </message>
+    <message>
+        <source>Upscaling details</source>
+        <translation>上采样细节</translation>
+    </message>
+    <message>
+        <source>Quality of the Game upscaling choice</source>
+        <translation>“游戏”上采样选项的画质</translation>
+    </message>
+    <message>
+        <source>Filters drawn over the game</source>
+        <translation>绘制在游戏画面上的滤镜</translation>
+    </message>
+    <message>
+        <source>Post-processing effects</source>
+        <translation>后期处理效果</translation>
+    </message>
+    <message>
+        <source>Trade power or stability for speed</source>
+        <translation>用功耗或稳定性换取速度</translation>
+    </message>
+    <message>
+        <source>Force maximum GPU clocks</source>
+        <translation>强制最高 GPU 频率</translation>
+    </message>
+    <message>
+        <source>Uses more power</source>
+        <translation>更耗电</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle</source>
+        <translation>GPU 反混洗</translation>
+    </message>
+    <message>
+        <source>Max texture size</source>
+        <translation>最大纹理尺寸</translation>
+    </message>
+    <message>
+        <source>Stream size</source>
+        <translation>流大小</translation>
+    </message>
+    <message>
+        <source>Chunk size</source>
+        <translation>块大小</translation>
+    </message>
+    <message>
+        <source>Experimental</source>
+        <translation>实验性</translation>
+    </message>
+    <message>
+        <source>Render thread</source>
+        <translation>渲染线程</translation>
+    </message>
+    <message>
+        <source>Changing the engine rebuilds the available output-device list.</source>
+        <translation>更改引擎会重建可用输出设备列表。</translation>
+    </message>
+    <message>
+        <source>Automatic selects the available audio backend.</source>
+        <translation>自动会选择可用的音频后端。</translation>
+    </message>
+    <message>
+        <source>Mono, Stereo or Surround.</source>
+        <translation>单声道、立体声或环绕声。</translation>
+    </message>
+    <message>
+        <source>Sound output mode</source>
+        <translation>声音输出模式</translation>
+    </message>
+    <message>
+        <source>Silence Lichii while another window has focus.</source>
+        <translation>当其它窗口获得焦点时静音 Lichii。</translation>
+    </message>
+    <message>
+        <source>Leave on Auto unless a game asks for it</source>
+        <translation>除非游戏要求，否则保持“自动”</translation>
+    </message>
+    <message>
+        <source>Multicore CPU emulation</source>
+        <translation>多核 CPU 模拟</translation>
+    </message>
+    <message>
+        <source>Off is for diagnosing crashes</source>
+        <translation>关闭用于诊断崩溃</translation>
+    </message>
+    <message>
+        <source>Memory layout</source>
+        <translation>内存布局</translation>
+    </message>
+    <message>
+        <source>Some mods need 6 or 8 GB</source>
+        <translation>部分 mod 需要 6 或 8 GB</translation>
+    </message>
+    <message>
+        <source>Backend</source>
+        <translation>后端</translation>
+    </message>
+    <message>
+        <source>Custom CPU ticks</source>
+        <translation>自定义 CPU 时钟周期</translation>
+    </message>
+    <message>
+        <source>Host MMU emulation (fastmem)</source>
+        <translation>主机 MMU 模拟（fastmem）</translation>
+    </message>
+    <message>
+        <source>Unfuse FMA</source>
+        <translation>取消 FMA 融合</translation>
+    </message>
+    <message>
+        <source>Faster ASIMD (32-bit)</source>
+        <translation>更快的 ASIMD（32 位）</translation>
+    </message>
+    <message>
+        <source>Skip address space checks</source>
+        <translation>跳过地址空间检查</translation>
+    </message>
+    <message>
+        <source>Speed</source>
+        <translation>速度</translation>
+    </message>
+    <message>
+        <source>Speed limits and the Turbo and Slow hotkeys</source>
+        <translation>速度限制与 Turbo/Slow 热键</translation>
+    </message>
+    <message>
+        <source>Limit speed</source>
+        <translation>限制速度</translation>
+    </message>
+    <message>
+        <source>Turbo speed</source>
+        <translation>Turbo 速度</translation>
+    </message>
+    <message>
+        <source>Slow speed</source>
+        <translation>Slow 速度</translation>
+    </message>
+    <message>
+        <source>Synchronise core speed</source>
+        <translation>同步核心速度</translation>
+    </message>
+    <message>
+        <source>Performance tweaks</source>
+        <translation>性能调整</translation>
+    </message>
+    <message>
+        <source>Clock rates reported to the game</source>
+        <translation>向游戏报告的时钟频率</translation>
+    </message>
+    <message>
+        <source>CPU clocks</source>
+        <translation>CPU 时钟</translation>
+    </message>
+    <message>
+        <source>GPU clocks</source>
+        <translation>GPU 时钟</translation>
+    </message>
+    <message>
+        <source>Console</source>
+        <translation>主机</translation>
+    </message>
+    <message>
+        <source>Identity games see; mostly for speedruns and TAS</source>
+        <translation>游戏看到的身份；主要用于速通和 TAS</translation>
+    </message>
+    <message>
+        <source>RNG seed</source>
+        <translation>RNG 种子</translation>
+    </message>
+    <message>
+        <source>Device name</source>
+        <translation>设备名称</translation>
+    </message>
+    <message>
+        <source>Custom clock</source>
+        <translation>自定义时钟</translation>
+    </message>
+    <message>
+        <source>Follows this PC</source>
+        <translation>跟随本机</translation>
+    </message>
+    <message>
+        <source>Time zone</source>
+        <translation>时区</translation>
+    </message>
+    <message>
+        <source>Moving these does not move the files</source>
+        <translation>移动这些不会移动文件</translation>
+    </message>
+    <message>
+        <source>System (NAND)</source>
+        <translation>系统 (NAND)</translation>
+    </message>
+    <message>
+        <source>SD card</source>
+        <translation>SD 卡</translation>
+    </message>
+    <message>
+        <source>Save data</source>
+        <translation>存档</translation>
+    </message>
+    <message>
+        <source>Mods (load)</source>
+        <translation>Mod（load）</translation>
+    </message>
+    <message>
+        <source>Choose Custom frontend, Real applet or Disabled</source>
+        <translation>选择 自定义前端、真实小程序 或 禁用</translation>
+    </message>
+    <message>
+        <source>Who plays</source>
+        <translation>谁来游玩</translation>
+    </message>
+    <message>
+        <source>Ask for a profile when a game starts</source>
+        <translation>游戏启动时询问配置档</translation>
+    </message>
+    <message>
+        <source>Adapter changes are unavailable while a game runs</source>
+        <translation>游戏运行时无法更改适配器</translation>
+    </message>
+    <message>
+        <source>Network interface</source>
+        <translation>网络接口</translation>
+    </message>
+    <message>
+        <source>Sync Nextendo name and picture to the profile</source>
+        <translation>将 Nextendo 名称和头像同步到配置档</translation>
+    </message>
+    <message>
+        <source>Requires an enabled, signed-in account</source>
+        <translation>需要已启用并登录的账号</translation>
+    </message>
+    <message>
+        <source>Public lobby</source>
+        <translation>公开大厅</translation>
+    </message>
+    <message>
+        <source>Locked while hosting a public room</source>
+        <translation>主持公开房间时锁定</translation>
+    </message>
+    <message>
+        <source>4–20 characters</source>
+        <translation>4–20 个字符</translation>
+    </message>
+    <message>
+        <source>Lobby username</source>
+        <translation>大厅用户名</translation>
+    </message>
+    <message>
+        <source>Where mods are listed from</source>
+        <translation>mod 列表的来源</translation>
+    </message>
+    <message>
+        <source>Custom server</source>
+        <translation>自定义服务器</translation>
+    </message>
+    <message>
+        <source>Host redirect is unavailable while a game runs</source>
+        <translation>游戏运行时无法使用主机重定向</translation>
+    </message>
+    <message>
+        <source>Token</source>
+        <translation>令牌</translation>
+    </message>
+    <message>
+        <source>80 characters</source>
+        <translation>80 个字符</translation>
+    </message>
+    <message>
+        <source>Mod Store API base URL</source>
+        <translation>Mod 商店 API 基础 URL</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>语言</translation>
+    </message>
+    <message>
+        <source>The language games use</source>
+        <translation>游戏使用的语言</translation>
+    </message>
+    <message>
+        <source>Region</source>
+        <translation>区域</translation>
+    </message>
+    <message>
+        <source>Local console users; games start as the current one</source>
+        <translation>本地主机用户；游戏以当前用户启动</translation>
+    </message>
+    <message>
+        <source>Manage</source>
+        <translation>管理</translation>
+    </message>
+    <message>
+        <source>Edit name and picture</source>
+        <translation>编辑名称和头像</translation>
+    </message>
+    <message>
+        <source>New profile</source>
+        <translation>新建配置档</translation>
+    </message>
+    <message>
+        <source>Manage profiles to edit names and avatars or delete a profile.</source>
+        <translation>管理配置档以编辑名称和头像，或删除配置档。</translation>
+    </message>
+    <message>
+        <source>Manage profiles</source>
+        <translation>管理配置档</translation>
+    </message>
+    <message>
+        <source>Add a profile</source>
+        <translation>添加配置档</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -12901,6 +13381,18 @@ This is recommended on devices with space constraints.</source>
         <source>Cannot create icon file. Path &quot;%1&quot; does not exist and cannot be created.</source>
         <translation>无法创建图标文件。路径“ %1 ”不存在且无法被创建。</translation>
     </message>
+    <message>
+        <source>Mods (load)</source>
+        <translation>Mod（load）</translation>
+    </message>
+    <message>
+        <source>Choose Custom frontend, Real applet or Disabled</source>
+        <translation>选择 自定义前端、真实小程序 或 禁用</translation>
+    </message>
+    <message>
+        <source>Who plays</source>
+        <translation>谁来游玩</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -18915,6 +19407,453 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>Change only when a game shows broken graphics</source>
         <translation>仅在游戏画面异常时修改</translation>
+    </message>
+    <message>
+        <source>Video decoding (NVDEC)</source>
+        <translation>视频解码（NVDEC）</translation>
+    </message>
+    <message>
+        <source>ASTC decoding</source>
+        <translation>ASTC 解码</translation>
+    </message>
+    <message>
+        <source>Skip CPU inner invalidation</source>
+        <translation>跳过 CPU 内部失效</translation>
+    </message>
+    <message>
+        <source>Sync memory operations</source>
+        <translation>同步内存操作</translation>
+    </message>
+    <message>
+        <source>Compute pipelines</source>
+        <translation>计算管线</translation>
+    </message>
+    <message>
+        <source>Intel Vulkan driver only</source>
+        <translation>仅限 Intel Vulkan 驱动</translation>
+    </message>
+    <message>
+        <source>Reactive flushing</source>
+        <translation>被动刷新</translation>
+    </message>
+    <message>
+        <source>Buffer history</source>
+        <translation>缓冲区历史</translation>
+    </message>
+    <message>
+        <source>For games with incorrect bloom</source>
+        <translation>用于泛光异常的游戏</translation>
+    </message>
+    <message>
+        <source>Extended dynamic state</source>
+        <translation>扩展动态状态</translation>
+    </message>
+    <message>
+        <source>Unavailable on macOS</source>
+        <translation>macOS 上不可用</translation>
+    </message>
+    <message>
+        <source>Vertex input dynamic state</source>
+        <translation>顶点输入动态状态</translation>
+    </message>
+    <message>
+        <source>Mesh shaders</source>
+        <translation>网格着色器</translation>
+    </message>
+    <message>
+        <source>Sample shading</source>
+        <translation>采样着色</translation>
+    </message>
+    <message>
+        <source>Memory</source>
+        <translation>内存</translation>
+    </message>
+    <message>
+        <source>For GPUs with little video memory</source>
+        <translation>用于显存较少的 GPU</translation>
+    </message>
+    <message>
+        <source>ASTC recompression</source>
+        <translation>ASTC 重压缩</translation>
+    </message>
+    <message>
+        <source>VRAM use</source>
+        <translation>显存占用</translation>
+    </message>
+    <message>
+        <source>Device</source>
+        <translation>设备</translation>
+    </message>
+    <message>
+        <source>Only for PCs with more than one GPU</source>
+        <translation>仅适用于多 GPU 的 PC</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>帧率</translation>
+    </message>
+    <message>
+        <source>Pacing and caps beyond the Everyday frame rate</source>
+        <translation>日常帧率之外的节奏与上限</translation>
+    </message>
+    <message>
+        <source>Switch 2 refresh limit</source>
+        <translation>Switch 2 刷新率上限</translation>
+    </message>
+    <message>
+        <source>Sets the guest display refresh, not the FPS cap</source>
+        <translation>设置客户机显示刷新率，而非 FPS 上限</translation>
+    </message>
+    <message>
+        <source>Frame pacing (Vulkan)</source>
+        <translation>帧节奏（Vulkan）</translation>
+    </message>
+    <message>
+        <source>Asynchronous presentation</source>
+        <translation>异步呈现</translation>
+    </message>
+    <message>
+        <source>Match video playback frame rate</source>
+        <translation>匹配视频播放帧率</translation>
+    </message>
+    <message>
+        <source>Fine-tuning for the FlyHigh and FSR methods</source>
+        <translation>FlyHigh 与 FSR 方式的微调</translation>
+    </message>
+    <message>
+        <source>Off uses the multiplier</source>
+        <translation>关闭时使用倍率</translation>
+    </message>
+    <message>
+        <source>Flow scale</source>
+        <translation>光流缩放</translation>
+    </message>
+    <message>
+        <source>With Auto off, set the scale manually</source>
+        <translation>关闭自动时手动设置缩放</translation>
+    </message>
+    <message>
+        <source>Queue target</source>
+        <translation>队列目标</translation>
+    </message>
+    <message>
+        <source>FlyHigh only</source>
+        <translation>仅 FlyHigh</translation>
+    </message>
+    <message>
+        <source>Keep the HUD still</source>
+        <translation>保持 HUD 静止</translation>
+    </message>
+    <message>
+        <source>Display and HDR</source>
+        <translation>显示与 HDR</translation>
+    </message>
+    <message>
+        <source>How the picture reaches your screen</source>
+        <translation>画面如何到达屏幕</translation>
+    </message>
+    <message>
+        <source>Fullscreen mode</source>
+        <translation>全屏模式</translation>
+    </message>
+    <message>
+        <source>Aspect ratio</source>
+        <translation>宽高比</translation>
+    </message>
+    <message>
+        <source>Anisotropic filtering</source>
+        <translation>各向异性过滤</translation>
+    </message>
+    <message>
+        <source>HDR format</source>
+        <translation>HDR 格式</translation>
+    </message>
+    <message>
+        <source>Reference white</source>
+        <translation>参考白</translation>
+    </message>
+    <message>
+        <source>Peak brightness</source>
+        <translation>峰值亮度</translation>
+    </message>
+    <message>
+        <source>Upscaling details</source>
+        <translation>上采样细节</translation>
+    </message>
+    <message>
+        <source>Quality of the Game upscaling choice</source>
+        <translation>“游戏”上采样选项的画质</translation>
+    </message>
+    <message>
+        <source>Filters drawn over the game</source>
+        <translation>绘制在游戏画面上的滤镜</translation>
+    </message>
+    <message>
+        <source>Post-processing effects</source>
+        <translation>后期处理效果</translation>
+    </message>
+    <message>
+        <source>Trade power or stability for speed</source>
+        <translation>用功耗或稳定性换取速度</translation>
+    </message>
+    <message>
+        <source>Force maximum GPU clocks</source>
+        <translation>强制最高 GPU 频率</translation>
+    </message>
+    <message>
+        <source>Uses more power</source>
+        <translation>更耗电</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle</source>
+        <translation>GPU 反混洗</translation>
+    </message>
+    <message>
+        <source>Max texture size</source>
+        <translation>最大纹理尺寸</translation>
+    </message>
+    <message>
+        <source>Stream size</source>
+        <translation>流大小</translation>
+    </message>
+    <message>
+        <source>Chunk size</source>
+        <translation>块大小</translation>
+    </message>
+    <message>
+        <source>Experimental</source>
+        <translation>实验性</translation>
+    </message>
+    <message>
+        <source>Render thread</source>
+        <translation>渲染线程</translation>
+    </message>
+    <message>
+        <source>Changing the engine rebuilds the available output-device list.</source>
+        <translation>更改引擎会重建可用输出设备列表。</translation>
+    </message>
+    <message>
+        <source>Automatic selects the available audio backend.</source>
+        <translation>自动会选择可用的音频后端。</translation>
+    </message>
+    <message>
+        <source>Mono, Stereo or Surround.</source>
+        <translation>单声道、立体声或环绕声。</translation>
+    </message>
+    <message>
+        <source>Sound output mode</source>
+        <translation>声音输出模式</translation>
+    </message>
+    <message>
+        <source>Silence Lichii while another window has focus.</source>
+        <translation>当其它窗口获得焦点时静音 Lichii。</translation>
+    </message>
+    <message>
+        <source>Leave on Auto unless a game asks for it</source>
+        <translation>除非游戏要求，否则保持“自动”</translation>
+    </message>
+    <message>
+        <source>Multicore CPU emulation</source>
+        <translation>多核 CPU 模拟</translation>
+    </message>
+    <message>
+        <source>Off is for diagnosing crashes</source>
+        <translation>关闭用于诊断崩溃</translation>
+    </message>
+    <message>
+        <source>Memory layout</source>
+        <translation>内存布局</translation>
+    </message>
+    <message>
+        <source>Some mods need 6 or 8 GB</source>
+        <translation>部分 mod 需要 6 或 8 GB</translation>
+    </message>
+    <message>
+        <source>Backend</source>
+        <translation>后端</translation>
+    </message>
+    <message>
+        <source>Custom CPU ticks</source>
+        <translation>自定义 CPU 时钟周期</translation>
+    </message>
+    <message>
+        <source>Host MMU emulation (fastmem)</source>
+        <translation>主机 MMU 模拟（fastmem）</translation>
+    </message>
+    <message>
+        <source>Unfuse FMA</source>
+        <translation>取消 FMA 融合</translation>
+    </message>
+    <message>
+        <source>Faster ASIMD (32-bit)</source>
+        <translation>更快的 ASIMD（32 位）</translation>
+    </message>
+    <message>
+        <source>Skip address space checks</source>
+        <translation>跳过地址空间检查</translation>
+    </message>
+    <message>
+        <source>Speed</source>
+        <translation>速度</translation>
+    </message>
+    <message>
+        <source>Speed limits and the Turbo and Slow hotkeys</source>
+        <translation>速度限制与 Turbo/Slow 热键</translation>
+    </message>
+    <message>
+        <source>Limit speed</source>
+        <translation>限制速度</translation>
+    </message>
+    <message>
+        <source>Turbo speed</source>
+        <translation>Turbo 速度</translation>
+    </message>
+    <message>
+        <source>Slow speed</source>
+        <translation>Slow 速度</translation>
+    </message>
+    <message>
+        <source>Synchronise core speed</source>
+        <translation>同步核心速度</translation>
+    </message>
+    <message>
+        <source>Performance tweaks</source>
+        <translation>性能调整</translation>
+    </message>
+    <message>
+        <source>Clock rates reported to the game</source>
+        <translation>向游戏报告的时钟频率</translation>
+    </message>
+    <message>
+        <source>CPU clocks</source>
+        <translation>CPU 时钟</translation>
+    </message>
+    <message>
+        <source>GPU clocks</source>
+        <translation>GPU 时钟</translation>
+    </message>
+    <message>
+        <source>Console</source>
+        <translation>主机</translation>
+    </message>
+    <message>
+        <source>Identity games see; mostly for speedruns and TAS</source>
+        <translation>游戏看到的身份；主要用于速通和 TAS</translation>
+    </message>
+    <message>
+        <source>RNG seed</source>
+        <translation>RNG 种子</translation>
+    </message>
+    <message>
+        <source>Device name</source>
+        <translation>设备名称</translation>
+    </message>
+    <message>
+        <source>Custom clock</source>
+        <translation>自定义时钟</translation>
+    </message>
+    <message>
+        <source>Follows this PC</source>
+        <translation>跟随本机</translation>
+    </message>
+    <message>
+        <source>Time zone</source>
+        <translation>时区</translation>
+    </message>
+    <message>
+        <source>Moving these does not move the files</source>
+        <translation>移动这些不会移动文件</translation>
+    </message>
+    <message>
+        <source>System (NAND)</source>
+        <translation>系统 (NAND)</translation>
+    </message>
+    <message>
+        <source>SD card</source>
+        <translation>SD 卡</translation>
+    </message>
+    <message>
+        <source>Save data</source>
+        <translation>存档</translation>
+    </message>
+    <message>
+        <source>Ask for a profile when a game starts</source>
+        <translation>游戏启动时询问配置档</translation>
+    </message>
+    <message>
+        <source>Adapter changes are unavailable while a game runs</source>
+        <translation>游戏运行时无法更改适配器</translation>
+    </message>
+    <message>
+        <source>Network interface</source>
+        <translation>网络接口</translation>
+    </message>
+    <message>
+        <source>Sync Nextendo name and picture to the profile</source>
+        <translation>将 Nextendo 名称和头像同步到配置档</translation>
+    </message>
+    <message>
+        <source>Requires an enabled, signed-in account</source>
+        <translation>需要已启用并登录的账号</translation>
+    </message>
+    <message>
+        <source>Public lobby</source>
+        <translation>公开大厅</translation>
+    </message>
+    <message>
+        <source>Locked while hosting a public room</source>
+        <translation>主持公开房间时锁定</translation>
+    </message>
+    <message>
+        <source>4–20 characters</source>
+        <translation>4–20 个字符</translation>
+    </message>
+    <message>
+        <source>Lobby username</source>
+        <translation>大厅用户名</translation>
+    </message>
+    <message>
+        <source>Where mods are listed from</source>
+        <translation>mod 列表的来源</translation>
+    </message>
+    <message>
+        <source>Custom server</source>
+        <translation>自定义服务器</translation>
+    </message>
+    <message>
+        <source>Host redirect is unavailable while a game runs</source>
+        <translation>游戏运行时无法使用主机重定向</translation>
+    </message>
+    <message>
+        <source>Token</source>
+        <translation>令牌</translation>
+    </message>
+    <message>
+        <source>80 characters</source>
+        <translation>80 个字符</translation>
+    </message>
+    <message>
+        <source>Mod Store API base URL</source>
+        <translation>Mod 商店 API 基础 URL</translation>
+    </message>
+    <message>
+        <source>Manage profiles to edit names and avatars or delete a profile.</source>
+        <translation>管理配置档以编辑名称和头像，或删除配置档。</translation>
+    </message>
+    <message>
+        <source>Manage profiles</source>
+        <translation>管理配置档</translation>
+    </message>
+</context>
+<context>
+    <name>Color</name>
+    <message>
+        <source>Edit name and picture</source>
+        <translation>编辑名称和头像</translation>
+    </message>
+    <message>
+        <source>New profile</source>
+        <translation>新建配置档</translation>
     </message>
 </context>
 </TS>
