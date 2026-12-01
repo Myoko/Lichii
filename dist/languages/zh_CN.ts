@@ -35208,6 +35208,14 @@ Restore defaults</source>
         <source>Install them using the game&apos;s Library menu.</source>
         <translation>使用游戏的“库”菜单进行安装。</translation>
     </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -53370,6 +53378,10 @@ Debug Message: </source>
         <location filename="../../src/lichii/configuration/configure_hotkeys.cpp" line="-400"/>
         <source>Exit Lichii</source>
         <translation>退出 Lichii</translation>
+    </message>
+    <message>
+        <source>In-game Menu</source>
+        <translation>游戏内菜单</translation>
     </message>
 </context>
 <context>
