@@ -3700,6 +3700,406 @@ Takes effect after restarting the game.</source>
         <source>Lichii Configuration</source>
         <translation>Lichii 设置</translation>
     </message>
+    <message>
+        <source>How Lichii looks and behaves</source>
+        <translation>Lichii 的外观与行为</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Where Lichii looks for games, updates and DLC</source>
+        <translation>Lichii 查找游戏、更新和 DLC 的位置</translation>
+    </message>
+    <message>
+        <source>Preset first; everything else follows it unless you change it</source>
+        <translation>先应用预设；除非手动修改，其它项都会跟随预设</translation>
+    </message>
+    <message>
+        <source>What you hear and where it plays</source>
+        <translation>声音内容与播放位置</translation>
+    </message>
+    <message>
+        <source>One controller per player; hotkeys work with keyboard and pad</source>
+        <translation>每位玩家一个手柄；热键支持键盘和手柄</translation>
+    </message>
+    <message>
+        <source>The console your games think they run on</source>
+        <translation>游戏所认为的主机型号</translation>
+    </message>
+    <message>
+        <source>Local wireless, LAN and online play</source>
+        <translation>本地无线、局域网和在线游玩</translation>
+    </message>
+    <message>
+        <source>Click a keyboard or controller binding to change it.</source>
+        <translation>点击键盘或手柄绑定即可修改。</translation>
+    </message>
+    <message>
+        <source>Shortcuts</source>
+        <translation>快捷键</translation>
+    </message>
+    <message>
+        <source>Output</source>
+        <translation>输出</translation>
+    </message>
+    <message>
+        <source>Output device</source>
+        <translation>输出设备</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>Every game; a game can set its own</source>
+        <translation>对所有游戏生效；单个游戏可单独设置</translation>
+    </message>
+    <message>
+        <source>Output engine, surround mode and muting in the background are under Advanced.</source>
+        <translation>输出引擎、环绕模式和后台静音在“高级”中。</translation>
+    </message>
+    <message>
+        <source>Output engine</source>
+        <translation>输出引擎</translation>
+    </message>
+    <message>
+        <source>Connection</source>
+        <translation>连接</translation>
+    </message>
+    <message>
+        <source>Find players on your network and in rooms</source>
+        <translation>在局域网和房间中寻找玩家</translation>
+    </message>
+    <message>
+        <source>Airplane mode</source>
+        <translation>飞行模式</translation>
+    </message>
+    <message>
+        <source>Games see no network at all</source>
+        <translation>游戏将完全看不到网络</translation>
+    </message>
+    <message>
+        <source>Play online through Nextendo</source>
+        <translation>通过 Nextendo 在线游玩</translation>
+    </message>
+    <message>
+        <source>A community service for online play</source>
+        <translation>用于在线游玩的社区服务</translation>
+    </message>
+    <message>
+        <source>Nextendo account</source>
+        <translation>Nextendo 账号</translation>
+    </message>
+    <message>
+        <source>The local profile that signs in</source>
+        <translation>用于登录的本地配置档</translation>
+    </message>
+    <message>
+        <source>Network adapter, custom servers, lobby token and the Mod Store address are under Advanced.</source>
+        <translation>网络适配器、自定义服务器、大厅令牌和 Mod 商店地址在“高级”中。</translation>
+    </message>
+    <message>
+        <source>Network adapter</source>
+        <translation>网络适配器</translation>
+    </message>
+    <message>
+        <source>Interface and game list</source>
+        <translation>界面与游戏列表</translation>
+    </message>
+    <message>
+        <source>Advanced graphics</source>
+        <translation>高级图形</translation>
+    </message>
+    <message>
+        <source>Advanced: diagnostics for bug reports, screenshots and resets.</source>
+        <translation>高级：错误报告、截图与重置相关的诊断。</translation>
+    </message>
+    <message>
+        <source>Advanced: artwork sources, the list view and the metadata cache.</source>
+        <translation>高级：封面图来源、列表视图和元数据缓存。</translation>
+    </message>
+    <message>
+        <source>Advanced: for troubleshooting a game or tuning performance. Each section says when to touch it.</source>
+        <translation>高级：用于排查游戏问题或调整性能。每节都会说明何时需要改动。</translation>
+    </message>
+    <message>
+        <source>Set the host audio backend and the sound mode games see.</source>
+        <translation>设置主机音频后端和游戏看到的声模式。</translation>
+    </message>
+    <message>
+        <source>Advanced: CPU, speed, console identity, storage and applets.</source>
+        <translation>高级：CPU、速度、主机身份、存储和小程序。</translation>
+    </message>
+    <message>
+        <source>Advanced: network adapter, custom servers and the public lobby.</source>
+        <translation>高级：网络适配器、自定义服务器和公开大厅。</translation>
+    </message>
+    <message>
+        <source>Behaviour</source>
+        <translation>行为</translation>
+    </message>
+    <message>
+        <source>Desktop integration</source>
+        <translation>桌面集成</translation>
+    </message>
+    <message>
+        <source>Hide the mouse when idle</source>
+        <translation>空闲时隐藏鼠标</translation>
+    </message>
+    <message>
+        <source>Gamemode</source>
+        <translation>游戏模式</translation>
+    </message>
+    <message>
+        <source>Linux</source>
+        <translation>Linux</translation>
+    </message>
+    <message>
+        <source>Force X11</source>
+        <translation>强制 X11</translation>
+    </message>
+    <message>
+        <source>Linux, when Wayland misbehaves</source>
+        <translation>Linux：Wayland 异常时使用</translation>
+    </message>
+    <message>
+        <source>Also removes every game’s own settings</source>
+        <translation>同时删除每个游戏的单独设置</translation>
+    </message>
+    <message>
+        <source>Reset all settings</source>
+        <translation>重置所有设置</translation>
+    </message>
+    <message>
+        <source>Where captures go</source>
+        <translation>截图与录像的保存位置</translation>
+    </message>
+    <message>
+        <source>Diagnostics</source>
+        <translation>诊断</translation>
+    </message>
+    <message>
+        <source>Support may ask you to change these</source>
+        <translation>技术支持可能要求你修改这些</translation>
+    </message>
+    <message>
+        <source>Log filter</source>
+        <translation>日志过滤</translation>
+    </message>
+    <message>
+        <source>Extended logging</source>
+        <translation>扩展日志</translation>
+    </message>
+    <message>
+        <source>Keeps the log after a crash</source>
+        <translation>崩溃后保留日志</translation>
+    </message>
+    <message>
+        <source>Write the log on every line</source>
+        <translation>每行都写入日志</translation>
+    </message>
+    <message>
+        <source>Show the log in a console</source>
+        <translation>在控制台显示日志</translation>
+    </message>
+    <message>
+        <source>Windows</source>
+        <translation>Windows</translation>
+    </message>
+    <message>
+        <source>Hide your user name in logs</source>
+        <translation>在日志中隐藏用户名</translation>
+    </message>
+    <message>
+        <source>For driver bug reports</source>
+        <translation>用于驱动缺陷报告</translation>
+    </message>
+    <message>
+        <source>Vulkan validation</source>
+        <translation>Vulkan 验证层</translation>
+    </message>
+    <message>
+        <source>RenderDoc hotkey</source>
+        <translation>RenderDoc 热键</translation>
+    </message>
+    <message>
+        <source>Check Vulkan at startup</source>
+        <translation>启动时检查 Vulkan</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>文件夹</translation>
+    </message>
+    <message>
+        <source>Ask where to save</source>
+        <translation>询问保存位置</translation>
+    </message>
+    <message>
+        <source>Height</source>
+        <translation>高度</translation>
+    </message>
+    <message>
+        <source>Log folder</source>
+        <translation>日志文件夹</translation>
+    </message>
+    <message>
+        <source>Artwork</source>
+        <translation>封面图</translation>
+    </message>
+    <message>
+        <source>Optional sources for missing icons and art</source>
+        <translation>为缺失的图标和封面图提供可选来源</translation>
+    </message>
+    <message>
+        <source>SteamGridDB API key</source>
+        <translation>SteamGridDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Empty disables lookup</source>
+        <translation>留空则禁用查询</translation>
+    </message>
+    <message>
+        <source>iiDB artwork API key</source>
+        <translation>iiDB 封面图 API 密钥</translation>
+    </message>
+    <message>
+        <source>Maintenance</source>
+        <translation>维护</translation>
+    </message>
+    <message>
+        <source>If the library shows stale names or icons</source>
+        <translation>当游戏库显示过时的名称或图标时</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Columns and text of the list layout</source>
+        <translation>列表布局的列与文本</translation>
+    </message>
+    <message>
+        <source>Folder icon size</source>
+        <translation>文件夹图标大小</translation>
+    </message>
+    <message>
+        <source>First line</source>
+        <translation>第一行</translation>
+    </message>
+    <message>
+        <source>Second line</source>
+        <translation>第二行</translation>
+    </message>
+    <message>
+        <source>Add-ons column</source>
+        <translation>附加内容列</translation>
+    </message>
+    <message>
+        <source>Size column</source>
+        <translation>大小列</translation>
+    </message>
+    <message>
+        <source>Format column</source>
+        <translation>格式列</translation>
+    </message>
+    <message>
+        <source>Play time column</source>
+        <translation>游玩时间列</translation>
+    </message>
+    <message>
+        <source>Add key</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Cache game list metadata</source>
+        <translation>缓存游戏列表元数据</translation>
+    </message>
+    <message>
+        <source>Reset metadata cache</source>
+        <translation>重置元数据缓存</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>重置</translation>
+    </message>
+    <message>
+        <source>Accuracy</source>
+        <translation>精度</translation>
+    </message>
+    <message>
+        <source>Higher is closer to the console, lower is faster</source>
+        <translation>越高越接近主机，越低越快</translation>
+    </message>
+    <message>
+        <source>Choose Fast or Accurate</source>
+        <translation>选择“快速”或“精确”</translation>
+    </message>
+    <message>
+        <source>GPU mode</source>
+        <translation>GPU 模式</translation>
+    </message>
+    <message>
+        <source>DMA accuracy</source>
+        <translation>DMA 精度</translation>
+    </message>
+    <message>
+        <source>GPU fence behaviour</source>
+        <translation>GPU 栅栏行为</translation>
+    </message>
+    <message>
+        <source>Switch 2 compute write mark</source>
+        <translation>Switch 2 计算写入标记</translation>
+    </message>
+    <message>
+        <source>Correctness knob for Switch 2 compute</source>
+        <translation>Switch 2 计算的正确性调节</translation>
+    </message>
+    <message>
+        <source>When games stutter while new effects appear</source>
+        <translation>新特效出现时游戏卡顿的情况</translation>
+    </message>
+    <message>
+        <source>Keep a pipeline cache on disk</source>
+        <translation>在磁盘上保留管线缓存</translation>
+    </message>
+    <message>
+        <source>Use the driver pipeline cache</source>
+        <translation>使用驱动管线缓存</translation>
+    </message>
+    <message>
+        <source>Precache shaders before a game starts</source>
+        <translation>游戏启动前预编译着色器</translation>
+    </message>
+    <message>
+        <source>Build all cached shaders first</source>
+        <translation>先构建所有已缓存的着色器</translation>
+    </message>
+    <message>
+        <source>Longer start, fewer hitches</source>
+        <translation>启动更久，卡顿更少</translation>
+    </message>
+    <message>
+        <source>Don&apos;t wait for shaders still compiling</source>
+        <translation>不等待仍在编译的着色器</translation>
+    </message>
+    <message>
+        <source>Draws skip effects that are not ready</source>
+        <translation>跳过尚未就绪的效果绘制</translation>
+    </message>
+    <message>
+        <source>Switch 2 draws with unbuilt shaders</source>
+        <translation>Switch 2 未构建完成着色器的绘制</translation>
+    </message>
+    <message>
+        <source>Wait per frame</source>
+        <translation>每帧等待时间</translation>
+    </message>
+    <message>
+        <source>Change only when a game shows broken graphics</source>
+        <translation>仅在游戏画面异常时修改</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -17985,6 +18385,536 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>FlyHigh settings</source>
         <translation>FlyHigh 设置</translation>
+    </message>
+</context>
+<context>
+    <name>QAbstractButton</name>
+    <message>
+        <source>%1, playing as</source>
+        <translation>%1，正在使用</translation>
+    </message>
+    <message>
+        <source>Switch to %1</source>
+        <translation>切换到 %1</translation>
+    </message>
+    <message>
+        <source>Playing as</source>
+        <translation>当前用户</translation>
+    </message>
+    <message>
+        <source>Switch to</source>
+        <translation>切换到</translation>
+    </message>
+</context>
+<context>
+    <name>Dialog</name>
+    <message>
+        <source>Friends</source>
+        <translation>好友</translation>
+    </message>
+    <message>
+        <source>Friend code</source>
+        <translation>好友码</translation>
+    </message>
+    <message>
+        <source>Signed in as %1</source>
+        <translation>已登录为 %1</translation>
+    </message>
+    <message>
+        <source>Not signed in</source>
+        <translation>未登录</translation>
+    </message>
+    <message>
+        <source>Requests</source>
+        <translation>请求</translation>
+    </message>
+    <message>
+        <source>Wants to be friends</source>
+        <translation>想加你为好友</translation>
+    </message>
+    <message>
+        <source>Sent requests</source>
+        <translation>已发送的请求</translation>
+    </message>
+    <message>
+        <source>Request sent</source>
+        <translation>请求已发送</translation>
+    </message>
+    <message>
+        <source>Friends · %1 online</source>
+        <translation>好友 · %1 在线</translation>
+    </message>
+    <message>
+        <source>No friends yet</source>
+        <translation>还没有好友</translation>
+    </message>
+    <message>
+        <source>Share your friend code, or add someone&apos;s above.</source>
+        <translation>分享你的好友码，或在上面添加好友。</translation>
+    </message>
+    <message>
+        <source>Playing</source>
+        <translation>正在游玩</translation>
+    </message>
+    <message>
+        <source>Playing %1</source>
+        <translation>正在游玩 %1</translation>
+    </message>
+    <message>
+        <source>Online</source>
+        <translation>在线</translation>
+    </message>
+    <message>
+        <source>Offline</source>
+        <translation>离线</translation>
+    </message>
+    <message>
+        <source>More for %1</source>
+        <translation>%1 的更多内容</translation>
+    </message>
+</context>
+<context>
+    <name>ProfileCard</name>
+    <message>
+        <source>%1, playing as</source>
+        <translation>%1，正在使用</translation>
+    </message>
+    <message>
+        <source>Switch to %1</source>
+        <translation>切换到 %1</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight</name>
+    <message>
+        <source>Playing as</source>
+        <translation>当前用户</translation>
+    </message>
+    <message>
+        <source>Switch to</source>
+        <translation>切换到</translation>
+    </message>
+    <message>
+        <source>Signed in as %1</source>
+        <translation>已登录为 %1</translation>
+    </message>
+    <message>
+        <source>Not signed in</source>
+        <translation>未登录</translation>
+    </message>
+    <message>
+        <source>Requests</source>
+        <translation>请求</translation>
+    </message>
+    <message>
+        <source>More for %1</source>
+        <translation>%1 的更多内容</translation>
+    </message>
+</context>
+<context>
+    <name>FriendsDialog</name>
+    <message>
+        <source>Friends</source>
+        <translation>好友</translation>
+    </message>
+    <message>
+        <source>Friend code</source>
+        <translation>好友码</translation>
+    </message>
+</context>
+<context>
+    <name>SettingsPage</name>
+    <message>
+        <source>Wants to be friends</source>
+        <translation>想加你为好友</translation>
+    </message>
+    <message>
+        <source>Sent requests</source>
+        <translation>已发送的请求</translation>
+    </message>
+    <message>
+        <source>Request sent</source>
+        <translation>请求已发送</translation>
+    </message>
+    <message>
+        <source>Friends · %1 online</source>
+        <translation>好友 · %1 在线</translation>
+    </message>
+    <message>
+        <source>No friends yet</source>
+        <translation>还没有好友</translation>
+    </message>
+    <message>
+        <source>Share your friend code, or add someone&apos;s above.</source>
+        <translation>分享你的好友码，或在上面添加好友。</translation>
+    </message>
+    <message>
+        <source>Playing</source>
+        <translation>正在游玩</translation>
+    </message>
+    <message>
+        <source>Playing %1</source>
+        <translation>正在游玩 %1</translation>
+    </message>
+    <message>
+        <source>Online</source>
+        <translation>在线</translation>
+    </message>
+    <message>
+        <source>Offline</source>
+        <translation>离线</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>Every game; a game can set its own</source>
+        <translation>对所有游戏生效；单个游戏可单独设置</translation>
+    </message>
+    <message>
+        <source>Output engine, surround mode and muting in the background are under Advanced.</source>
+        <translation>输出引擎、环绕模式和后台静音在“高级”中。</translation>
+    </message>
+    <message>
+        <source>Output engine</source>
+        <translation>输出引擎</translation>
+    </message>
+    <message>
+        <source>Connection</source>
+        <translation>连接</translation>
+    </message>
+    <message>
+        <source>Find players on your network and in rooms</source>
+        <translation>在局域网和房间中寻找玩家</translation>
+    </message>
+    <message>
+        <source>Airplane mode</source>
+        <translation>飞行模式</translation>
+    </message>
+    <message>
+        <source>Games see no network at all</source>
+        <translation>游戏将完全看不到网络</translation>
+    </message>
+    <message>
+        <source>Play online through Nextendo</source>
+        <translation>通过 Nextendo 在线游玩</translation>
+    </message>
+    <message>
+        <source>A community service for online play</source>
+        <translation>用于在线游玩的社区服务</translation>
+    </message>
+    <message>
+        <source>Nextendo account</source>
+        <translation>Nextendo 账号</translation>
+    </message>
+    <message>
+        <source>The local profile that signs in</source>
+        <translation>用于登录的本地配置档</translation>
+    </message>
+    <message>
+        <source>Network adapter, custom servers, lobby token and the Mod Store address are under Advanced.</source>
+        <translation>网络适配器、自定义服务器、大厅令牌和 Mod 商店地址在“高级”中。</translation>
+    </message>
+    <message>
+        <source>Network adapter</source>
+        <translation>网络适配器</translation>
+    </message>
+    <message>
+        <source>Interface and game list</source>
+        <translation>界面与游戏列表</translation>
+    </message>
+    <message>
+        <source>Advanced graphics</source>
+        <translation>高级图形</translation>
+    </message>
+    <message>
+        <source>Advanced: diagnostics for bug reports, screenshots and resets.</source>
+        <translation>高级：错误报告、截图与重置相关的诊断。</translation>
+    </message>
+    <message>
+        <source>Advanced: artwork sources, the list view and the metadata cache.</source>
+        <translation>高级：封面图来源、列表视图和元数据缓存。</translation>
+    </message>
+    <message>
+        <source>Advanced: for troubleshooting a game or tuning performance. Each section says when to touch it.</source>
+        <translation>高级：用于排查游戏问题或调整性能。每节都会说明何时需要改动。</translation>
+    </message>
+    <message>
+        <source>Set the host audio backend and the sound mode games see.</source>
+        <translation>设置主机音频后端和游戏看到的声模式。</translation>
+    </message>
+    <message>
+        <source>Advanced: CPU, speed, console identity, storage and applets.</source>
+        <translation>高级：CPU、速度、主机身份、存储和小程序。</translation>
+    </message>
+    <message>
+        <source>Advanced: network adapter, custom servers and the public lobby.</source>
+        <translation>高级：网络适配器、自定义服务器和公开大厅。</translation>
+    </message>
+    <message>
+        <source>Behaviour</source>
+        <translation>行为</translation>
+    </message>
+    <message>
+        <source>Desktop integration</source>
+        <translation>桌面集成</translation>
+    </message>
+    <message>
+        <source>Hide the mouse when idle</source>
+        <translation>空闲时隐藏鼠标</translation>
+    </message>
+    <message>
+        <source>Gamemode</source>
+        <translation>游戏模式</translation>
+    </message>
+    <message>
+        <source>Linux</source>
+        <translation>Linux</translation>
+    </message>
+    <message>
+        <source>Force X11</source>
+        <translation>强制 X11</translation>
+    </message>
+    <message>
+        <source>Linux, when Wayland misbehaves</source>
+        <translation>Linux：Wayland 异常时使用</translation>
+    </message>
+    <message>
+        <source>Also removes every game’s own settings</source>
+        <translation>同时删除每个游戏的单独设置</translation>
+    </message>
+    <message>
+        <source>Reset all settings</source>
+        <translation>重置所有设置</translation>
+    </message>
+    <message>
+        <source>Where captures go</source>
+        <translation>截图与录像的保存位置</translation>
+    </message>
+    <message>
+        <source>Diagnostics</source>
+        <translation>诊断</translation>
+    </message>
+    <message>
+        <source>Support may ask you to change these</source>
+        <translation>技术支持可能要求你修改这些</translation>
+    </message>
+    <message>
+        <source>Log filter</source>
+        <translation>日志过滤</translation>
+    </message>
+    <message>
+        <source>Extended logging</source>
+        <translation>扩展日志</translation>
+    </message>
+    <message>
+        <source>Keeps the log after a crash</source>
+        <translation>崩溃后保留日志</translation>
+    </message>
+    <message>
+        <source>Write the log on every line</source>
+        <translation>每行都写入日志</translation>
+    </message>
+    <message>
+        <source>Show the log in a console</source>
+        <translation>在控制台显示日志</translation>
+    </message>
+    <message>
+        <source>Windows</source>
+        <translation>Windows</translation>
+    </message>
+    <message>
+        <source>Hide your user name in logs</source>
+        <translation>在日志中隐藏用户名</translation>
+    </message>
+    <message>
+        <source>For driver bug reports</source>
+        <translation>用于驱动缺陷报告</translation>
+    </message>
+    <message>
+        <source>Vulkan validation</source>
+        <translation>Vulkan 验证层</translation>
+    </message>
+    <message>
+        <source>RenderDoc hotkey</source>
+        <translation>RenderDoc 热键</translation>
+    </message>
+    <message>
+        <source>Check Vulkan at startup</source>
+        <translation>启动时检查 Vulkan</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>文件夹</translation>
+    </message>
+    <message>
+        <source>Ask where to save</source>
+        <translation>询问保存位置</translation>
+    </message>
+    <message>
+        <source>Height</source>
+        <translation>高度</translation>
+    </message>
+    <message>
+        <source>Log folder</source>
+        <translation>日志文件夹</translation>
+    </message>
+    <message>
+        <source>Artwork</source>
+        <translation>封面图</translation>
+    </message>
+    <message>
+        <source>Optional sources for missing icons and art</source>
+        <translation>为缺失的图标和封面图提供可选来源</translation>
+    </message>
+    <message>
+        <source>SteamGridDB API key</source>
+        <translation>SteamGridDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Empty disables lookup</source>
+        <translation>留空则禁用查询</translation>
+    </message>
+    <message>
+        <source>iiDB artwork API key</source>
+        <translation>iiDB 封面图 API 密钥</translation>
+    </message>
+    <message>
+        <source>Maintenance</source>
+        <translation>维护</translation>
+    </message>
+    <message>
+        <source>If the library shows stale names or icons</source>
+        <translation>当游戏库显示过时的名称或图标时</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Columns and text of the list layout</source>
+        <translation>列表布局的列与文本</translation>
+    </message>
+    <message>
+        <source>Folder icon size</source>
+        <translation>文件夹图标大小</translation>
+    </message>
+    <message>
+        <source>First line</source>
+        <translation>第一行</translation>
+    </message>
+    <message>
+        <source>Second line</source>
+        <translation>第二行</translation>
+    </message>
+    <message>
+        <source>Add-ons column</source>
+        <translation>附加内容列</translation>
+    </message>
+    <message>
+        <source>Size column</source>
+        <translation>大小列</translation>
+    </message>
+    <message>
+        <source>Format column</source>
+        <translation>格式列</translation>
+    </message>
+    <message>
+        <source>Play time column</source>
+        <translation>游玩时间列</translation>
+    </message>
+    <message>
+        <source>Add key</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Cache game list metadata</source>
+        <translation>缓存游戏列表元数据</translation>
+    </message>
+    <message>
+        <source>Reset metadata cache</source>
+        <translation>重置元数据缓存</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>重置</translation>
+    </message>
+    <message>
+        <source>Accuracy</source>
+        <translation>精度</translation>
+    </message>
+    <message>
+        <source>Higher is closer to the console, lower is faster</source>
+        <translation>越高越接近主机，越低越快</translation>
+    </message>
+    <message>
+        <source>Choose Fast or Accurate</source>
+        <translation>选择“快速”或“精确”</translation>
+    </message>
+    <message>
+        <source>GPU mode</source>
+        <translation>GPU 模式</translation>
+    </message>
+    <message>
+        <source>DMA accuracy</source>
+        <translation>DMA 精度</translation>
+    </message>
+    <message>
+        <source>GPU fence behaviour</source>
+        <translation>GPU 栅栏行为</translation>
+    </message>
+    <message>
+        <source>Switch 2 compute write mark</source>
+        <translation>Switch 2 计算写入标记</translation>
+    </message>
+    <message>
+        <source>Correctness knob for Switch 2 compute</source>
+        <translation>Switch 2 计算的正确性调节</translation>
+    </message>
+    <message>
+        <source>When games stutter while new effects appear</source>
+        <translation>新特效出现时游戏卡顿的情况</translation>
+    </message>
+    <message>
+        <source>Keep a pipeline cache on disk</source>
+        <translation>在磁盘上保留管线缓存</translation>
+    </message>
+    <message>
+        <source>Use the driver pipeline cache</source>
+        <translation>使用驱动管线缓存</translation>
+    </message>
+    <message>
+        <source>Precache shaders before a game starts</source>
+        <translation>游戏启动前预编译着色器</translation>
+    </message>
+    <message>
+        <source>Build all cached shaders first</source>
+        <translation>先构建所有已缓存的着色器</translation>
+    </message>
+    <message>
+        <source>Longer start, fewer hitches</source>
+        <translation>启动更久，卡顿更少</translation>
+    </message>
+    <message>
+        <source>Don&apos;t wait for shaders still compiling</source>
+        <translation>不等待仍在编译的着色器</translation>
+    </message>
+    <message>
+        <source>Draws skip effects that are not ready</source>
+        <translation>跳过尚未就绪的效果绘制</translation>
+    </message>
+    <message>
+        <source>Switch 2 draws with unbuilt shaders</source>
+        <translation>Switch 2 未构建完成着色器的绘制</translation>
+    </message>
+    <message>
+        <source>Wait per frame</source>
+        <translation>每帧等待时间</translation>
+    </message>
+    <message>
+        <source>Change only when a game shows broken graphics</source>
+        <translation>仅在游戏画面异常时修改</translation>
     </message>
 </context>
 </TS>
