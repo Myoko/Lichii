@@ -14792,6 +14792,14 @@ Restore defaults</source>
         <source>Your desktop draws the title bar. Restart Lichii to apply.</source>
         <translation>由桌面环境绘制标题栏。重启 Lichii 后生效。</translation>
     </message>
+    <message>
+        <source>Background brightness</source>
+        <translation>背景亮度</translation>
+    </message>
+    <message>
+        <source>Lift the dark look towards grey, or soften the light look&apos;s white</source>
+        <translation>把深色外观提亮偏灰，或柔化浅色外观的白色</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -92007,6 +92015,14 @@ NUP 未被更改。</translation>
         <source>None</source>
         <translation>无</translation>
     </message>
+    <message>
+        <source>Background brightness</source>
+        <translation>背景亮度</translation>
+    </message>
+    <message>
+        <source>Lift the dark look towards grey, or soften the light look&apos;s white</source>
+        <translation>把深色外观提亮偏灰，或柔化浅色外观的白色</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -108265,6 +108281,14 @@ Restore defaults</source>
     <message>
         <source>Your desktop draws the title bar. Restart Lichii to apply.</source>
         <translation>由桌面环境绘制标题栏。重启 Lichii 后生效。</translation>
+    </message>
+    <message>
+        <source>Background brightness</source>
+        <translation>背景亮度</translation>
+    </message>
+    <message>
+        <source>Lift the dark look towards grey, or soften the light look&apos;s white</source>
+        <translation>把深色外观提亮偏灰，或柔化浅色外观的白色</translation>
     </message>
 </context>
 <context>
@@ -230886,6 +230910,14 @@ NUP 未被更改。</translation>
     <message>
         <source>Custom</source>
         <translation>自定义</translation>
+    </message>
+    <message>
+        <source>Background brightness</source>
+        <translation>背景亮度</translation>
+    </message>
+    <message>
+        <source>Lift the dark look towards grey, or soften the light look&apos;s white</source>
+        <translation>把深色外观提亮偏灰，或柔化浅色外观的白色</translation>
     </message>
 </context>
 <context>
