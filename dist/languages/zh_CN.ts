@@ -14784,6 +14784,14 @@ Restore defaults</source>
         <source>Resume</source>
         <translation>继续</translation>
     </message>
+    <message>
+        <source>Use system title bar</source>
+        <translation>使用系统标题栏</translation>
+    </message>
+    <message>
+        <source>Your desktop draws the title bar. Restart Lichii to apply.</source>
+        <translation>由桌面环境绘制标题栏。重启 Lichii 后生效。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -230473,6 +230481,70 @@ NUP 未被更改。</translation>
         <source>%1 · Custom</source>
         <translation>%1 · 自定义</translation>
     </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::StoppingOverlay</name>
@@ -230663,6 +230735,158 @@ NUP 未被更改。</translation>
         <source>Close</source>
         <translation>关闭</translation>
     </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -230764,6 +230988,15160 @@ NUP 未被更改。</translation>
     <message>
         <source>Library folder: %1</source>
         <translation>库文件夹：%1</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ConfirmDialog</name>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QAbstractButton</name>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time</source>
+        <translation>游戏时间</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（最长优先）</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（最大优先）</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此库视图的封面图大小</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Chrome</name>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Dialog</name>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::DialogChrome</name>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QMessageBox</name>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Scrim</name>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::WindowCorners</name>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::FullscreenHint</name>
+    <message>
+        <source>Building 1 shader</source>
+        <translation>正在构建 1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building %1 shaders</source>
+        <translation>正在构建 %1 个着色器</translation>
+    </message>
+    <message>
+        <source>Got it</source>
+        <translation>知道了</translation>
+    </message>
+    <message>
+        <source>Open the in-game menu</source>
+        <translation>打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>Leave fullscreen</source>
+        <translation>离开全屏</translation>
+    </message>
+    <message>
+        <source>· leave fullscreen</source>
+        <translation>· 离开全屏</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Kind</name>
+    <message>
+        <source>Building 1 shader</source>
+        <translation>正在构建 1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building %1 shaders</source>
+        <translation>正在构建 %1 个着色器</translation>
+    </message>
+    <message>
+        <source>Got it</source>
+        <translation>知道了</translation>
+    </message>
+    <message>
+        <source>Open the in-game menu</source>
+        <translation>打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>Leave fullscreen</source>
+        <translation>离开全屏</translation>
+    </message>
+    <message>
+        <source>· leave fullscreen</source>
+        <translation>· 离开全屏</translation>
+    </message>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QPropertyAnimation</name>
+    <message>
+        <source>Building 1 shader</source>
+        <translation>正在构建 1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building %1 shaders</source>
+        <translation>正在构建 %1 个着色器</translation>
+    </message>
+    <message>
+        <source>Got it</source>
+        <translation>知道了</translation>
+    </message>
+    <message>
+        <source>Open the in-game menu</source>
+        <translation>打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>Leave fullscreen</source>
+        <translation>离开全屏</translation>
+    </message>
+    <message>
+        <source>· leave fullscreen</source>
+        <translation>· 离开全屏</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QTimer</name>
+    <message>
+        <source>Building 1 shader</source>
+        <translation>正在构建 1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building %1 shaders</source>
+        <translation>正在构建 %1 个着色器</translation>
+    </message>
+    <message>
+        <source>Got it</source>
+        <translation>知道了</translation>
+    </message>
+    <message>
+        <source>Open the in-game menu</source>
+        <translation>打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>Leave fullscreen</source>
+        <translation>离开全屏</translation>
+    </message>
+    <message>
+        <source>· leave fullscreen</source>
+        <translation>· 离开全屏</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::CircleButton</name>
+    <message>
+        <source>Play</source>
+        <translation>开始游戏</translation>
+    </message>
+    <message>
+        <source>Add game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Selected game actions</source>
+        <translation>所选游戏操作</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Not played yet</source>
+        <translation>尚未游玩</translation>
+    </message>
+    <message>
+        <source>%1h %2m played</source>
+        <translation>已游玩 %1 小时 %2 分</translation>
+    </message>
+    <message>
+        <source>%1m played</source>
+        <translation>已游玩 %1 分</translation>
+    </message>
+    <message>
+        <source>Add your games</source>
+        <translation>添加你的游戏</translation>
+    </message>
+    <message>
+        <source>No games found</source>
+        <translation>未找到游戏</translation>
+    </message>
+    <message>
+        <source>Select a game</source>
+        <translation>选择游戏</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Hero</name>
+    <message>
+        <source>Play</source>
+        <translation>开始游戏</translation>
+    </message>
+    <message>
+        <source>Add game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Selected game actions</source>
+        <translation>所选游戏操作</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Not played yet</source>
+        <translation>尚未游玩</translation>
+    </message>
+    <message>
+        <source>%1h %2m played</source>
+        <translation>已游玩 %1 小时 %2 分</translation>
+    </message>
+    <message>
+        <source>%1m played</source>
+        <translation>已游玩 %1 分</translation>
+    </message>
+    <message>
+        <source>Add your games</source>
+        <translation>添加你的游戏</translation>
+    </message>
+    <message>
+        <source>No games found</source>
+        <translation>未找到游戏</translation>
+    </message>
+    <message>
+        <source>Select a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::NextendoGameLine</name>
+    <message>
+        <source>Play</source>
+        <translation>开始游戏</translation>
+    </message>
+    <message>
+        <source>Add game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Selected game actions</source>
+        <translation>所选游戏操作</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Not played yet</source>
+        <translation>尚未游玩</translation>
+    </message>
+    <message>
+        <source>%1h %2m played</source>
+        <translation>已游玩 %1 小时 %2 分</translation>
+    </message>
+    <message>
+        <source>%1m played</source>
+        <translation>已游玩 %1 分</translation>
+    </message>
+    <message>
+        <source>Add your games</source>
+        <translation>添加你的游戏</translation>
+    </message>
+    <message>
+        <source>No games found</source>
+        <translation>未找到游戏</translation>
+    </message>
+    <message>
+        <source>Select a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::PillButton</name>
+    <message>
+        <source>Play</source>
+        <translation>开始游戏</translation>
+    </message>
+    <message>
+        <source>Add game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Selected game actions</source>
+        <translation>所选游戏操作</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Not played yet</source>
+        <translation>尚未游玩</translation>
+    </message>
+    <message>
+        <source>%1h %2m played</source>
+        <translation>已游玩 %1 小时 %2 分</translation>
+    </message>
+    <message>
+        <source>%1m played</source>
+        <translation>已游玩 %1 分</translation>
+    </message>
+    <message>
+        <source>Add your games</source>
+        <translation>添加你的游戏</translation>
+    </message>
+    <message>
+        <source>No games found</source>
+        <translation>未找到游戏</translation>
+    </message>
+    <message>
+        <source>Select a game</source>
+        <translation>选择游戏</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QLabel</name>
+    <message>
+        <source>Play</source>
+        <translation>开始游戏</translation>
+    </message>
+    <message>
+        <source>Add game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Selected game actions</source>
+        <translation>所选游戏操作</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Not played yet</source>
+        <translation>尚未游玩</translation>
+    </message>
+    <message>
+        <source>%1h %2m played</source>
+        <translation>已游玩 %1 小时 %2 分</translation>
+    </message>
+    <message>
+        <source>%1m played</source>
+        <translation>已游玩 %1 分</translation>
+    </message>
+    <message>
+        <source>Add your games</source>
+        <translation>添加你的游戏</translation>
+    </message>
+    <message>
+        <source>No games found</source>
+        <translation>未找到游戏</translation>
+    </message>
+    <message>
+        <source>Select a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>%1 ms</source>
+        <translation>%1 ms</translation>
+    </message>
+    <message>
+        <source>Show the bar</source>
+        <translation>显示状态条</translation>
+    </message>
+    <message>
+        <source>%1 FPS</source>
+        <translation>%1 FPS</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time</source>
+        <translation>游戏时间</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（最长优先）</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（最大优先）</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此库视图的封面图大小</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <source>Short stutters are normal while this runs. The next launch precaches them.</source>
+        <translation>运行期间短暂卡顿属正常。下次启动会预编译它们。</translation>
+    </message>
+    <message>
+        <source>Precompile All Shaders for this game</source>
+        <translation>为此游戏预编译所有着色器</translation>
+    </message>
+    <message>
+        <source>Shader settings</source>
+        <translation>着色器设置</translation>
+    </message>
+    <message>
+        <source>Shaders %1</source>
+        <translation>着色器 %1</translation>
+    </message>
+    <message>
+        <source>Building: 1 shader</source>
+        <translation>正在构建：1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building: %1 shaders</source>
+        <translation>正在构建：%1 个着色器</translation>
+    </message>
+    <message>
+        <source>%1, %2 left</source>
+        <translation>%1，剩余 %2</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::BarChip</name>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>%1 ms</source>
+        <translation>%1 ms</translation>
+    </message>
+    <message>
+        <source>Show the bar</source>
+        <translation>显示状态条</translation>
+    </message>
+    <message>
+        <source>%1 FPS</source>
+        <translation>%1 FPS</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::BarMetrics</name>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>%1 ms</source>
+        <translation>%1 ms</translation>
+    </message>
+    <message>
+        <source>Show the bar</source>
+        <translation>显示状态条</translation>
+    </message>
+    <message>
+        <source>%1 FPS</source>
+        <translation>%1 FPS</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ConfigurationStatus</name>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>%1 ms</source>
+        <translation>%1 ms</translation>
+    </message>
+    <message>
+        <source>Show the bar</source>
+        <translation>显示状态条</translation>
+    </message>
+    <message>
+        <source>%1 FPS</source>
+        <translation>%1 FPS</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::InGameBar</name>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>%1 ms</source>
+        <translation>%1 ms</translation>
+    </message>
+    <message>
+        <source>Show the bar</source>
+        <translation>显示状态条</translation>
+    </message>
+    <message>
+        <source>%1 FPS</source>
+        <translation>%1 FPS</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ShaderChip</name>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>%1 ms</source>
+        <translation>%1 ms</translation>
+    </message>
+    <message>
+        <source>Show the bar</source>
+        <translation>显示状态条</translation>
+    </message>
+    <message>
+        <source>%1 FPS</source>
+        <translation>%1 FPS</translation>
+    </message>
+    <message>
+        <source>Short stutters are normal while this runs. The next launch precaches them.</source>
+        <translation>运行期间短暂卡顿属正常。下次启动会预编译它们。</translation>
+    </message>
+    <message>
+        <source>Precompile All Shaders for this game</source>
+        <translation>为此游戏预编译所有着色器</translation>
+    </message>
+    <message>
+        <source>Shader settings</source>
+        <translation>着色器设置</translation>
+    </message>
+    <message>
+        <source>Shaders %1</source>
+        <translation>着色器 %1</translation>
+    </message>
+    <message>
+        <source>Building: 1 shader</source>
+        <translation>正在构建：1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building: %1 shaders</source>
+        <translation>正在构建：%1 个着色器</translation>
+    </message>
+    <message>
+        <source>%1, %2 left</source>
+        <translation>%1，剩余 %2</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ActionTile</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::CloseHint</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::FeatureChip</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::FlowLayout</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::GameArt</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::GlyphButton</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Hairline</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Short stutters are normal while this runs. The next launch precaches them.</source>
+        <translation>运行期间短暂卡顿属正常。下次启动会预编译它们。</translation>
+    </message>
+    <message>
+        <source>Precompile All Shaders for this game</source>
+        <translation>为此游戏预编译所有着色器</translation>
+    </message>
+    <message>
+        <source>Shader settings</source>
+        <translation>着色器设置</translation>
+    </message>
+    <message>
+        <source>Shaders %1</source>
+        <translation>着色器 %1</translation>
+    </message>
+    <message>
+        <source>Building: 1 shader</source>
+        <translation>正在构建：1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building: %1 shaders</source>
+        <translation>正在构建：%1 个着色器</translation>
+    </message>
+    <message>
+        <source>%1, %2 left</source>
+        <translation>%1，剩余 %2</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::HoverButton</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::MoreRow</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::PageButton</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::PanelFrame</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QAbstractSlider</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QAction</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time</source>
+        <translation>游戏时间</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（最长优先）</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（最大优先）</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此库视图的封面图大小</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QMenu</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time</source>
+        <translation>游戏时间</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（最长优先）</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（最大优先）</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此库视图的封面图大小</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QScrollArea</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SegmentedControl</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SettingsRow</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <source>Short stutters are normal while this runs. The next launch precaches them.</source>
+        <translation>运行期间短暂卡顿属正常。下次启动会预编译它们。</translation>
+    </message>
+    <message>
+        <source>Precompile All Shaders for this game</source>
+        <translation>为此游戏预编译所有着色器</translation>
+    </message>
+    <message>
+        <source>Shader settings</source>
+        <translation>着色器设置</translation>
+    </message>
+    <message>
+        <source>Shaders %1</source>
+        <translation>着色器 %1</translation>
+    </message>
+    <message>
+        <source>Building: 1 shader</source>
+        <translation>正在构建：1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building: %1 shaders</source>
+        <translation>正在构建：%1 个着色器</translation>
+    </message>
+    <message>
+        <source>%1, %2 left</source>
+        <translation>%1，剩余 %2</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ValueButton</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::VolumeBlock</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::VolumeControl</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::VolumeTrack</name>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Frame gen</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，需下次启动才生效。请在未运行游戏时于“设置”中修改。</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>全局</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>声音</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::GameList</name>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::GameListPlaceholder</name>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Launcher</name>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::LibraryHeader</name>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time</source>
+        <translation>游戏时间</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（最长优先）</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（最大优先）</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此库视图的封面图大小</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::PlayTimeManager</name>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QMainWindow</name>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QModelIndex</name>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QStackedLayout</name>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::RunningTitleBar</name>
+    <message>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
+    </message>
+    <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::LibraryMenuButton</name>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time</source>
+        <translation>游戏时间</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（最长优先）</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（最大优先）</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此库视图的封面图大小</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QActionGroup</name>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time</source>
+        <translation>游戏时间</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（最长优先）</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（最大优先）</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此库视图的封面图大小</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ViewButtons</name>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time</source>
+        <translation>游戏时间</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（最长优先）</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（最大优先）</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此库视图的封面图大小</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::GamesPopover</name>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::NetworkChip</name>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::NextendoBar</name>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::NextendoGameChip</name>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::NextendoLive</name>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::PopoverRows</name>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::StatusPageButton</name>
+    <message>
+        <source>Nobody playing online</source>
+        <translation>无人在线</translation>
+    </message>
+    <message>
+        <source>1 playing online</source>
+        <translation>1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 playing online</source>
+        <translation>%1 人在线</translation>
+    </message>
+    <message>
+        <source>No lobbies open</source>
+        <translation>没有开放房间</translation>
+    </message>
+    <message>
+        <source>Online with version %1</source>
+        <translation>版本 %1 在线</translation>
+    </message>
+    <message>
+        <source>Sign in again to allow NextRupees</source>
+        <translation>重新登录以允许 NextRupees</translation>
+    </message>
+    <message>
+        <source>Nobody else online in this game</source>
+        <translation>此游戏没有其他在线玩家</translation>
+    </message>
+    <message>
+        <source>%1 online in this game</source>
+        <translation>此游戏 %1 在线</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 在线</translation>
+    </message>
+    <message>
+        <source>1 game with servers</source>
+        <translation>1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>%1 games with servers</source>
+        <translation>%1 个游戏有服务器</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Button</name>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Card</name>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::GetStarted</name>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Panel</name>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::PresetCard</name>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Progress</name>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QVBoxLayout</name>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Step</name>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::System</name>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Keys</source>
+        <translation>密钥</translation>
+    </message>
+    <message>
+        <source>Firmware</source>
+        <translation>固件</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Controller</source>
+        <translation>控制器</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>You can change all of this later in Settings.</source>
+        <translation>之后可在“设置”中更改所有这些。</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with</source>
+        <translation>游玩时，打开游戏内菜单的按键</translation>
+    </message>
+    <message>
+        <source>or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <source>· change it in Shortcuts</source>
+        <translation>· 在“快捷键”中更改</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Add your keys</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要你自己的 Switch 的密钥才能读取游戏。密钥只保存在本机。</translation>
+    </message>
+    <message>
+        <source>Add firmware</source>
+        <translation>添加固件</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要你自己的 Switch 的系统文件。选择你转储的文件夹或 ZIP。</translation>
+    </message>
+    <message>
+        <source>Add game folders</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii looks for games in these folders and shows them in your library.</source>
+        <translation>Lichii 会在这些文件夹中查找游戏并显示在库中。</translation>
+    </message>
+    <message>
+        <source>Check your controller</source>
+        <translation>检查控制器</translation>
+    </message>
+    <message>
+        <source>Player 1 plays with this controller. Map its buttons if they don&apos;t match.</source>
+        <translation>玩家 1 使用此手柄。如果按键不匹配，请映射按键。</translation>
+    </message>
+    <message>
+        <source>Pick a preset</source>
+        <translation>选择预设</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>为此电脑设置分辨率、缩放和抗锯齿。游戏单独设置保持不变。</translation>
+    </message>
+    <message>
+        <source>Step %1 of %2</source>
+        <translation>第 %1 步，共 %2 步</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Stop the game to change keys</source>
+        <translation>停止游戏以更改密钥</translation>
+    </message>
+    <message>
+        <source>Choose prod.keys</source>
+        <translation>选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Found in the switch folder after you dump them from your console</source>
+        <translation>从主机转储后在 switch 文件夹中找到</translation>
+    </message>
+    <message>
+        <source>prod.keys · installed</source>
+        <translation>prod.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Add title.keys (optional)</source>
+        <translation>添加 title.keys（可选）</translation>
+    </message>
+    <message>
+        <source>Needed for some updates and DLC</source>
+        <translation>部分更新和 DLC 需要</translation>
+    </message>
+    <message>
+        <source>title.keys · installed</source>
+        <translation>title.keys · 已安装</translation>
+    </message>
+    <message>
+        <source>Put it next to prod.keys, then choose prod.keys again</source>
+        <translation>把它放在 prod.keys 旁边，然后重新选择 prod.keys</translation>
+    </message>
+    <message>
+        <source>Stop the game to change firmware</source>
+        <translation>停止游戏以更改固件</translation>
+    </message>
+    <message>
+        <source>Firmware %1 installed</source>
+        <translation>固件 %1 已安装</translation>
+    </message>
+    <message>
+        <source>Add your keys first</source>
+        <translation>请先添加密钥</translation>
+    </message>
+    <message>
+        <source>Choose a firmware folder</source>
+        <translation>选择固件文件夹</translation>
+    </message>
+    <message>
+        <source>The folder of .nca files you dumped from your console</source>
+        <translation>你从主机转储的 .nca 文件所在文件夹</translation>
+    </message>
+    <message>
+        <source>Choose a firmware ZIP</source>
+        <translation>选择固件 ZIP</translation>
+    </message>
+    <message>
+        <source>The same files packed in a .zip archive</source>
+        <translation>同样文件打包成的 .zip 归档</translation>
+    </message>
+    <message>
+        <source>Add a game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii scans it and lists its games in your library</source>
+        <translation>Lichii 会扫描并列出其中的游戏</translation>
+    </message>
+    <message>
+        <source>Player 1 · connected</source>
+        <translation>玩家 1 · 已连接</translation>
+    </message>
+    <message>
+        <source>Player 1 · not connected</source>
+        <translation>玩家 1 · 未连接</translation>
+    </message>
+    <message>
+        <source>Input: %1</source>
+        <translation>输入：%1</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Opens player 1&apos;s buttons in Controls when you finish</source>
+        <translation>完成时会打开“控制”中玩家 1 的按键</translation>
+    </message>
+    <message>
+        <source>Opens after Finish</source>
+        <translation>完成之后打开</translation>
+    </message>
+    <message>
+        <source>Now</source>
+        <translation>现在</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::BasicSetting</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Chip</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ChipBar</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ComboPill</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::DescriptionLabel</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Elbow</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::FieldPill</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::IconTile</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ManageButton</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ModeSegment</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::NavigationButton</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::OverrideState</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QComboBox</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QGroupBox</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QHBoxLayout</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QLayout</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QLineEdit</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QSlider</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Record</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SectionColumns</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SettingsBackdrop</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SlimSlider</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::StatusBanner</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Surface</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SwatchButton</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ToggleSwitch</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <source>Short stutters are normal while this runs. The next launch precaches them.</source>
+        <translation>运行期间短暂卡顿属正常。下次启动会预编译它们。</translation>
+    </message>
+    <message>
+        <source>Precompile All Shaders for this game</source>
+        <translation>为此游戏预编译所有着色器</translation>
+    </message>
+    <message>
+        <source>Shader settings</source>
+        <translation>着色器设置</translation>
+    </message>
+    <message>
+        <source>Shaders %1</source>
+        <translation>着色器 %1</translation>
+    </message>
+    <message>
+        <source>Building: 1 shader</source>
+        <translation>正在构建：1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building: %1 shaders</source>
+        <translation>正在构建：%1 个着色器</translation>
+    </message>
+    <message>
+        <source>%1, %2 left</source>
+        <translation>%1，剩余 %2</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Tone</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::VisibilityMirror</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::WatchWidget</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Widget</name>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Return to the library without applying changes</source>
+        <translation>返回游戏库且不应用更改</translation>
+    </message>
+    <message>
+        <source>Game settings</source>
+        <translation>游戏设置</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Search this game&apos;s settings</source>
+        <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Search settings</source>
+        <translation>搜索设置</translation>
+    </message>
+    <message>
+        <source>Everyday</source>
+        <translation>日常</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>No matching settings</source>
+        <translation>没有匹配的设置</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>%1 · Everyday</source>
+        <translation>%1 · 日常</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced › %2</source>
+        <translation>%1 › 高级 › %2</translation>
+    </message>
+    <message>
+        <source>%1 › Advanced</source>
+        <translation>%1 › 高级</translation>
+    </message>
+    <message>
+        <source>Results for “%1”</source>
+        <translation>“%1”的结果</translation>
+    </message>
+    <message>
+        <source>Advanced matches are included when Advanced is on.</source>
+        <translation>开启“高级”时会包含高级匹配项。</translation>
+    </message>
+    <message>
+        <source>Turn on Advanced to include its settings.</source>
+        <translation>打开“高级”以包含其设置。</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>%1 %2×</source>
+        <translation>%1 %2×</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开</translation>
+    </message>
+    <message>
+        <source>Global · %1</source>
+        <translation>全局 · %1</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Changed</source>
+        <translation>已更改</translation>
+    </message>
+    <message>
+        <source>Use global setting</source>
+        <translation>使用全局设置</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Lichii · build %1</source>
+        <translation>Lichii · 构建 %1</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ShaderPopover</name>
+    <message>
+        <source>Short stutters are normal while this runs. The next launch precaches them.</source>
+        <translation>运行期间短暂卡顿属正常。下次启动会预编译它们。</translation>
+    </message>
+    <message>
+        <source>Precompile All Shaders for this game</source>
+        <translation>为此游戏预编译所有着色器</translation>
+    </message>
+    <message>
+        <source>Shader settings</source>
+        <translation>着色器设置</translation>
+    </message>
+    <message>
+        <source>Shaders %1</source>
+        <translation>着色器 %1</translation>
+    </message>
+    <message>
+        <source>Building: 1 shader</source>
+        <translation>正在构建：1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building: %1 shaders</source>
+        <translation>正在构建：%1 个着色器</translation>
+    </message>
+    <message>
+        <source>%1, %2 left</source>
+        <translation>%1，剩余 %2</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Check</name>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Pill</name>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::StartupPrompt</name>
+    <message>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QVariantAnimation</name>
+    <message>
+        <source>Closing software…</source>
+        <translation>正在关闭软件…</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::FrameEdges</name>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::GameListSearchField</name>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::MenuButtonPress</name>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::TitleMenuButton</name>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::TopBar</name>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::WindowButton</name>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::WindowDragBar</name>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::WindowsWindowFrame</name>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Filter by console</source>
+        <translation>按主机筛选</translation>
+    </message>
+    <message>
+        <source>Add or load games</source>
+        <translation>添加或加载游戏</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>More menus</source>
+        <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
     </message>
 </context>
 </TS>
