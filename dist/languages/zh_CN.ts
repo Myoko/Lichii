@@ -3202,6 +3202,10 @@ Windows and Linux only. Takes effect when a game starts.</source>
 在 Linux 上，使用 GameMode 1.8 或更新版本时，它会在几秒内撤销此设置：请在模拟器设置中关闭 GameMode，或在 gamemode.ini 的 [cpu] 下同时设置 pin_cores=no 和 park_cores=no。
 仅 Windows 和 Linux。游戏启动时生效。</translation>
     </message>
+    <message>
+        <source>Lets the window manager draw the title bar and window controls. Applies after a restart.</source>
+        <translation>由窗口管理器绘制标题栏和窗口控件。重启后生效。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -57951,6 +57955,10 @@ The original files are untouched; delete them if you no longer need them.</sourc
         <source>Automatic</source>
         <translation>自动</translation>
     </message>
+    <message>
+        <source>Speed locked to 100% for online play</source>
+        <translation>在线游玩时速度锁定为 100%</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -72234,6 +72242,10 @@ Please try again or contact the developer of the software.</source>
 %1
 
 %2</translation>
+    </message>
+    <message>
+        <source>Error Code: %1-%2</source>
+        <translation>错误代码：%1-%2</translation>
     </message>
 </context>
 <context>
@@ -108233,6 +108245,18 @@ Restore defaults</source>
     <message>
         <source>High-end</source>
         <translation>高端</translation>
+    </message>
+    <message>
+        <source>Uses normal game speed. Stop the game to change this setting.</source>
+        <translation>使用正常游戏速度。停止游戏后才能更改此设置。</translation>
+    </message>
+    <message>
+        <source>Use system title bar</source>
+        <translation>使用系统标题栏</translation>
+    </message>
+    <message>
+        <source>Your desktop draws the title bar. Restart Lichii to apply.</source>
+        <translation>由桌面环境绘制标题栏。重启 Lichii 后生效。</translation>
     </message>
 </context>
 <context>
@@ -230733,6 +230757,13 @@ NUP 未被更改。</translation>
     <message>
         <source>Close</source>
         <translation>关闭</translation>
+    </message>
+</context>
+<context>
+    <name>FolderBadge</name>
+    <message>
+        <source>Library folder: %1</source>
+        <translation>库文件夹：%1</translation>
     </message>
 </context>
 </TS>
