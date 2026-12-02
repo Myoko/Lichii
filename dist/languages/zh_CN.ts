@@ -57927,6 +57927,10 @@ The original files are untouched; delete them if you no longer need them.</sourc
         <source>%1 · Custom</source>
         <translation>%1 · 自定义</translation>
     </message>
+    <message>
+        <source>Show menu bar</source>
+        <translation>显示菜单栏</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -68344,6 +68348,10 @@ NUP 未被更改。</translation>
     <message>
         <source>Choose a value between 0% and 100%</source>
         <translation>选择一个介于 0% 和 100% 之间的值</translation>
+    </message>
+    <message>
+        <source>Show menu bar</source>
+        <translation>显示菜单栏</translation>
     </message>
 </context>
 <context>
@@ -91943,6 +91951,10 @@ NUP 未被更改。</translation>
         <source>More menus</source>
         <translation>更多菜单</translation>
     </message>
+    <message>
+        <source>Show menu bar</source>
+        <translation>显示菜单栏</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -96415,6 +96427,10 @@ NUP 未被更改。</translation>
     <message>
         <source>More menus</source>
         <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>Show menu bar</source>
+        <translation>显示菜单栏</translation>
     </message>
 </context>
 <context>
@@ -103737,6 +103753,10 @@ Restore defaults</source>
     <message>
         <source>Pause</source>
         <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Show menu bar</source>
+        <translation>显示菜单栏</translation>
     </message>
 </context>
 <context>
@@ -116602,6 +116622,10 @@ NUP 未被更改。</translation>
         <source>Pause</source>
         <translation>暂停</translation>
     </message>
+    <message>
+        <source>Show menu bar</source>
+        <translation>显示菜单栏</translation>
+    </message>
 </context>
 <context>
     <name>QPixmapCache</name>
@@ -118682,6 +118706,10 @@ NUP 未被更改。</translation>
     <message>
         <source>Close window</source>
         <translation>关闭窗口</translation>
+    </message>
+    <message>
+        <source>Show menu bar</source>
+        <translation>显示菜单栏</translation>
     </message>
 </context>
 <context>
