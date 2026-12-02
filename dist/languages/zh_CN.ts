@@ -14742,6 +14742,34 @@ Restore defaults</source>
         <source>System NAND</source>
         <translation>系统 NAND</translation>
     </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Resume</source>
+        <translation>继续</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -35215,6 +35243,66 @@ Restore defaults</source>
     <message>
         <source>Search this game&apos;s settings</source>
         <translation>搜索此游戏的设置</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Resume</source>
+        <translation>继续</translation>
     </message>
 </context>
 <context>
@@ -57685,6 +57773,130 @@ The original files are untouched; delete them if you no longer need them.</sourc
         <source>No</source>
         <translation>否</translation>
     </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Install firmware</source>
+        <translation>安装固件</translation>
+    </message>
+    <message>
+        <source>From your own console dump</source>
+        <translation>从你自己主机的转储</translation>
+    </message>
+    <message>
+        <source>From a folder</source>
+        <translation>从文件夹</translation>
+    </message>
+    <message>
+        <source>The folder with the .nca files</source>
+        <translation>包含 .nca 文件的文件夹</translation>
+    </message>
+    <message>
+        <source>From a ZIP</source>
+        <translation>从 ZIP</translation>
+    </message>
+    <message>
+        <source>A zipped firmware dump</source>
+        <translation>压缩的固件转储</translation>
+    </message>
+    <message>
+        <source>Content</source>
+        <translation>内容</translation>
+    </message>
+    <message>
+        <source>Full copy</source>
+        <translation>完整复制</translation>
+    </message>
+    <message>
+        <source>Folders only</source>
+        <translation>仅文件夹</translation>
+    </message>
+    <message>
+        <source>Full copy copies every file into the new folder; folders only creates the folder structure.</source>
+        <translation>完整复制会把所有文件复制到新文件夹；仅文件夹只创建文件夹结构。</translation>
+    </message>
+    <message>
+        <source>Mode</source>
+        <translation>模式</translation>
+    </message>
+    <message>
+        <source>Dump folder</source>
+        <translation>转储文件夹</translation>
+    </message>
+    <message>
+        <source>SD card (atmosphere)</source>
+        <translation>SD 卡（atmosphere）</translation>
+    </message>
+    <message>
+        <source>Destination</source>
+        <translation>目标位置</translation>
+    </message>
+    <message>
+        <source>Dump</source>
+        <translation>转储</translation>
+    </message>
+    <message>
+        <source>What is this file?</source>
+        <translation>这是什么文件？</translation>
+    </message>
+    <message>
+        <source>An .nca needs a type before installing</source>
+        <translation>.nca 在安装前需要指定类型</translation>
+    </message>
+    <message>
+        <source>In most instances, the default &apos;Game&apos; is fine.</source>
+        <translation>大多数情况下默认的“游戏”即可。</translation>
+    </message>
+    <message>
+        <source>Install</source>
+        <translation>安装</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -68091,6 +68303,18 @@ NUP 未被更改。</translation>
         <source>More menus</source>
         <translation>更多菜单</translation>
     </message>
+    <message>
+        <source>From</source>
+        <translation>从</translation>
+    </message>
+    <message>
+        <source>Set threshold</source>
+        <translation>阈值设定</translation>
+    </message>
+    <message>
+        <source>Choose a value between 0% and 100%</source>
+        <translation>选择一个介于 0% 和 100% 之间的值</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -74705,6 +74929,22 @@ By selecting &quot;From Lichii&quot;, previous save data stored in Ryujinx will 
         <source>Both apps will use one save. The one you don’t pick is kept as a backup.</source>
         <translation>两个应用将使用同一个存档。未选中的那份会保留为备份。</translation>
     </message>
+    <message>
+        <source>No save yet</source>
+        <translation>尚无存档</translation>
+    </message>
+    <message>
+        <source>today %1</source>
+        <translation>今天 %1</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n day(s) ago</source>
+        <translation><numerusform>%n 天前</numerusform></translation>
+    </message>
+    <message>
+        <source>Saved %1 · %2</source>
+        <translation>已保存 %1 · %2</translation>
+    </message>
 </context>
 <context>
     <name>SequenceDialog</name>
@@ -80609,6 +80849,10 @@ NUP 未被更改。</translation>
     <message>
         <source>Games with their own value for one of these settings use the recommended value too; other per-game settings do not change. Your previous settings are saved: Help › Restore My Previous Settings brings them back.</source>
         <translation>若某个设置游戏已有自己的值，也会改用推荐值；其它游戏单独设置不变。你之前的设置已保存：帮助 › 恢复我之前的设置 可还原。</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
     </message>
 </context>
 <context>
@@ -107792,6 +108036,54 @@ Restore defaults</source>
         <source>SGSR EdgeDir</source>
         <translation>SGSR EdgeDir</translation>
     </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Resume</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Decrease</source>
+        <translation>减少</translation>
+    </message>
+    <message>
+        <source>Increase</source>
+        <translation>增加</translation>
+    </message>
+    <message>
+        <source>Low-end</source>
+        <translation>低端</translation>
+    </message>
+    <message>
+        <source>Mid-range</source>
+        <translation>中端</translation>
+    </message>
+    <message>
+        <source>High-end</source>
+        <translation>高端</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -112085,6 +112377,90 @@ NUP 未被更改。</translation>
         <source>Rescan library</source>
         <translation>重新扫描游戏库</translation>
     </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <source>Resume</source>
+        <translation>继续</translation>
+    </message>
 </context>
 <context>
     <name>InGameBar</name>
@@ -113381,6 +113757,10 @@ NUP 未被更改。</translation>
     <message>
         <source>%1 ms</source>
         <translation>%1 ms</translation>
+    </message>
+    <message>
+        <source>%1 FPS</source>
+        <translation>%1 FPS</translation>
     </message>
 </context>
 <context>
@@ -114747,6 +115127,26 @@ NUP 未被更改。</translation>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
     </message>
+    <message>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <source>All game settings</source>
+        <translation>所有游戏设置</translation>
+    </message>
+    <message>
+        <source>Muted</source>
+        <translation>已静音</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
 </context>
 <context>
     <name>Launcher</name>
@@ -116059,6 +116459,62 @@ NUP 未被更改。</translation>
     <message>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
+    </message>
+    <message>
+        <source>Restart</source>
+        <translation>重新启动</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation>预设</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>分辨率</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>More controls</source>
+        <translation>更多控制</translation>
+    </message>
+    <message>
+        <source>On now</source>
+        <translation>现已开启</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>FX</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation>暂停</translation>
     </message>
 </context>
 <context>
@@ -227230,6 +227686,10 @@ NUP 未被更改。</translation>
         <source>More menus</source>
         <translation>更多菜单</translation>
     </message>
+    <message>
+        <source>Resume</source>
+        <translation>继续</translation>
+    </message>
 </context>
 <context>
     <name>QScrollArea</name>
@@ -227910,6 +228370,86 @@ NUP 未被更改。</translation>
     <message>
         <source>Games on Nextendo, %1 of them with players right now</source>
         <translation>Nextendo 上的游戏，其中 %1 个当前有玩家</translation>
+    </message>
+    <message>
+        <source>1 lobby</source>
+        <translation>1 个大厅</translation>
+    </message>
+    <message>
+        <source>%1 lobbies</source>
+        <translation>%1 个大厅</translation>
+    </message>
+    <message>
+        <source>1 friend</source>
+        <translation>1 位好友</translation>
+    </message>
+    <message>
+        <source>%1 friends</source>
+        <translation>%1 位好友</translation>
+    </message>
+    <message>
+        <source>None of your games has Nextendo servers</source>
+        <translation>你的游戏都没有 Nextendo 服务器</translation>
+    </message>
+    <message>
+        <source>In library</source>
+        <translation>在库中</translation>
+    </message>
+    <message>
+        <source>Lobbies not shown</source>
+        <translation>未显示大厅</translation>
+    </message>
+    <message>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>not in your library</source>
+        <translation>不在你的库中</translation>
+    </message>
+    <message>
+        <source>Friends playing: %1</source>
+        <translation>好友在玩：%1</translation>
+    </message>
+    <message>
+        <source>Open status page</source>
+        <translation>打开状态页</translation>
+    </message>
+    <message>
+        <source>Games online now</source>
+        <translation>当前在线游戏</translation>
+    </message>
+    <message>
+        <source>%1 players · %2 games with servers · sorted by players</source>
+        <translation>%1 名玩家 · %2 个游戏有服务器 · 按玩家数排序</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>My library</source>
+        <translation>我的库</translation>
+    </message>
+    <message>
+        <source>Updated just now</source>
+        <translation>刚刚更新</translation>
+    </message>
+    <message>
+        <source>Updated %1 s ago</source>
+        <translation>%1 秒前更新</translation>
+    </message>
+    <message>
+        <source>Nobody is playing on Nextendo now</source>
+        <translation>目前没有人在 Nextendo 上游玩</translation>
+    </message>
+    <message>
+        <source>1 player online on Nextendo</source>
+        <translation>Nextendo 上 1 人在线</translation>
+    </message>
+    <message>
+        <source>%1 players online on Nextendo</source>
+        <translation>Nextendo 上 %1 人在线</translation>
     </message>
 </context>
 <context>
