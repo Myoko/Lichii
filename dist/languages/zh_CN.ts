@@ -3192,6 +3192,16 @@ Takes effect after restarting the game.</source>
         <source>Audio</source>
         <translation>声音</translation>
     </message>
+    <message>
+        <source>Pins the emulator&apos;s GPU threads to dedicated physical CPU cores and keeps the emulated CPU cores off them.
+Can hurt performance on CPUs with few cores. On Linux, a CPU of 4 cores with 8 threads, such as the Steam Deck&apos;s, gives only the back GPU thread a core of its own. Skipped on other CPUs with fewer than 6 physical performance cores.
+On Linux, when GameMode 1.8 or later is in use it undoes this within seconds: turn off GameMode in the emulator&apos;s settings, or set both pin_cores=no and park_cores=no under [cpu] in gamemode.ini.
+Windows and Linux only. Takes effect when a game starts.</source>
+        <translation>将模拟器的 GPU 线程固定到专用的物理 CPU 核心，并让模拟的 CPU 核心避开这些核心。
+在核心较少的 CPU 上可能降低性能。在 Linux 上，4 核 8 线程的 CPU（例如 Steam Deck）只会给 GPU 后端线程分配一个独立核心。物理性能核少于 6 个的其它 CPU 会跳过此设置。
+在 Linux 上，使用 GameMode 1.8 或更新版本时，它会在几秒内撤销此设置：请在模拟器设置中关闭 GameMode，或在 gamemode.ini 的 [cpu] 下同时设置 pin_cores=no 和 park_cores=no。
+仅 Windows 和 Linux。游戏启动时生效。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -57896,6 +57906,14 @@ The original files are untouched; delete them if you no longer need them.</sourc
     <message>
         <source>Install</source>
         <translation>安装</translation>
+    </message>
+    <message>
+        <source>&amp;Artwork Size</source>
+        <translation>&amp;封面图大小</translation>
+    </message>
+    <message>
+        <source>Extra Large (384x384)</source>
+        <translation>超大（384x384）</translation>
     </message>
 </context>
 <context>
@@ -116680,6 +116698,14 @@ NUP 未被更改。</translation>
     <message>
         <source>List view</source>
         <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此库视图的封面图大小</translation>
     </message>
 </context>
 <context>
