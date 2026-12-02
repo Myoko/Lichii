@@ -448,6 +448,7 @@ public:
     Id mesh_primitive_count{};
     Id mesh_shared_u32{};   ///< pointer type to one workgroup word
     Id mesh_primitive_indices{};
+    Id mesh_cull_primitive{};
     Id mesh_point_size{}; ///< PointSize output array of a mesh program, if any
     MeshInfo mesh_info{};
     u32 mesh_threads{};
@@ -467,6 +468,7 @@ public:
     Id mesh_task_payload_buffer{};
     Id mesh_task_offsets_buffer{};
     Id mesh_task_args_buffer{};
+    Id mesh_task_lookup{};
     Id mesh_group_index{};
     /// NumWorkgroups of a native mesh program (Profile::has_broken_mesh_user_sgprs only).
     Id mesh_num_workgroups{};
@@ -528,6 +530,7 @@ private:
     void DefineOutputs(const IR::Program& program);
     void DefineMesh(const IR::Program& program);
     void DefineMeshEmulationOutput();
+    void DefineMeshTaskLookup();
 };
 
 } // namespace Shader::Backend::SPIRV
