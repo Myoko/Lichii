@@ -57931,6 +57931,26 @@ The original files are untouched; delete them if you no longer need them.</sourc
         <source>Show menu bar</source>
         <translation>显示菜单栏</translation>
     </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Automatic</source>
+        <translation>自动</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -91955,6 +91975,18 @@ NUP 未被更改。</translation>
         <source>Show menu bar</source>
         <translation>显示菜单栏</translation>
     </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Automatic</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -96431,6 +96463,18 @@ NUP 未被更改。</translation>
     <message>
         <source>Show menu bar</source>
         <translation>显示菜单栏</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Automatic</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
     </message>
 </context>
 <context>
@@ -112567,6 +112611,30 @@ NUP 未被更改。</translation>
         <source>Resume</source>
         <translation>继续</translation>
     </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Automatic</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
+    </message>
 </context>
 <context>
     <name>InGameBar</name>
@@ -116626,6 +116694,30 @@ NUP 未被更改。</translation>
         <source>Show menu bar</source>
         <translation>显示菜单栏</translation>
     </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Automatic</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
+    </message>
 </context>
 <context>
     <name>QPixmapCache</name>
@@ -116798,6 +116890,14 @@ NUP 未被更改。</translation>
     <message>
         <source>Change artwork size for this library view</source>
         <translation>更改此库视图的封面图大小</translation>
+    </message>
+    <message>
+        <source>Automatic</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
     </message>
 </context>
 <context>
@@ -118710,6 +118810,30 @@ NUP 未被更改。</translation>
     <message>
         <source>Show menu bar</source>
         <translation>显示菜单栏</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 个游戏</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 个游戏</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>封面图大小</translation>
+    </message>
+    <message>
+        <source>Automatic</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
     </message>
 </context>
 <context>
