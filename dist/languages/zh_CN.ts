@@ -35314,6 +35314,10 @@ Restore defaults</source>
         <source>Resume</source>
         <translation>继续</translation>
     </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -57914,6 +57918,14 @@ The original files are untouched; delete them if you no longer need them.</sourc
     <message>
         <source>Extra Large (384x384)</source>
         <translation>超大（384x384）</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
     </message>
 </context>
 <context>
@@ -230276,6 +230288,14 @@ NUP 未被更改。</translation>
     <message>
         <source>Close</source>
         <translation>关闭</translation>
+    </message>
+    <message>
+        <source>This game</source>
+        <translation>此游戏</translation>
+    </message>
+    <message>
+        <source>%1 · Custom</source>
+        <translation>%1 · 自定义</translation>
     </message>
 </context>
 <context>
