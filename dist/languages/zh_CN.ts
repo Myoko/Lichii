@@ -14800,6 +14800,30 @@ Restore defaults</source>
         <source>Lift the dark look towards grey, or soften the light look&apos;s white</source>
         <translation>把深色外观提亮偏灰，或柔化浅色外观的白色</translation>
     </message>
+    <message>
+        <source>Locks game speed during online play. Stop the game to change this setting.</source>
+        <translation>在线游玩时锁定游戏速度。停止游戏后才能更改此设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to change the adapter.</source>
+        <translation>停止游戏后才能更改适配器。</translation>
+    </message>
+    <message>
+        <source>Custom servers, lobby token and the Mod Store address are under Advanced.</source>
+        <translation>自定义服务器、大厅令牌和 Mod 商店地址在“高级”中。</translation>
+    </message>
+    <message>
+        <source>Custom servers</source>
+        <translation>自定义服务器</translation>
+    </message>
+    <message>
+        <source>Advanced: Nextendo profile sync, custom servers and the public lobby.</source>
+        <translation>高级：Nextendo 配置档同步、自定义服务器和公开大厅。</translation>
+    </message>
+    <message>
+        <source>Nextendo</source>
+        <translation>Nextendo</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -34382,6 +34406,24 @@ Restore defaults</source>
     <message>
         <source>Select game folder</source>
         <translation>选择游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Which adapter online play uses</source>
+        <translation>在线游玩使用的适配器</translation>
+    </message>
+    <message>
+        <source>Which adapter online play uses. &quot;%1&quot; isn&apos;t available, so Automatic is used.</source>
+        <translation>在线游玩使用的适配器。“%1”不可用，因此使用自动。</translation>
+    </message>
+    <message>
+        <source>Automatic: %1</source>
+        <translation>自动：%1</translation>
+    </message>
+    <message>
+        <source>No network adapter with an IPv4 address was found.
+Connect to a network and try again.</source>
+        <translation>未找到具有 IPv4 地址的网络适配器。
+请连接网络后重试。</translation>
     </message>
 </context>
 <context>
@@ -59446,6 +59488,12 @@ NUP 未被更改。</translation>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
     </message>
+    <message>
+        <source>No network adapter with an IPv4 address was found.
+Connect to a network and try again.</source>
+        <translation>未找到具有 IPv4 地址的网络适配器。
+请连接网络后重试。</translation>
+    </message>
 </context>
 <context>
     <name>NetworkMessage</name>
@@ -68396,6 +68444,12 @@ NUP 未被更改。</translation>
     <message>
         <source>Show menu bar</source>
         <translation>显示菜单栏</translation>
+    </message>
+    <message>
+        <source>No network adapter with an IPv4 address was found.
+Connect to a network and try again.</source>
+        <translation>未找到具有 IPv4 地址的网络适配器。
+请连接网络后重试。</translation>
     </message>
 </context>
 <context>
@@ -92023,6 +92077,24 @@ NUP 未被更改。</translation>
         <source>Lift the dark look towards grey, or soften the light look&apos;s white</source>
         <translation>把深色外观提亮偏灰，或柔化浅色外观的白色</translation>
     </message>
+    <message>
+        <source>Which adapter online play uses</source>
+        <translation>在线游玩使用的适配器</translation>
+    </message>
+    <message>
+        <source>Which adapter online play uses. &quot;%1&quot; isn&apos;t available, so Automatic is used.</source>
+        <translation>在线游玩使用的适配器。“%1”不可用，因此使用自动。</translation>
+    </message>
+    <message>
+        <source>Automatic: %1</source>
+        <translation>自动：%1</translation>
+    </message>
+    <message>
+        <source>No network adapter with an IPv4 address was found.
+Connect to a network and try again.</source>
+        <translation>未找到具有 IPv4 地址的网络适配器。
+请连接网络后重试。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -108289,6 +108361,30 @@ Restore defaults</source>
     <message>
         <source>Lift the dark look towards grey, or soften the light look&apos;s white</source>
         <translation>把深色外观提亮偏灰，或柔化浅色外观的白色</translation>
+    </message>
+    <message>
+        <source>Locks game speed during online play. Stop the game to change this setting.</source>
+        <translation>在线游玩时锁定游戏速度。停止游戏后才能更改此设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to change the adapter.</source>
+        <translation>停止游戏后才能更改适配器。</translation>
+    </message>
+    <message>
+        <source>Custom servers, lobby token and the Mod Store address are under Advanced.</source>
+        <translation>自定义服务器、大厅令牌和 Mod 商店地址在“高级”中。</translation>
+    </message>
+    <message>
+        <source>Custom servers</source>
+        <translation>自定义服务器</translation>
+    </message>
+    <message>
+        <source>Advanced: Nextendo profile sync, custom servers and the public lobby.</source>
+        <translation>高级：Nextendo 配置档同步、自定义服务器和公开大厅。</translation>
+    </message>
+    <message>
+        <source>Nextendo</source>
+        <translation>Nextendo</translation>
     </message>
 </context>
 <context>
@@ -230919,6 +231015,30 @@ NUP 未被更改。</translation>
         <source>Lift the dark look towards grey, or soften the light look&apos;s white</source>
         <translation>把深色外观提亮偏灰，或柔化浅色外观的白色</translation>
     </message>
+    <message>
+        <source>Locks game speed during online play. Stop the game to change this setting.</source>
+        <translation>在线游玩时锁定游戏速度。停止游戏后才能更改此设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to change the adapter.</source>
+        <translation>停止游戏后才能更改适配器。</translation>
+    </message>
+    <message>
+        <source>Custom servers, lobby token and the Mod Store address are under Advanced.</source>
+        <translation>自定义服务器、大厅令牌和 Mod 商店地址在“高级”中。</translation>
+    </message>
+    <message>
+        <source>Custom servers</source>
+        <translation>自定义服务器</translation>
+    </message>
+    <message>
+        <source>Advanced: Nextendo profile sync, custom servers and the public lobby.</source>
+        <translation>高级：Nextendo 配置档同步、自定义服务器和公开大厅。</translation>
+    </message>
+    <message>
+        <source>Nextendo</source>
+        <translation>Nextendo</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -246174,6 +246294,19 @@ NUP 未被更改。</translation>
     <message>
         <source>Close window</source>
         <translation>关闭窗口</translation>
+    </message>
+</context>
+<context>
+    <name>Network</name>
+    <message>
+        <source>Automatic: %1</source>
+        <translation>自动：%1</translation>
+    </message>
+    <message>
+        <source>No network adapter with an IPv4 address was found.
+Connect to a network and try again.</source>
+        <translation>未找到具有 IPv4 地址的网络适配器。
+请连接网络后重试。</translation>
     </message>
 </context>
 </TS>
