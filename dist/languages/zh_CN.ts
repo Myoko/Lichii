@@ -54987,6 +54987,10 @@ NUP 未被更改。</translation>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
     </message>
+    <message>
+        <source>First launch after a driver update takes longer</source>
+        <translation>驱动更新后的首次启动会更久</translation>
+    </message>
 </context>
 <context>
     <name>Lobby</name>
@@ -68450,6 +68454,10 @@ NUP 未被更改。</translation>
 Connect to a network and try again.</source>
         <translation>未找到具有 IPv4 地址的网络适配器。
 请连接网络后重试。</translation>
+    </message>
+    <message>
+        <source>First launch after a driver update takes longer</source>
+        <translation>驱动更新后的首次启动会更久</translation>
     </message>
 </context>
 <context>
@@ -92094,6 +92102,10 @@ NUP 未被更改。</translation>
 Connect to a network and try again.</source>
         <translation>未找到具有 IPv4 地址的网络适配器。
 请连接网络后重试。</translation>
+    </message>
+    <message>
+        <source>First launch after a driver update takes longer</source>
+        <translation>驱动更新后的首次启动会更久</translation>
     </message>
 </context>
 <context>
@@ -150622,6 +150634,10 @@ NUP 未被更改。</translation>
     <message>
         <source>More menus</source>
         <translation>更多菜单</translation>
+    </message>
+    <message>
+        <source>First launch after a driver update takes longer</source>
+        <translation>驱动更新后的首次启动会更久</translation>
     </message>
 </context>
 <context>
@@ -246307,6 +246323,13 @@ NUP 未被更改。</translation>
 Connect to a network and try again.</source>
         <translation>未找到具有 IPv4 地址的网络适配器。
 请连接网络后重试。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::LoadingScreen</name>
+    <message>
+        <source>First launch after a driver update takes longer</source>
+        <translation>驱动更新后的首次启动会更久</translation>
     </message>
 </context>
 </TS>
