@@ -15,6 +15,7 @@
 #include <QCheckBox>
 #include <QComboBox>
 #include <QContextMenuEvent>
+#include <QCoreApplication>
 #include <QDir>
 #include <QFileDialog>
 #include <QFontMetrics>
@@ -353,6 +354,8 @@ private:
 };
 
 class ProfileCard final : public QAbstractButton {
+    Q_DECLARE_TR_FUNCTIONS(ProfileCard)
+
 public:
     ProfileCard(const QString& name, const QPixmap& avatar_, bool current_, QColor tint_)
         : avatar{avatar_}, tint{tint_}, current{current_} {
@@ -538,6 +541,8 @@ QPixmap AvatarDot(const QColor& tint, qreal ratio) {
 }
 
 class FriendsDialog final : public Spotlight::Dialog {
+    Q_DECLARE_TR_FUNCTIONS(FriendsDialog)
+
 public:
     FriendsDialog(ConfigureNetwork* network_, QWidget* parent)
         : Spotlight::Dialog(parent), network{network_} {
@@ -803,8 +808,6 @@ ConfigureDialog::ConfigureDialog(QWidget* parent, HotkeyRegistry& registry_,
     game_dirs = UISettings::values.game_dirs;
     general_tab->SetResetCallback([this] { done(QDialog::Rejected); });
     connect(ui_tab.get(), &ConfigureUi::LanguageChanged, this, &ConfigureDialog::OnLanguageChanged);
-    connect(general_tab.get(), &ConfigureGeneral::ExternalContentDirsChanged, this,
-            &ConfigureDialog::ExternalContentDirsChanged);
 
     ui->footer->setVisible(system.IsPoweredOn());
     const auto sources = FindPresetSources();
@@ -890,7 +893,6 @@ void ConfigureDialog::ApplyConfiguration() {
     }
     if (game_dirs_changed) {
         UISettings::values.game_dirs = game_dirs;
-        UISettings::values.is_game_list_reload_pending = true;
         game_dirs_changed = false;
     }
     system.ApplySettings();
@@ -916,7 +918,6 @@ void ConfigureDialog::reject() {
 
 void ConfigureDialog::OnLanguageChanged(const QString& locale) {
     emit LanguageChanged(locale);
-    UISettings::values.is_game_list_reload_pending = true;
     ApplyConfiguration();
     reopen_requested = true;
     accept();
@@ -1004,7 +1005,7 @@ void ConfigureDialog::BuildSettings() {
                  {"airplane_mode", tr("Airplane mode"), tr("Games see no network at all"),
                   QStringLiteral("airplane"), Tints::Blue()},
                  {"nextendo_enabled", tr("Play online through Nextendo"),
-                  tr("Uses normal game speed. Stop the game to change this setting."),
+                  tr("Locks game speed during online play. Stop the game to change this setting."),
                   QStringLiteral("globe"),
                   Color::Accent()},
              }) {
@@ -1012,6 +1013,15 @@ void ConfigureDialog::BuildSettings() {
                 SettingsPage::AddRow(connection, title, detail, icon, tint,
                                      SettingsPage::BindToggle(source));
             }
+        }
+        if (auto* adapter =
+                network_tab->findChild<QComboBox*>(QStringLiteral("network_interface"))) {
+            auto* detail = SettingsPage::AddRow(
+                connection, tr("Network adapter"), network_tab->NetworkInterfaceNote(),
+                QStringLiteral("link"), Tints::Gold(), SettingsPage::BindCombo(adapter),
+                tr("Stop the game to change the adapter."));
+            connect(adapter, &QComboBox::activated, detail,
+                    [this, detail] { detail->setText(network_tab->NetworkInterfaceNote()); });
         }
         auto* profile = network_tab->findChild<QComboBox*>(QStringLiteral("nextendo_profile"));
         auto* sign_in = network_tab->findChild<QPushButton*>(QStringLiteral("nextendo_sign_in"));
@@ -1064,9 +1074,9 @@ void ConfigureDialog::BuildSettings() {
         connect(network_tab.get(), &ConfigureNetwork::NextendoChanged, state, refresh);
         settings_page->AddBlock(
             multiplayer,
-            SettingsPage::Note(tr("Network adapter, custom servers, lobby token and the Mod Store "
-                                  "address are under Advanced.")),
-            tr("Network adapter"));
+            SettingsPage::Note(
+                tr("Custom servers, lobby token and the Mod Store address are under Advanced.")),
+            tr("Custom servers"));
     });
 
     for (QWidget* page : std::initializer_list<QWidget*>{general_tab.get(), ui_tab.get(),
@@ -1100,7 +1110,8 @@ void ConfigureDialog::BuildSettings() {
                            "section says when to touch it.")},
              {audio, tr("Set the host audio backend and the sound mode games see.")},
              {system_page, tr("Advanced: CPU, speed, console identity, storage and applets.")},
-             {multiplayer, tr("Advanced: network adapter, custom servers and the public lobby.")},
+             {multiplayer,
+              tr("Advanced: Nextendo profile sync, custom servers and the public lobby.")},
          }) {
         settings_page->SetAdvancedSubtitle(category, text);
     }
@@ -1497,11 +1508,10 @@ void ConfigureDialog::BuildSettings() {
     settings_page->SetAdvancedSections(
         multiplayer,
         {
-            AdvancedSection{tr("Network"),
-                            tr("Adapter changes are unavailable while a game runs"),
+            AdvancedSection{tr("Nextendo"),
+                            {},
                             0,
-                            {QStringLiteral("network_interface|%1").arg(tr("Network interface")),
-                             QStringLiteral("nextendo_sync_profile|%1|%2")
+                            {QStringLiteral("nextendo_sync_profile|%1|%2")
                                  .arg(tr("Sync Nextendo name and picture to the profile"),
                                       tr("Requires an enabled, signed-in account"))}},
             AdvancedSection{tr("Public lobby"),
@@ -1525,11 +1535,12 @@ void ConfigureDialog::BuildSettings() {
                              QStringLiteral(">redirect_loopback_only|%1")
                                  .arg(tr("Block all other network access"))}},
         },
-        {QStringLiteral("nextendo_client_id"), QStringLiteral("nextendo_sign_in"),
-         QStringLiteral("nextendo_sign_out"), QStringLiteral("nextendo_profile"),
-         QStringLiteral("nextendo_friend_list"), QStringLiteral("nextendo_accept"),
-         QStringLiteral("nextendo_decline"), QStringLiteral("nextendo_remove"),
-         QStringLiteral("nextendo_add_code"), QStringLiteral("nextendo_add")});
+        {QStringLiteral("network_interface"), QStringLiteral("nextendo_client_id"),
+         QStringLiteral("nextendo_sign_in"), QStringLiteral("nextendo_sign_out"),
+         QStringLiteral("nextendo_profile"), QStringLiteral("nextendo_friend_list"),
+         QStringLiteral("nextendo_accept"), QStringLiteral("nextendo_decline"),
+         QStringLiteral("nextendo_remove"), QStringLiteral("nextendo_add_code"),
+         QStringLiteral("nextendo_add")});
     for (const char* name : {"edit_token", "button_generate", "edit_mod_store_api_url"}) {
         if (auto* widget = web_tab->findChild<QWidget*>(QLatin1String(name))) {
             widget->setProperty("spotlightBound", true);
@@ -2024,9 +2035,8 @@ void ConfigureDialog::BuildGeneral(int general, int library, int controls) {
             if (locale.isEmpty()) {
                 return tr("System");
             }
-            const QLocale parsed(locale);
-            return parsed.language() == QLocale::C ? combo.itemText(index)
-                                                   : QLocale::languageToString(parsed.language());
+            // The list's own labels: each language by its own name (ConfigureUi's LanguageName).
+            return combo.itemText(index);
         });
     language_combo->setMinimumWidth(170);
     SettingsPage::AddRow(look_rows, tr("Launcher language"),
@@ -2771,8 +2781,6 @@ void ConfigureDialog::OpenGetStarted(int controls, const QList<PresetCard*>& pre
                                          input_tab->PlayerConnected(0)->isChecked(),
                                      .presets = presets,
                                  });
-    connect(&wizard, &Spotlight::GetStarted::ContentInstalled, this,
-            &ConfigureDialog::ContentInstalled);
     wizard.exec();
     if (wizard.MapButtonsRequested()) {
         settings_page->SetCategory(controls);
