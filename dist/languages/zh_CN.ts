@@ -35380,6 +35380,238 @@ Connect to a network and try again.</source>
         <source>%1 · Custom</source>
         <translation>%1 · 自定义</translation>
     </message>
+    <message>
+        <source>Browse iiDB Artwork</source>
+        <translation>浏览 iiDB 封面</translation>
+    </message>
+    <message>
+        <source>Game title:</source>
+        <translation>游戏标题：</translation>
+    </message>
+    <message>
+        <source>Only the title you search is sent to iiDB, never your game files or ID.</source>
+        <translation>只有你搜索的标题会发送给 iiDB，绝不会发送你的游戏文件或 ID。</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>API Key…</source>
+        <translation>API 密钥…</translation>
+    </message>
+    <message>
+        <source>iiDB match:</source>
+        <translation>iiDB 匹配：</translation>
+    </message>
+    <message>
+        <source>Choose a search result</source>
+        <translation>选择一个搜索结果</translation>
+    </message>
+    <message>
+        <source>Artwork gallery</source>
+        <translation>封面图库</translation>
+    </message>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的封面图。</translation>
+    </message>
+    <message>
+        <source>Some thumbnails could not load because iiDB asked Lichii to wait.</source>
+        <translation>部分缩略图无法加载，因为 iiDB 要求 Lichii 稍后再试。</translation>
+    </message>
+    <message>
+        <source>Load More</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>Preview Selected</source>
+        <translation>预览所选</translation>
+    </message>
+    <message>
+        <source>Original artwork</source>
+        <translation>原始封面</translation>
+    </message>
+    <message>
+        <source>Icon in Lichii</source>
+        <translation>在 Lichii 中的图标</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>Use Artwork</source>
+        <translation>使用封面</translation>
+    </message>
+    <message>
+        <source>Search for the game by title.</source>
+        <translation>按标题搜索这款游戏。</translation>
+    </message>
+    <message>
+        <source>Searching iiDB…</source>
+        <translation>正在搜索 iiDB…</translation>
+    </message>
+    <message>
+        <source>No matching games with artwork. Try another title.</source>
+        <translation>没有找到带封面的匹配游戏，换个标题试试。</translation>
+    </message>
+    <message>
+        <source>Choose the matching iiDB game to see its artwork.</source>
+        <translation>选择匹配的 iiDB 游戏以查看其封面。</translation>
+    </message>
+    <message>
+        <source>Loading %1…</source>
+        <translation>正在加载 %1…</translation>
+    </message>
+    <message>
+        <source>Retry Gallery</source>
+        <translation>重试图库</translation>
+    </message>
+    <message>
+        <source>Artwork %1</source>
+        <translation>封面 %1</translation>
+    </message>
+    <message>
+        <source>iiDB repeated a gallery page. No more pages were loaded.</source>
+        <translation>iiDB 重复返回了同一页图库，没有加载更多页面。</translation>
+    </message>
+    <message>
+        <source>Showing up to %1 pages in this category.</source>
+        <translation>此分类最多显示 %1 页。</translation>
+    </message>
+    <message>
+        <source>No usable images in this category.</source>
+        <translation>此分类没有可用的图片。</translation>
+    </message>
+    <message>
+        <source>No artwork in this category.</source>
+        <translation>此分类没有封面。</translation>
+    </message>
+    <message>
+        <source>Select an image to preview the original.</source>
+        <translation>选择一张图片以预览原图。</translation>
+    </message>
+    <message>
+        <source>No preview</source>
+        <translation>无预览</translation>
+    </message>
+    <message>
+        <source>Downloading original…</source>
+        <translation>正在下载原图…</translation>
+    </message>
+    <message>
+        <source>Original: %1 × %2</source>
+        <translation>原始尺寸：%1 × %2</translation>
+    </message>
+    <message>
+        <source>iiDB API Key</source>
+        <translation>iiDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Personal API key:</source>
+        <translation>个人 API 密钥：</translation>
+    </message>
+    <message>
+        <source>Remember in Windows Credential Manager</source>
+        <translation>记住到 Windows 凭据管理器</translation>
+    </message>
+    <message>
+        <source>Test the entered key, or the current key if the field is blank. Testing does not save it.</source>
+        <translation>测试已输入的密钥；若输入框为空，则测试当前密钥。测试不会保存密钥。</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Forget Key</source>
+        <translation>忘记密钥</translation>
+    </message>
+    <message>
+        <source>Test Connection</source>
+        <translation>测试连接</translation>
+    </message>
+    <message>
+        <source>Use Key</source>
+        <translation>使用密钥</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Testing iiDB access…</source>
+        <translation>正在测试 iiDB 访问…</translation>
+    </message>
+    <message>
+        <source>iiDB accepted the key.</source>
+        <translation>iiDB 接受了这个密钥。</translation>
+    </message>
+    <message>
+        <source>Paste your key</source>
+        <translation>粘贴你的密钥</translation>
+    </message>
+    <message>
+        <source>Enter a replacement key</source>
+        <translation>输入替换用的密钥</translation>
+    </message>
+    <message>
+        <source>No key set. You can use a key for this session only.</source>
+        <translation>尚未设置密钥。你可以只在本次会话中使用密钥。</translation>
+    </message>
+    <message>
+        <source>The key is available only until Lichii closes.</source>
+        <translation>该密钥仅在 Lichii 关闭前有效。</translation>
+    </message>
+    <message>
+        <source>The key is saved in Windows Credential Manager.</source>
+        <translation>密钥已保存到 Windows 凭据管理器。</translation>
+    </message>
+    <message>
+        <source>Windows Credential Manager is unavailable. Keys are available for this session only.</source>
+        <translation>Windows 凭据管理器不可用，密钥仅在本次会话中有效。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t save this key in Windows Credential Manager. It is available for this session only. Any saved key is unchanged.</source>
+        <translation>Lichii 无法把该密钥保存到 Windows 凭据管理器，它仅在本次会话中有效。已保存的密钥不受影响。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
+        <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -68459,6 +68691,234 @@ Connect to a network and try again.</source>
         <source>First launch after a driver update takes longer</source>
         <translation>驱动更新后的首次启动会更久</translation>
     </message>
+    <message>
+        <source>Browse iiDB Artwork</source>
+        <translation>浏览 iiDB 封面</translation>
+    </message>
+    <message>
+        <source>Game title:</source>
+        <translation>游戏标题：</translation>
+    </message>
+    <message>
+        <source>Only the title you search is sent to iiDB, never your game files or ID.</source>
+        <translation>只有你搜索的标题会发送给 iiDB，绝不会发送你的游戏文件或 ID。</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>API Key…</source>
+        <translation>API 密钥…</translation>
+    </message>
+    <message>
+        <source>iiDB match:</source>
+        <translation>iiDB 匹配：</translation>
+    </message>
+    <message>
+        <source>Choose a search result</source>
+        <translation>选择一个搜索结果</translation>
+    </message>
+    <message>
+        <source>Artwork gallery</source>
+        <translation>封面图库</translation>
+    </message>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的封面图。</translation>
+    </message>
+    <message>
+        <source>Some thumbnails could not load because iiDB asked Lichii to wait.</source>
+        <translation>部分缩略图无法加载，因为 iiDB 要求 Lichii 稍后再试。</translation>
+    </message>
+    <message>
+        <source>Load More</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>Preview Selected</source>
+        <translation>预览所选</translation>
+    </message>
+    <message>
+        <source>Original artwork</source>
+        <translation>原始封面</translation>
+    </message>
+    <message>
+        <source>Icon in Lichii</source>
+        <translation>在 Lichii 中的图标</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>Use Artwork</source>
+        <translation>使用封面</translation>
+    </message>
+    <message>
+        <source>Search for the game by title.</source>
+        <translation>按标题搜索这款游戏。</translation>
+    </message>
+    <message>
+        <source>Searching iiDB…</source>
+        <translation>正在搜索 iiDB…</translation>
+    </message>
+    <message>
+        <source>No matching games with artwork. Try another title.</source>
+        <translation>没有找到带封面的匹配游戏，换个标题试试。</translation>
+    </message>
+    <message>
+        <source>Choose the matching iiDB game to see its artwork.</source>
+        <translation>选择匹配的 iiDB 游戏以查看其封面。</translation>
+    </message>
+    <message>
+        <source>Loading %1…</source>
+        <translation>正在加载 %1…</translation>
+    </message>
+    <message>
+        <source>Retry Gallery</source>
+        <translation>重试图库</translation>
+    </message>
+    <message>
+        <source>Artwork %1</source>
+        <translation>封面 %1</translation>
+    </message>
+    <message>
+        <source>iiDB repeated a gallery page. No more pages were loaded.</source>
+        <translation>iiDB 重复返回了同一页图库，没有加载更多页面。</translation>
+    </message>
+    <message>
+        <source>Showing up to %1 pages in this category.</source>
+        <translation>此分类最多显示 %1 页。</translation>
+    </message>
+    <message>
+        <source>No usable images in this category.</source>
+        <translation>此分类没有可用的图片。</translation>
+    </message>
+    <message>
+        <source>No artwork in this category.</source>
+        <translation>此分类没有封面。</translation>
+    </message>
+    <message>
+        <source>Select an image to preview the original.</source>
+        <translation>选择一张图片以预览原图。</translation>
+    </message>
+    <message>
+        <source>No preview</source>
+        <translation>无预览</translation>
+    </message>
+    <message>
+        <source>Downloading original…</source>
+        <translation>正在下载原图…</translation>
+    </message>
+    <message>
+        <source>Original: %1 × %2</source>
+        <translation>原始尺寸：%1 × %2</translation>
+    </message>
+    <message>
+        <source>iiDB API Key</source>
+        <translation>iiDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Personal API key:</source>
+        <translation>个人 API 密钥：</translation>
+    </message>
+    <message>
+        <source>Remember in Windows Credential Manager</source>
+        <translation>记住到 Windows 凭据管理器</translation>
+    </message>
+    <message>
+        <source>Test the entered key, or the current key if the field is blank. Testing does not save it.</source>
+        <translation>测试已输入的密钥；若输入框为空，则测试当前密钥。测试不会保存密钥。</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Forget Key</source>
+        <translation>忘记密钥</translation>
+    </message>
+    <message>
+        <source>Test Connection</source>
+        <translation>测试连接</translation>
+    </message>
+    <message>
+        <source>Use Key</source>
+        <translation>使用密钥</translation>
+    </message>
+    <message>
+        <source>Testing iiDB access…</source>
+        <translation>正在测试 iiDB 访问…</translation>
+    </message>
+    <message>
+        <source>iiDB accepted the key.</source>
+        <translation>iiDB 接受了这个密钥。</translation>
+    </message>
+    <message>
+        <source>Paste your key</source>
+        <translation>粘贴你的密钥</translation>
+    </message>
+    <message>
+        <source>Enter a replacement key</source>
+        <translation>输入替换用的密钥</translation>
+    </message>
+    <message>
+        <source>No key set. You can use a key for this session only.</source>
+        <translation>尚未设置密钥。你可以只在本次会话中使用密钥。</translation>
+    </message>
+    <message>
+        <source>The key is available only until Lichii closes.</source>
+        <translation>该密钥仅在 Lichii 关闭前有效。</translation>
+    </message>
+    <message>
+        <source>The key is saved in Windows Credential Manager.</source>
+        <translation>密钥已保存到 Windows 凭据管理器。</translation>
+    </message>
+    <message>
+        <source>Windows Credential Manager is unavailable. Keys are available for this session only.</source>
+        <translation>Windows 凭据管理器不可用，密钥仅在本次会话中有效。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t save this key in Windows Credential Manager. It is available for this session only. Any saved key is unchanged.</source>
+        <translation>Lichii 无法把该密钥保存到 Windows 凭据管理器，它仅在本次会话中有效。已保存的密钥不受影响。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
+        <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -86690,6 +87150,122 @@ License: Not declared</source>
         <source>No artwork to show yet.</source>
         <translation>暂无可显示的封面图。</translation>
     </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>iiDB API Key</source>
+        <translation>iiDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Personal API key:</source>
+        <translation>个人 API 密钥：</translation>
+    </message>
+    <message>
+        <source>Remember in Windows Credential Manager</source>
+        <translation>记住到 Windows 凭据管理器</translation>
+    </message>
+    <message>
+        <source>Test the entered key, or the current key if the field is blank. Testing does not save it.</source>
+        <translation>测试已输入的密钥；若输入框为空，则测试当前密钥。测试不会保存密钥。</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Forget Key</source>
+        <translation>忘记密钥</translation>
+    </message>
+    <message>
+        <source>Test Connection</source>
+        <translation>测试连接</translation>
+    </message>
+    <message>
+        <source>Use Key</source>
+        <translation>使用密钥</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Testing iiDB access…</source>
+        <translation>正在测试 iiDB 访问…</translation>
+    </message>
+    <message>
+        <source>iiDB accepted the key.</source>
+        <translation>iiDB 接受了这个密钥。</translation>
+    </message>
+    <message>
+        <source>Paste your key</source>
+        <translation>粘贴你的密钥</translation>
+    </message>
+    <message>
+        <source>Enter a replacement key</source>
+        <translation>输入替换用的密钥</translation>
+    </message>
+    <message>
+        <source>No key set. You can use a key for this session only.</source>
+        <translation>尚未设置密钥。你可以只在本次会话中使用密钥。</translation>
+    </message>
+    <message>
+        <source>The key is available only until Lichii closes.</source>
+        <translation>该密钥仅在 Lichii 关闭前有效。</translation>
+    </message>
+    <message>
+        <source>The key is saved in Windows Credential Manager.</source>
+        <translation>密钥已保存到 Windows 凭据管理器。</translation>
+    </message>
+    <message>
+        <source>Windows Credential Manager is unavailable. Keys are available for this session only.</source>
+        <translation>Windows 凭据管理器不可用，密钥仅在本次会话中有效。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t save this key in Windows Credential Manager. It is available for this session only. Any saved key is unchanged.</source>
+        <translation>Lichii 无法把该密钥保存到 Windows 凭据管理器，它仅在本次会话中有效。已保存的密钥不受影响。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
+        <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
+    </message>
 </context>
 <context>
     <name>KeyDialog</name>
@@ -86772,6 +87348,162 @@ License: Not declared</source>
     <message>
         <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Browse iiDB Artwork</source>
+        <translation>浏览 iiDB 封面</translation>
+    </message>
+    <message>
+        <source>Game title:</source>
+        <translation>游戏标题：</translation>
+    </message>
+    <message>
+        <source>Only the title you search is sent to iiDB, never your game files or ID.</source>
+        <translation>只有你搜索的标题会发送给 iiDB，绝不会发送你的游戏文件或 ID。</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>API Key…</source>
+        <translation>API 密钥…</translation>
+    </message>
+    <message>
+        <source>iiDB match:</source>
+        <translation>iiDB 匹配：</translation>
+    </message>
+    <message>
+        <source>Choose a search result</source>
+        <translation>选择一个搜索结果</translation>
+    </message>
+    <message>
+        <source>Artwork gallery</source>
+        <translation>封面图库</translation>
+    </message>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的封面图。</translation>
+    </message>
+    <message>
+        <source>Some thumbnails could not load because iiDB asked Lichii to wait.</source>
+        <translation>部分缩略图无法加载，因为 iiDB 要求 Lichii 稍后再试。</translation>
+    </message>
+    <message>
+        <source>Load More</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>Preview Selected</source>
+        <translation>预览所选</translation>
+    </message>
+    <message>
+        <source>Original artwork</source>
+        <translation>原始封面</translation>
+    </message>
+    <message>
+        <source>Icon in Lichii</source>
+        <translation>在 Lichii 中的图标</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>Use Artwork</source>
+        <translation>使用封面</translation>
+    </message>
+    <message>
+        <source>Search for the game by title.</source>
+        <translation>按标题搜索这款游戏。</translation>
+    </message>
+    <message>
+        <source>Searching iiDB…</source>
+        <translation>正在搜索 iiDB…</translation>
+    </message>
+    <message>
+        <source>No matching games with artwork. Try another title.</source>
+        <translation>没有找到带封面的匹配游戏，换个标题试试。</translation>
+    </message>
+    <message>
+        <source>Choose the matching iiDB game to see its artwork.</source>
+        <translation>选择匹配的 iiDB 游戏以查看其封面。</translation>
+    </message>
+    <message>
+        <source>Loading %1…</source>
+        <translation>正在加载 %1…</translation>
+    </message>
+    <message>
+        <source>Retry Gallery</source>
+        <translation>重试图库</translation>
+    </message>
+    <message>
+        <source>Artwork %1</source>
+        <translation>封面 %1</translation>
+    </message>
+    <message>
+        <source>iiDB repeated a gallery page. No more pages were loaded.</source>
+        <translation>iiDB 重复返回了同一页图库，没有加载更多页面。</translation>
+    </message>
+    <message>
+        <source>Showing up to %1 pages in this category.</source>
+        <translation>此分类最多显示 %1 页。</translation>
+    </message>
+    <message>
+        <source>No usable images in this category.</source>
+        <translation>此分类没有可用的图片。</translation>
+    </message>
+    <message>
+        <source>No artwork in this category.</source>
+        <translation>此分类没有封面。</translation>
+    </message>
+    <message>
+        <source>Select an image to preview the original.</source>
+        <translation>选择一张图片以预览原图。</translation>
+    </message>
+    <message>
+        <source>No preview</source>
+        <translation>无预览</translation>
+    </message>
+    <message>
+        <source>Downloading original…</source>
+        <translation>正在下载原图…</translation>
+    </message>
+    <message>
+        <source>Original: %1 × %2</source>
+        <translation>原始尺寸：%1 × %2</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
     </message>
 </context>
 <context>
@@ -92106,6 +92838,234 @@ Connect to a network and try again.</source>
     <message>
         <source>First launch after a driver update takes longer</source>
         <translation>驱动更新后的首次启动会更久</translation>
+    </message>
+    <message>
+        <source>Browse iiDB Artwork</source>
+        <translation>浏览 iiDB 封面</translation>
+    </message>
+    <message>
+        <source>Game title:</source>
+        <translation>游戏标题：</translation>
+    </message>
+    <message>
+        <source>Only the title you search is sent to iiDB, never your game files or ID.</source>
+        <translation>只有你搜索的标题会发送给 iiDB，绝不会发送你的游戏文件或 ID。</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>API Key…</source>
+        <translation>API 密钥…</translation>
+    </message>
+    <message>
+        <source>iiDB match:</source>
+        <translation>iiDB 匹配：</translation>
+    </message>
+    <message>
+        <source>Choose a search result</source>
+        <translation>选择一个搜索结果</translation>
+    </message>
+    <message>
+        <source>Artwork gallery</source>
+        <translation>封面图库</translation>
+    </message>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的封面图。</translation>
+    </message>
+    <message>
+        <source>Some thumbnails could not load because iiDB asked Lichii to wait.</source>
+        <translation>部分缩略图无法加载，因为 iiDB 要求 Lichii 稍后再试。</translation>
+    </message>
+    <message>
+        <source>Load More</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>Preview Selected</source>
+        <translation>预览所选</translation>
+    </message>
+    <message>
+        <source>Original artwork</source>
+        <translation>原始封面</translation>
+    </message>
+    <message>
+        <source>Icon in Lichii</source>
+        <translation>在 Lichii 中的图标</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>Use Artwork</source>
+        <translation>使用封面</translation>
+    </message>
+    <message>
+        <source>Search for the game by title.</source>
+        <translation>按标题搜索这款游戏。</translation>
+    </message>
+    <message>
+        <source>Searching iiDB…</source>
+        <translation>正在搜索 iiDB…</translation>
+    </message>
+    <message>
+        <source>No matching games with artwork. Try another title.</source>
+        <translation>没有找到带封面的匹配游戏，换个标题试试。</translation>
+    </message>
+    <message>
+        <source>Choose the matching iiDB game to see its artwork.</source>
+        <translation>选择匹配的 iiDB 游戏以查看其封面。</translation>
+    </message>
+    <message>
+        <source>Loading %1…</source>
+        <translation>正在加载 %1…</translation>
+    </message>
+    <message>
+        <source>Retry Gallery</source>
+        <translation>重试图库</translation>
+    </message>
+    <message>
+        <source>Artwork %1</source>
+        <translation>封面 %1</translation>
+    </message>
+    <message>
+        <source>iiDB repeated a gallery page. No more pages were loaded.</source>
+        <translation>iiDB 重复返回了同一页图库，没有加载更多页面。</translation>
+    </message>
+    <message>
+        <source>Showing up to %1 pages in this category.</source>
+        <translation>此分类最多显示 %1 页。</translation>
+    </message>
+    <message>
+        <source>No usable images in this category.</source>
+        <translation>此分类没有可用的图片。</translation>
+    </message>
+    <message>
+        <source>No artwork in this category.</source>
+        <translation>此分类没有封面。</translation>
+    </message>
+    <message>
+        <source>Select an image to preview the original.</source>
+        <translation>选择一张图片以预览原图。</translation>
+    </message>
+    <message>
+        <source>No preview</source>
+        <translation>无预览</translation>
+    </message>
+    <message>
+        <source>Downloading original…</source>
+        <translation>正在下载原图…</translation>
+    </message>
+    <message>
+        <source>Original: %1 × %2</source>
+        <translation>原始尺寸：%1 × %2</translation>
+    </message>
+    <message>
+        <source>iiDB API Key</source>
+        <translation>iiDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Personal API key:</source>
+        <translation>个人 API 密钥：</translation>
+    </message>
+    <message>
+        <source>Remember in Windows Credential Manager</source>
+        <translation>记住到 Windows 凭据管理器</translation>
+    </message>
+    <message>
+        <source>Test the entered key, or the current key if the field is blank. Testing does not save it.</source>
+        <translation>测试已输入的密钥；若输入框为空，则测试当前密钥。测试不会保存密钥。</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Forget Key</source>
+        <translation>忘记密钥</translation>
+    </message>
+    <message>
+        <source>Test Connection</source>
+        <translation>测试连接</translation>
+    </message>
+    <message>
+        <source>Use Key</source>
+        <translation>使用密钥</translation>
+    </message>
+    <message>
+        <source>Testing iiDB access…</source>
+        <translation>正在测试 iiDB 访问…</translation>
+    </message>
+    <message>
+        <source>iiDB accepted the key.</source>
+        <translation>iiDB 接受了这个密钥。</translation>
+    </message>
+    <message>
+        <source>Paste your key</source>
+        <translation>粘贴你的密钥</translation>
+    </message>
+    <message>
+        <source>Enter a replacement key</source>
+        <translation>输入替换用的密钥</translation>
+    </message>
+    <message>
+        <source>No key set. You can use a key for this session only.</source>
+        <translation>尚未设置密钥。你可以只在本次会话中使用密钥。</translation>
+    </message>
+    <message>
+        <source>The key is available only until Lichii closes.</source>
+        <translation>该密钥仅在 Lichii 关闭前有效。</translation>
+    </message>
+    <message>
+        <source>The key is saved in Windows Credential Manager.</source>
+        <translation>密钥已保存到 Windows 凭据管理器。</translation>
+    </message>
+    <message>
+        <source>Windows Credential Manager is unavailable. Keys are available for this session only.</source>
+        <translation>Windows 凭据管理器不可用，密钥仅在本次会话中有效。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t save this key in Windows Credential Manager. It is available for this session only. Any saved key is unchanged.</source>
+        <translation>Lichii 无法把该密钥保存到 Windows 凭据管理器，它仅在本次会话中有效。已保存的密钥不受影响。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
+        <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
     </message>
 </context>
 <context>
@@ -103921,6 +104881,82 @@ Restore defaults</source>
     <message>
         <source>Show menu bar</source>
         <translation>显示菜单栏</translation>
+    </message>
+    <message>
+        <source>Search for the game by title.</source>
+        <translation>按标题搜索这款游戏。</translation>
+    </message>
+    <message>
+        <source>Searching iiDB…</source>
+        <translation>正在搜索 iiDB…</translation>
+    </message>
+    <message>
+        <source>No matching games with artwork. Try another title.</source>
+        <translation>没有找到带封面的匹配游戏，换个标题试试。</translation>
+    </message>
+    <message>
+        <source>Choose the matching iiDB game to see its artwork.</source>
+        <translation>选择匹配的 iiDB 游戏以查看其封面。</translation>
+    </message>
+    <message>
+        <source>Loading %1…</source>
+        <translation>正在加载 %1…</translation>
+    </message>
+    <message>
+        <source>Retry Gallery</source>
+        <translation>重试图库</translation>
+    </message>
+    <message>
+        <source>Artwork %1</source>
+        <translation>封面 %1</translation>
+    </message>
+    <message>
+        <source>iiDB repeated a gallery page. No more pages were loaded.</source>
+        <translation>iiDB 重复返回了同一页图库，没有加载更多页面。</translation>
+    </message>
+    <message>
+        <source>Showing up to %1 pages in this category.</source>
+        <translation>此分类最多显示 %1 页。</translation>
+    </message>
+    <message>
+        <source>No usable images in this category.</source>
+        <translation>此分类没有可用的图片。</translation>
+    </message>
+    <message>
+        <source>No artwork in this category.</source>
+        <translation>此分类没有封面。</translation>
+    </message>
+    <message>
+        <source>Select an image to preview the original.</source>
+        <translation>选择一张图片以预览原图。</translation>
+    </message>
+    <message>
+        <source>No preview</source>
+        <translation>无预览</translation>
+    </message>
+    <message>
+        <source>Downloading original…</source>
+        <translation>正在下载原图…</translation>
+    </message>
+    <message>
+        <source>Original: %1 × %2</source>
+        <translation>原始尺寸：%1 × %2</translation>
+    </message>
+    <message>
+        <source>iiDB API Key</source>
+        <translation>iiDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Personal API key:</source>
+        <translation>个人 API 密钥：</translation>
     </message>
 </context>
 <context>
@@ -150638,6 +151674,234 @@ NUP 未被更改。</translation>
     <message>
         <source>First launch after a driver update takes longer</source>
         <translation>驱动更新后的首次启动会更久</translation>
+    </message>
+    <message>
+        <source>Browse iiDB Artwork</source>
+        <translation>浏览 iiDB 封面</translation>
+    </message>
+    <message>
+        <source>Game title:</source>
+        <translation>游戏标题：</translation>
+    </message>
+    <message>
+        <source>Only the title you search is sent to iiDB, never your game files or ID.</source>
+        <translation>只有你搜索的标题会发送给 iiDB，绝不会发送你的游戏文件或 ID。</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>API Key…</source>
+        <translation>API 密钥…</translation>
+    </message>
+    <message>
+        <source>iiDB match:</source>
+        <translation>iiDB 匹配：</translation>
+    </message>
+    <message>
+        <source>Choose a search result</source>
+        <translation>选择一个搜索结果</translation>
+    </message>
+    <message>
+        <source>Artwork gallery</source>
+        <translation>封面图库</translation>
+    </message>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的封面图。</translation>
+    </message>
+    <message>
+        <source>Some thumbnails could not load because iiDB asked Lichii to wait.</source>
+        <translation>部分缩略图无法加载，因为 iiDB 要求 Lichii 稍后再试。</translation>
+    </message>
+    <message>
+        <source>Load More</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>Preview Selected</source>
+        <translation>预览所选</translation>
+    </message>
+    <message>
+        <source>Original artwork</source>
+        <translation>原始封面</translation>
+    </message>
+    <message>
+        <source>Icon in Lichii</source>
+        <translation>在 Lichii 中的图标</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>Use Artwork</source>
+        <translation>使用封面</translation>
+    </message>
+    <message>
+        <source>Search for the game by title.</source>
+        <translation>按标题搜索这款游戏。</translation>
+    </message>
+    <message>
+        <source>Searching iiDB…</source>
+        <translation>正在搜索 iiDB…</translation>
+    </message>
+    <message>
+        <source>No matching games with artwork. Try another title.</source>
+        <translation>没有找到带封面的匹配游戏，换个标题试试。</translation>
+    </message>
+    <message>
+        <source>Choose the matching iiDB game to see its artwork.</source>
+        <translation>选择匹配的 iiDB 游戏以查看其封面。</translation>
+    </message>
+    <message>
+        <source>Loading %1…</source>
+        <translation>正在加载 %1…</translation>
+    </message>
+    <message>
+        <source>Retry Gallery</source>
+        <translation>重试图库</translation>
+    </message>
+    <message>
+        <source>Artwork %1</source>
+        <translation>封面 %1</translation>
+    </message>
+    <message>
+        <source>iiDB repeated a gallery page. No more pages were loaded.</source>
+        <translation>iiDB 重复返回了同一页图库，没有加载更多页面。</translation>
+    </message>
+    <message>
+        <source>Showing up to %1 pages in this category.</source>
+        <translation>此分类最多显示 %1 页。</translation>
+    </message>
+    <message>
+        <source>No usable images in this category.</source>
+        <translation>此分类没有可用的图片。</translation>
+    </message>
+    <message>
+        <source>No artwork in this category.</source>
+        <translation>此分类没有封面。</translation>
+    </message>
+    <message>
+        <source>Select an image to preview the original.</source>
+        <translation>选择一张图片以预览原图。</translation>
+    </message>
+    <message>
+        <source>No preview</source>
+        <translation>无预览</translation>
+    </message>
+    <message>
+        <source>Downloading original…</source>
+        <translation>正在下载原图…</translation>
+    </message>
+    <message>
+        <source>Original: %1 × %2</source>
+        <translation>原始尺寸：%1 × %2</translation>
+    </message>
+    <message>
+        <source>iiDB API Key</source>
+        <translation>iiDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Personal API key:</source>
+        <translation>个人 API 密钥：</translation>
+    </message>
+    <message>
+        <source>Remember in Windows Credential Manager</source>
+        <translation>记住到 Windows 凭据管理器</translation>
+    </message>
+    <message>
+        <source>Test the entered key, or the current key if the field is blank. Testing does not save it.</source>
+        <translation>测试已输入的密钥；若输入框为空，则测试当前密钥。测试不会保存密钥。</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Forget Key</source>
+        <translation>忘记密钥</translation>
+    </message>
+    <message>
+        <source>Test Connection</source>
+        <translation>测试连接</translation>
+    </message>
+    <message>
+        <source>Use Key</source>
+        <translation>使用密钥</translation>
+    </message>
+    <message>
+        <source>Testing iiDB access…</source>
+        <translation>正在测试 iiDB 访问…</translation>
+    </message>
+    <message>
+        <source>iiDB accepted the key.</source>
+        <translation>iiDB 接受了这个密钥。</translation>
+    </message>
+    <message>
+        <source>Paste your key</source>
+        <translation>粘贴你的密钥</translation>
+    </message>
+    <message>
+        <source>Enter a replacement key</source>
+        <translation>输入替换用的密钥</translation>
+    </message>
+    <message>
+        <source>No key set. You can use a key for this session only.</source>
+        <translation>尚未设置密钥。你可以只在本次会话中使用密钥。</translation>
+    </message>
+    <message>
+        <source>The key is available only until Lichii closes.</source>
+        <translation>该密钥仅在 Lichii 关闭前有效。</translation>
+    </message>
+    <message>
+        <source>The key is saved in Windows Credential Manager.</source>
+        <translation>密钥已保存到 Windows 凭据管理器。</translation>
+    </message>
+    <message>
+        <source>Windows Credential Manager is unavailable. Keys are available for this session only.</source>
+        <translation>Windows 凭据管理器不可用，密钥仅在本次会话中有效。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t save this key in Windows Credential Manager. It is available for this session only. Any saved key is unchanged.</source>
+        <translation>Lichii 无法把该密钥保存到 Windows 凭据管理器，它仅在本次会话中有效。已保存的密钥不受影响。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
+        <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
     </message>
 </context>
 <context>
@@ -246330,6 +247594,711 @@ Connect to a network and try again.</source>
     <message>
         <source>First launch after a driver update takes longer</source>
         <translation>驱动更新后的首次启动会更久</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ArtworkDialog</name>
+    <message>
+        <source>Browse iiDB Artwork</source>
+        <translation>浏览 iiDB 封面</translation>
+    </message>
+    <message>
+        <source>Game title:</source>
+        <translation>游戏标题：</translation>
+    </message>
+    <message>
+        <source>Only the title you search is sent to iiDB, never your game files or ID.</source>
+        <translation>只有你搜索的标题会发送给 iiDB，绝不会发送你的游戏文件或 ID。</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>API Key…</source>
+        <translation>API 密钥…</translation>
+    </message>
+    <message>
+        <source>iiDB match:</source>
+        <translation>iiDB 匹配：</translation>
+    </message>
+    <message>
+        <source>Choose a search result</source>
+        <translation>选择一个搜索结果</translation>
+    </message>
+    <message>
+        <source>Artwork gallery</source>
+        <translation>封面图库</translation>
+    </message>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的封面图。</translation>
+    </message>
+    <message>
+        <source>Some thumbnails could not load because iiDB asked Lichii to wait.</source>
+        <translation>部分缩略图无法加载，因为 iiDB 要求 Lichii 稍后再试。</translation>
+    </message>
+    <message>
+        <source>Load More</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>Preview Selected</source>
+        <translation>预览所选</translation>
+    </message>
+    <message>
+        <source>Original artwork</source>
+        <translation>原始封面</translation>
+    </message>
+    <message>
+        <source>Icon in Lichii</source>
+        <translation>在 Lichii 中的图标</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>Use Artwork</source>
+        <translation>使用封面</translation>
+    </message>
+    <message>
+        <source>Search for the game by title.</source>
+        <translation>按标题搜索这款游戏。</translation>
+    </message>
+    <message>
+        <source>Searching iiDB…</source>
+        <translation>正在搜索 iiDB…</translation>
+    </message>
+    <message>
+        <source>No matching games with artwork. Try another title.</source>
+        <translation>没有找到带封面的匹配游戏，换个标题试试。</translation>
+    </message>
+    <message>
+        <source>Choose the matching iiDB game to see its artwork.</source>
+        <translation>选择匹配的 iiDB 游戏以查看其封面。</translation>
+    </message>
+    <message>
+        <source>Loading %1…</source>
+        <translation>正在加载 %1…</translation>
+    </message>
+    <message>
+        <source>Retry Gallery</source>
+        <translation>重试图库</translation>
+    </message>
+    <message>
+        <source>Artwork %1</source>
+        <translation>封面 %1</translation>
+    </message>
+    <message>
+        <source>iiDB repeated a gallery page. No more pages were loaded.</source>
+        <translation>iiDB 重复返回了同一页图库，没有加载更多页面。</translation>
+    </message>
+    <message>
+        <source>Showing up to %1 pages in this category.</source>
+        <translation>此分类最多显示 %1 页。</translation>
+    </message>
+    <message>
+        <source>No usable images in this category.</source>
+        <translation>此分类没有可用的图片。</translation>
+    </message>
+    <message>
+        <source>No artwork in this category.</source>
+        <translation>此分类没有封面。</translation>
+    </message>
+    <message>
+        <source>Select an image to preview the original.</source>
+        <translation>选择一张图片以预览原图。</translation>
+    </message>
+    <message>
+        <source>No preview</source>
+        <translation>无预览</translation>
+    </message>
+    <message>
+        <source>Downloading original…</source>
+        <translation>正在下载原图…</translation>
+    </message>
+    <message>
+        <source>Original: %1 × %2</source>
+        <translation>原始尺寸：%1 × %2</translation>
+    </message>
+    <message>
+        <source>iiDB API Key</source>
+        <translation>iiDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Personal API key:</source>
+        <translation>个人 API 密钥：</translation>
+    </message>
+    <message>
+        <source>Remember in Windows Credential Manager</source>
+        <translation>记住到 Windows 凭据管理器</translation>
+    </message>
+    <message>
+        <source>Test the entered key, or the current key if the field is blank. Testing does not save it.</source>
+        <translation>测试已输入的密钥；若输入框为空，则测试当前密钥。测试不会保存密钥。</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Forget Key</source>
+        <translation>忘记密钥</translation>
+    </message>
+    <message>
+        <source>Test Connection</source>
+        <translation>测试连接</translation>
+    </message>
+    <message>
+        <source>Use Key</source>
+        <translation>使用密钥</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Testing iiDB access…</source>
+        <translation>正在测试 iiDB 访问…</translation>
+    </message>
+    <message>
+        <source>iiDB accepted the key.</source>
+        <translation>iiDB 接受了这个密钥。</translation>
+    </message>
+    <message>
+        <source>Paste your key</source>
+        <translation>粘贴你的密钥</translation>
+    </message>
+    <message>
+        <source>Enter a replacement key</source>
+        <translation>输入替换用的密钥</translation>
+    </message>
+    <message>
+        <source>No key set. You can use a key for this session only.</source>
+        <translation>尚未设置密钥。你可以只在本次会话中使用密钥。</translation>
+    </message>
+    <message>
+        <source>The key is available only until Lichii closes.</source>
+        <translation>该密钥仅在 Lichii 关闭前有效。</translation>
+    </message>
+    <message>
+        <source>The key is saved in Windows Credential Manager.</source>
+        <translation>密钥已保存到 Windows 凭据管理器。</translation>
+    </message>
+    <message>
+        <source>Windows Credential Manager is unavailable. Keys are available for this session only.</source>
+        <translation>Windows 凭据管理器不可用，密钥仅在本次会话中有效。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t save this key in Windows Credential Manager. It is available for this session only. Any saved key is unchanged.</source>
+        <translation>Lichii 无法把该密钥保存到 Windows 凭据管理器，它仅在本次会话中有效。已保存的密钥不受影响。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
+        <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::KeyDialog</name>
+    <message>
+        <source>Browse iiDB Artwork</source>
+        <translation>浏览 iiDB 封面</translation>
+    </message>
+    <message>
+        <source>Game title:</source>
+        <translation>游戏标题：</translation>
+    </message>
+    <message>
+        <source>Only the title you search is sent to iiDB, never your game files or ID.</source>
+        <translation>只有你搜索的标题会发送给 iiDB，绝不会发送你的游戏文件或 ID。</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>API Key…</source>
+        <translation>API 密钥…</translation>
+    </message>
+    <message>
+        <source>iiDB match:</source>
+        <translation>iiDB 匹配：</translation>
+    </message>
+    <message>
+        <source>Choose a search result</source>
+        <translation>选择一个搜索结果</translation>
+    </message>
+    <message>
+        <source>Artwork gallery</source>
+        <translation>封面图库</translation>
+    </message>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的封面图。</translation>
+    </message>
+    <message>
+        <source>Some thumbnails could not load because iiDB asked Lichii to wait.</source>
+        <translation>部分缩略图无法加载，因为 iiDB 要求 Lichii 稍后再试。</translation>
+    </message>
+    <message>
+        <source>Load More</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>Preview Selected</source>
+        <translation>预览所选</translation>
+    </message>
+    <message>
+        <source>Original artwork</source>
+        <translation>原始封面</translation>
+    </message>
+    <message>
+        <source>Icon in Lichii</source>
+        <translation>在 Lichii 中的图标</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>Use Artwork</source>
+        <translation>使用封面</translation>
+    </message>
+    <message>
+        <source>Search for the game by title.</source>
+        <translation>按标题搜索这款游戏。</translation>
+    </message>
+    <message>
+        <source>Searching iiDB…</source>
+        <translation>正在搜索 iiDB…</translation>
+    </message>
+    <message>
+        <source>No matching games with artwork. Try another title.</source>
+        <translation>没有找到带封面的匹配游戏，换个标题试试。</translation>
+    </message>
+    <message>
+        <source>Choose the matching iiDB game to see its artwork.</source>
+        <translation>选择匹配的 iiDB 游戏以查看其封面。</translation>
+    </message>
+    <message>
+        <source>Loading %1…</source>
+        <translation>正在加载 %1…</translation>
+    </message>
+    <message>
+        <source>Retry Gallery</source>
+        <translation>重试图库</translation>
+    </message>
+    <message>
+        <source>Artwork %1</source>
+        <translation>封面 %1</translation>
+    </message>
+    <message>
+        <source>iiDB repeated a gallery page. No more pages were loaded.</source>
+        <translation>iiDB 重复返回了同一页图库，没有加载更多页面。</translation>
+    </message>
+    <message>
+        <source>Showing up to %1 pages in this category.</source>
+        <translation>此分类最多显示 %1 页。</translation>
+    </message>
+    <message>
+        <source>No usable images in this category.</source>
+        <translation>此分类没有可用的图片。</translation>
+    </message>
+    <message>
+        <source>No artwork in this category.</source>
+        <translation>此分类没有封面。</translation>
+    </message>
+    <message>
+        <source>Select an image to preview the original.</source>
+        <translation>选择一张图片以预览原图。</translation>
+    </message>
+    <message>
+        <source>No preview</source>
+        <translation>无预览</translation>
+    </message>
+    <message>
+        <source>Downloading original…</source>
+        <translation>正在下载原图…</translation>
+    </message>
+    <message>
+        <source>Original: %1 × %2</source>
+        <translation>原始尺寸：%1 × %2</translation>
+    </message>
+    <message>
+        <source>iiDB API Key</source>
+        <translation>iiDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Personal API key:</source>
+        <translation>个人 API 密钥：</translation>
+    </message>
+    <message>
+        <source>Remember in Windows Credential Manager</source>
+        <translation>记住到 Windows 凭据管理器</translation>
+    </message>
+    <message>
+        <source>Test the entered key, or the current key if the field is blank. Testing does not save it.</source>
+        <translation>测试已输入的密钥；若输入框为空，则测试当前密钥。测试不会保存密钥。</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Forget Key</source>
+        <translation>忘记密钥</translation>
+    </message>
+    <message>
+        <source>Test Connection</source>
+        <translation>测试连接</translation>
+    </message>
+    <message>
+        <source>Use Key</source>
+        <translation>使用密钥</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Testing iiDB access…</source>
+        <translation>正在测试 iiDB 访问…</translation>
+    </message>
+    <message>
+        <source>iiDB accepted the key.</source>
+        <translation>iiDB 接受了这个密钥。</translation>
+    </message>
+    <message>
+        <source>Paste your key</source>
+        <translation>粘贴你的密钥</translation>
+    </message>
+    <message>
+        <source>Enter a replacement key</source>
+        <translation>输入替换用的密钥</translation>
+    </message>
+    <message>
+        <source>No key set. You can use a key for this session only.</source>
+        <translation>尚未设置密钥。你可以只在本次会话中使用密钥。</translation>
+    </message>
+    <message>
+        <source>The key is available only until Lichii closes.</source>
+        <translation>该密钥仅在 Lichii 关闭前有效。</translation>
+    </message>
+    <message>
+        <source>The key is saved in Windows Credential Manager.</source>
+        <translation>密钥已保存到 Windows 凭据管理器。</translation>
+    </message>
+    <message>
+        <source>Windows Credential Manager is unavailable. Keys are available for this session only.</source>
+        <translation>Windows 凭据管理器不可用，密钥仅在本次会话中有效。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t save this key in Windows Credential Manager. It is available for this session only. Any saved key is unchanged.</source>
+        <translation>Lichii 无法把该密钥保存到 Windows 凭据管理器，它仅在本次会话中有效。已保存的密钥不受影响。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
+        <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ConfigurePerGame</name>
+    <message>
+        <source>Browse iiDB Artwork</source>
+        <translation>浏览 iiDB 封面</translation>
+    </message>
+    <message>
+        <source>Game title:</source>
+        <translation>游戏标题：</translation>
+    </message>
+    <message>
+        <source>Only the title you search is sent to iiDB, never your game files or ID.</source>
+        <translation>只有你搜索的标题会发送给 iiDB，绝不会发送你的游戏文件或 ID。</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <source>API Key…</source>
+        <translation>API 密钥…</translation>
+    </message>
+    <message>
+        <source>iiDB match:</source>
+        <translation>iiDB 匹配：</translation>
+    </message>
+    <message>
+        <source>Choose a search result</source>
+        <translation>选择一个搜索结果</translation>
+    </message>
+    <message>
+        <source>Artwork gallery</source>
+        <translation>封面图库</translation>
+    </message>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的封面图。</translation>
+    </message>
+    <message>
+        <source>Some thumbnails could not load because iiDB asked Lichii to wait.</source>
+        <translation>部分缩略图无法加载，因为 iiDB 要求 Lichii 稍后再试。</translation>
+    </message>
+    <message>
+        <source>Load More</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>Preview Selected</source>
+        <translation>预览所选</translation>
+    </message>
+    <message>
+        <source>Original artwork</source>
+        <translation>原始封面</translation>
+    </message>
+    <message>
+        <source>Icon in Lichii</source>
+        <translation>在 Lichii 中的图标</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会把原图裁剪并缩放到 256 × 256 图标。</translation>
+    </message>
+    <message>
+        <source>Cancel or a failed download leaves your artwork intact. Use Artwork stages the icon; closing Game Settings saves it.</source>
+        <translation>取消或下载失败都会保留你的封面图。“使用封面图”只是暂存图标；关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Catalog data from iiDB, adapted from the Libretro Database and its upstream sources (No-Intro and Redump).</source>
+        <translation>目录数据来自 iiDB，改编自 Libretro Database 及其上游来源（No-Intro 与 Redump）。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro Database</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>封面图与目录许可</translation>
+    </message>
+    <message>
+        <source>Use Artwork</source>
+        <translation>使用封面</translation>
+    </message>
+    <message>
+        <source>Search for the game by title.</source>
+        <translation>按标题搜索这款游戏。</translation>
+    </message>
+    <message>
+        <source>Searching iiDB…</source>
+        <translation>正在搜索 iiDB…</translation>
+    </message>
+    <message>
+        <source>No matching games with artwork. Try another title.</source>
+        <translation>没有找到带封面的匹配游戏，换个标题试试。</translation>
+    </message>
+    <message>
+        <source>Choose the matching iiDB game to see its artwork.</source>
+        <translation>选择匹配的 iiDB 游戏以查看其封面。</translation>
+    </message>
+    <message>
+        <source>Loading %1…</source>
+        <translation>正在加载 %1…</translation>
+    </message>
+    <message>
+        <source>Retry Gallery</source>
+        <translation>重试图库</translation>
+    </message>
+    <message>
+        <source>Artwork %1</source>
+        <translation>封面 %1</translation>
+    </message>
+    <message>
+        <source>iiDB repeated a gallery page. No more pages were loaded.</source>
+        <translation>iiDB 重复返回了同一页图库，没有加载更多页面。</translation>
+    </message>
+    <message>
+        <source>Showing up to %1 pages in this category.</source>
+        <translation>此分类最多显示 %1 页。</translation>
+    </message>
+    <message>
+        <source>No usable images in this category.</source>
+        <translation>此分类没有可用的图片。</translation>
+    </message>
+    <message>
+        <source>No artwork in this category.</source>
+        <translation>此分类没有封面。</translation>
+    </message>
+    <message>
+        <source>Select an image to preview the original.</source>
+        <translation>选择一张图片以预览原图。</translation>
+    </message>
+    <message>
+        <source>No preview</source>
+        <translation>无预览</translation>
+    </message>
+    <message>
+        <source>Downloading original…</source>
+        <translation>正在下载原图…</translation>
+    </message>
+    <message>
+        <source>Original: %1 × %2</source>
+        <translation>原始尺寸：%1 × %2</translation>
+    </message>
+    <message>
+        <source>iiDB API Key</source>
+        <translation>iiDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Enter a personal iiDB API key to search for artwork from game Properties.</source>
+        <translation>输入个人 iiDB API 密钥，即可从游戏属性中搜索封面图。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;https://iisu.network/wiki/iidb-developers/getting-started&quot; style=&quot;color: #8fb5ff; text-decoration: none&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Personal API key:</source>
+        <translation>个人 API 密钥：</translation>
+    </message>
+    <message>
+        <source>Remember in Windows Credential Manager</source>
+        <translation>记住到 Windows 凭据管理器</translation>
+    </message>
+    <message>
+        <source>Test the entered key, or the current key if the field is blank. Testing does not save it.</source>
+        <translation>测试已输入的密钥；若输入框为空，则测试当前密钥。测试不会保存密钥。</translation>
+    </message>
+    <message>
+        <source>The key is not stored in regular config.</source>
+        <translation>密钥不会存储在常规配置中。</translation>
+    </message>
+    <message>
+        <source>Forget Key</source>
+        <translation>忘记密钥</translation>
+    </message>
+    <message>
+        <source>Test Connection</source>
+        <translation>测试连接</translation>
+    </message>
+    <message>
+        <source>Use Key</source>
+        <translation>使用密钥</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Testing iiDB access…</source>
+        <translation>正在测试 iiDB 访问…</translation>
+    </message>
+    <message>
+        <source>iiDB accepted the key.</source>
+        <translation>iiDB 接受了这个密钥。</translation>
+    </message>
+    <message>
+        <source>Paste your key</source>
+        <translation>粘贴你的密钥</translation>
+    </message>
+    <message>
+        <source>Enter a replacement key</source>
+        <translation>输入替换用的密钥</translation>
+    </message>
+    <message>
+        <source>No key set. You can use a key for this session only.</source>
+        <translation>尚未设置密钥。你可以只在本次会话中使用密钥。</translation>
+    </message>
+    <message>
+        <source>The key is available only until Lichii closes.</source>
+        <translation>该密钥仅在 Lichii 关闭前有效。</translation>
+    </message>
+    <message>
+        <source>The key is saved in Windows Credential Manager.</source>
+        <translation>密钥已保存到 Windows 凭据管理器。</translation>
+    </message>
+    <message>
+        <source>Windows Credential Manager is unavailable. Keys are available for this session only.</source>
+        <translation>Windows 凭据管理器不可用，密钥仅在本次会话中有效。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t save this key in Windows Credential Manager. It is available for this session only. Any saved key is unchanged.</source>
+        <translation>Lichii 无法把该密钥保存到 Windows 凭据管理器，它仅在本次会话中有效。已保存的密钥不受影响。</translation>
+    </message>
+    <message>
+        <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
+        <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
     </message>
 </context>
 </TS>
