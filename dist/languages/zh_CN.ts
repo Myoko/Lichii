@@ -68919,6 +68919,10 @@ Connect to a network and try again.</source>
         <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
         <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
     </message>
+    <message>
+        <source>Joy-Con 2 Pair (emulated)</source>
+        <translation>Joy-Con 2 组合（模拟）</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -72743,6 +72747,10 @@ NUP 未被更改。</translation>
     <message>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
+    </message>
+    <message>
+        <source>Joy-Con 2 Pair (emulated)</source>
+        <translation>Joy-Con 2 组合（模拟）</translation>
     </message>
 </context>
 <context>
@@ -93066,6 +93074,10 @@ Connect to a network and try again.</source>
     <message>
         <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
         <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
+    </message>
+    <message>
+        <source>Joy-Con 2 Pair (emulated)</source>
+        <translation>Joy-Con 2 组合（模拟）</translation>
     </message>
 </context>
 <context>
@@ -151902,6 +151914,10 @@ NUP 未被更改。</translation>
     <message>
         <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
         <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
+    </message>
+    <message>
+        <source>Joy-Con 2 Pair (emulated)</source>
+        <translation>Joy-Con 2 组合（模拟）</translation>
     </message>
 </context>
 <context>
