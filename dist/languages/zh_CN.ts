@@ -68971,6 +68971,14 @@ Connect to a network and try again.</source>
         <source>Joy-Con 2 Pair (emulated)</source>
         <translation>Joy-Con 2 组合（模拟）</translation>
     </message>
+    <message>
+        <source>Resize banner</source>
+        <translation>调整横幅大小</translation>
+    </message>
+    <message>
+        <source>Drag to resize the banner. Double-click to reset it.</source>
+        <translation>拖动可调整横幅大小。双击可恢复默认。</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -93127,6 +93135,14 @@ Connect to a network and try again.</source>
         <source>Joy-Con 2 Pair (emulated)</source>
         <translation>Joy-Con 2 组合（模拟）</translation>
     </message>
+    <message>
+        <source>Resize banner</source>
+        <translation>调整横幅大小</translation>
+    </message>
+    <message>
+        <source>Drag to resize the banner. Double-click to reset it.</source>
+        <translation>拖动可调整横幅大小。双击可恢复默认。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -113918,6 +113934,14 @@ NUP 未被更改。</translation>
     <message>
         <source>None</source>
         <translation>无</translation>
+    </message>
+    <message>
+        <source>Resize banner</source>
+        <translation>调整横幅大小</translation>
+    </message>
+    <message>
+        <source>Drag to resize the banner. Double-click to reset it.</source>
+        <translation>拖动可调整横幅大小。双击可恢复默认。</translation>
     </message>
 </context>
 <context>
@@ -233390,6 +233414,14 @@ NUP 未被更改。</translation>
     <message>
         <source>Rescan library</source>
         <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Resize banner</source>
+        <translation>调整横幅大小</translation>
+    </message>
+    <message>
+        <source>Drag to resize the banner. Double-click to reset it.</source>
+        <translation>拖动可调整横幅大小。双击可恢复默认。</translation>
     </message>
 </context>
 <context>
