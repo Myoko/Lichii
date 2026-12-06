@@ -24,12 +24,21 @@
 
 #include <JlCompress.h>
 #include <QClipboard>
+#include <QCoreApplication>
 #include <QFutureWatcher>
 #include <QGuiApplication>
 #include <QTimer>
 #include <QtConcurrentRun>
 
 namespace QtCommon::Content {
+
+namespace {
+// lupdate and the language files have this file's tr() calls under "QtCommon::Content":
+// translate them there.
+QString tr(const char* text) {
+    return QCoreApplication::translate("QtCommon::Content", text);
+}
+} // namespace
 
 namespace {
 
