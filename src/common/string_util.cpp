@@ -194,4 +194,13 @@ std::u16string UTF16StringFromFixedZeroTerminatedBuffer(std::u16string_view buff
     return std::u16string(buffer.begin(), buffer.begin() + len);
 }
 
+std::string StringFromFixedZeroTerminatedBuffer(const char* buffer, std::size_t max_len) {
+    return StringFromFixedZeroTerminatedBuffer(std::string_view{buffer, max_len}, max_len);
+}
+
+std::u16string UTF16StringFromFixedZeroTerminatedBuffer(const char16_t* buffer,
+                                                        std::size_t max_len) {
+    return UTF16StringFromFixedZeroTerminatedBuffer(std::u16string_view{buffer, max_len}, max_len);
+}
+
 } // namespace Common

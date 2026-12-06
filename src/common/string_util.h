@@ -99,4 +99,12 @@ template <typename InIt>
 [[nodiscard]] std::u16string UTF16StringFromFixedZeroTerminatedBuffer(std::u16string_view buffer,
                                                                       std::size_t max_len);
 
+/// The same for a fixed-size field at `buffer` holding max_len characters, which need not hold a
+/// NUL: no character past max_len is read. Without these, a pointer would make a view through
+/// the C string constructor, which reads up to a NUL wherever it is, past the field's end.
+[[nodiscard]] std::string StringFromFixedZeroTerminatedBuffer(const char* buffer,
+                                                              std::size_t max_len);
+[[nodiscard]] std::u16string UTF16StringFromFixedZeroTerminatedBuffer(const char16_t* buffer,
+                                                                      std::size_t max_len);
+
 } // namespace Common
