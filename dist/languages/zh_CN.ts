@@ -14824,6 +14824,22 @@ Restore defaults</source>
         <source>Nextendo</source>
         <translation>Nextendo</translation>
     </message>
+    <message>
+        <source>GDB stub</source>
+        <translation>GDB 调试桩</translation>
+    </message>
+    <message>
+        <source>Lets a debugger attach to the game</source>
+        <translation>允许调试器附加到游戏</translation>
+    </message>
+    <message>
+        <source>GDB stub port</source>
+        <translation>GDB 调试桩端口</translation>
+    </message>
+    <message>
+        <source>Where the debugger connects</source>
+        <translation>调试器连接的位置</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -30134,6 +30150,34 @@ Restore defaults</source>
         <location line="+16"/>
         <source>Requires restarting Lichii</source>
         <translation>需要重启 Lichii</translation>
+    </message>
+    <message>
+        <source>Both hands:</source>
+        <translation>双手：</translation>
+    </message>
+    <message>
+        <source>Hold this button to put both Joy-Con 2 mice down: moving forward or back drives both, moving sideways turns by moving one further. This approximates two-handed control with one mouse. The right mouse button stops sending ZR while it is chosen.</source>
+        <translation>按住此按钮可同时放下两个 Joy-Con 2 鼠标：前后移动会同时驱动两者，左右移动则让其中一个移动更多来实现转向。这相当于用一只鼠标模拟双手操作。选择此项时，右键将停止发送 ZR。</translation>
+    </message>
+    <message>
+        <source>Mouse back button</source>
+        <translation>鼠标后退键</translation>
+    </message>
+    <message>
+        <source>Mouse forward button</source>
+        <translation>鼠标前进键</translation>
+    </message>
+    <message>
+        <source>Restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Right mouse button</source>
+        <translation>鼠标右键</translation>
+    </message>
+    <message>
+        <source>Use left Joy-Con 2 for mouse mode</source>
+        <translation>使用左手 Joy-Con 2 进行鼠标模式</translation>
     </message>
 </context>
 <context>
@@ -58252,6 +58296,10 @@ The original files are untouched; delete them if you no longer need them.</sourc
     <message>
         <source>Speed locked to 100% for online play</source>
         <translation>在线游玩时速度锁定为 100%</translation>
+    </message>
+    <message>
+        <source>The selected file could not be opened</source>
+        <translation>无法打开所选文件</translation>
     </message>
 </context>
 <context>
@@ -109446,6 +109494,26 @@ Restore defaults</source>
         <source>Nextendo</source>
         <translation>Nextendo</translation>
     </message>
+    <message>
+        <source>GDB stub</source>
+        <translation>GDB 调试桩</translation>
+    </message>
+    <message>
+        <source>Lets a debugger attach to the game</source>
+        <translation>允许调试器附加到游戏</translation>
+    </message>
+    <message>
+        <source>GDB stub port</source>
+        <translation>GDB 调试桩端口</translation>
+    </message>
+    <message>
+        <source>Where the debugger connects</source>
+        <translation>调试器连接的位置</translation>
+    </message>
+    <message>
+        <source>Apply the changes and return to the library</source>
+        <translation>应用更改并返回游戏库</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -111514,6 +111582,10 @@ Debug Message: </source>
     <message>
         <source>Find Icon</source>
         <translation>查找图标</translation>
+    </message>
+    <message>
+        <source>The selected file could not be opened</source>
+        <translation>无法打开所选文件</translation>
     </message>
 </context>
 <context>
@@ -232334,6 +232406,26 @@ NUP 未被更改。</translation>
     <message>
         <source>Nextendo</source>
         <translation>Nextendo</translation>
+    </message>
+    <message>
+        <source>GDB stub</source>
+        <translation>GDB 调试桩</translation>
+    </message>
+    <message>
+        <source>Lets a debugger attach to the game</source>
+        <translation>允许调试器附加到游戏</translation>
+    </message>
+    <message>
+        <source>GDB stub port</source>
+        <translation>GDB 调试桩端口</translation>
+    </message>
+    <message>
+        <source>Where the debugger connects</source>
+        <translation>调试器连接的位置</translation>
+    </message>
+    <message>
+        <source>Apply the changes and return to the library</source>
+        <translation>应用更改并返回游戏库</translation>
     </message>
 </context>
 <context>
