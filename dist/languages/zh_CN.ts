@@ -3206,6 +3206,18 @@ Windows and Linux only. Takes effect when a game starts.</source>
         <source>Lets the window manager draw the title bar and window controls. Applies after a restart.</source>
         <translation>由窗口管理器绘制标题栏和窗口控件。重启后生效。</translation>
     </message>
+    <message>
+        <source>OpenGL GLSL (Switch 1 only)</source>
+        <translation>OpenGL GLSL（仅 Switch 1）</translation>
+    </message>
+    <message>
+        <source>OpenGL GLASM (Switch 1 only, assembly shaders, NVIDIA only)</source>
+        <translation>OpenGL GLASM（仅 Switch 1，汇编着色器，仅 NVIDIA）</translation>
+    </message>
+    <message>
+        <source>OpenGL SPIR-V (Switch 1 only, experimental, AMD/Mesa only)</source>
+        <translation>OpenGL SPIR-V（仅 Switch 1，实验性，仅 AMD/Mesa）</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -14839,6 +14851,480 @@ Restore defaults</source>
     <message>
         <source>Where the debugger connects</source>
         <translation>调试器连接的位置</translation>
+    </message>
+    <message>
+        <source>API settings</source>
+        <translation>API 设置</translation>
+    </message>
+    <message>
+        <source>Vulkan. OpenGL only for Switch 1 games on broken drivers.</source>
+        <translation>Vulkan。仅在驱动有问题的 Switch 1 游戏上使用 OpenGL。</translation>
+    </message>
+    <message>
+        <source>Auto follows the game</source>
+        <translation>自动跟随游戏</translation>
+    </message>
+    <message>
+        <source>Max FPS</source>
+        <translation>最高 FPS</translation>
+    </message>
+    <message>
+        <source>Display refresh rate</source>
+        <translation>显示刷新率</translation>
+    </message>
+    <message>
+        <source>The refresh rate games are told the screen runs at (Switch 2)</source>
+        <translation>告知游戏的屏幕刷新率（Switch 2）</translation>
+    </message>
+    <message>
+        <source>VSync</source>
+        <translation>垂直同步</translation>
+    </message>
+    <message>
+        <source>Upscaling</source>
+        <translation>超分辨率</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS quality</source>
+        <translation>NVIDIA DLSS 质量</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS model preset</source>
+        <translation>NVIDIA DLSS 模型预设</translation>
+    </message>
+    <message>
+        <source>HDR</source>
+        <translation>HDR</translation>
+    </message>
+    <message>
+        <source>Needs an HDR-capable display and Vulkan</source>
+        <translation>需要支持 HDR 的显示器和 Vulkan</translation>
+    </message>
+    <message>
+        <source>The first thing to try for missing effects</source>
+        <translation>缺失特效时首先尝试的选项</translation>
+    </message>
+    <message>
+        <source>Textures and memory</source>
+        <translation>纹理与内存</translation>
+    </message>
+    <message>
+        <source>Video</source>
+        <translation>视频</translation>
+    </message>
+    <message>
+        <source>Sync and pacing</source>
+        <translation>同步与帧节奏</translation>
+    </message>
+    <message>
+        <source>Changing these from their default may cause issues</source>
+        <translation>更改默认值可能导致问题</translation>
+    </message>
+    <message>
+        <source>Less stutter, brief missing objects</source>
+        <translation>减少卡顿，但对象会短暂缺失</translation>
+    </message>
+    <message>
+        <source>Vulkan extensions</source>
+        <translation>Vulkan 扩展</translation>
+    </message>
+    <message>
+        <source>Joy-Con colours</source>
+        <translation>Joy-Con 颜色</translation>
+    </message>
+    <message>
+        <source>Emulated devices</source>
+        <translation>模拟设备</translation>
+    </message>
+    <message>
+        <source>Restart the game after changing</source>
+        <translation>更改后需重启游戏</translation>
+    </message>
+    <message>
+        <source>Both hands</source>
+        <translation>双手</translation>
+    </message>
+    <message>
+        <source>Debug controller</source>
+        <translation>调试手柄</translation>
+    </message>
+    <message>
+        <source>Emulate analog with keyboard input</source>
+        <translation>用键盘输入模拟摇杆</translation>
+    </message>
+    <message>
+        <source>XInput 8 player support</source>
+        <translation>XInput 8 玩家支持</translation>
+    </message>
+    <message>
+        <source>Disables the web applet. Requires restarting Lichii.</source>
+        <translation>禁用 Web 小程序。需要重启 Lichii。</translation>
+    </message>
+    <message>
+        <source>Not needed for motion</source>
+        <translation>体感不需要</translation>
+    </message>
+    <message>
+        <source>UDP controllers</source>
+        <translation>UDP 手柄</translation>
+    </message>
+    <message>
+        <source>Direct Joy-Con driver</source>
+        <translation>直接 Joy-Con 驱动</translation>
+    </message>
+    <message>
+        <source>Direct Pro Controller driver</source>
+        <translation>直接 Pro 手柄驱动</translation>
+    </message>
+    <message>
+        <source>Experimental. Requires restarting Lichii.</source>
+        <translation>实验性。需要重启 Lichii。</translation>
+    </message>
+    <message>
+        <source>Random amiibo ID</source>
+        <translation>随机 amiibo ID</translation>
+    </message>
+    <message>
+        <source>Disable SDL WGI/XInput</source>
+        <translation>禁用 SDL WGI/XInput</translation>
+    </message>
+    <message>
+        <source>100% is full speed</source>
+        <translation>100% 为全速</translation>
+    </message>
+    <message>
+        <source>Switch 1 games. Switch 2 games always get 12 GB.</source>
+        <translation>Switch 1 游戏。Switch 2 游戏始终为 12 GB。</translation>
+    </message>
+    <message>
+        <source>Changes reach the running game after it restarts</source>
+        <translation>游戏重启后更改才会生效</translation>
+    </message>
+    <message>
+        <source>When a game starts</source>
+        <translation>游戏启动时</translation>
+    </message>
+    <message>
+        <source>Unavailable while a game runs</source>
+        <translation>游戏运行时不可用</translation>
+    </message>
+    <message>
+        <source>For the current user</source>
+        <translation>对当前用户</translation>
+    </message>
+    <message>
+        <source>Use my Nextendo name and picture</source>
+        <translation>使用我的 Nextendo 名称和头像</translation>
+    </message>
+    <message>
+        <source>Storage directories</source>
+        <translation>存储目录</translation>
+    </message>
+    <message>
+        <source>Patch manager</source>
+        <translation>补丁管理器</translation>
+    </message>
+    <message>
+        <source>Mod load root</source>
+        <translation>Mod 加载根目录</translation>
+    </message>
+    <message>
+        <source>Lichii&apos;s own version of each console applet, or the real one</source>
+        <translation>每个主机小程序使用 Lichii 自带版本，还是真实版本</translation>
+    </message>
+    <message>
+        <source>Overlay applet</source>
+        <translation>叠加小程序</translation>
+    </message>
+    <message>
+        <source>Docked runs at the higher resolution</source>
+        <translation>主机模式以更高分辨率运行</translation>
+    </message>
+    <message>
+        <source>This language isn&apos;t valid for this region</source>
+        <translation>此语言在该区域无效</translation>
+    </message>
+    <message>
+        <source>Ask for a profile</source>
+        <translation>询问配置档</translation>
+    </message>
+    <message>
+        <source>Pick who plays each time a game starts</source>
+        <translation>每次游戏启动时选择玩家</translation>
+    </message>
+    <message>
+        <source>Nextendo account
+Sign in to Nextendo
+Sign out
+Friends</source>
+        <translation>Nextendo 账号
+登录 Nextendo
+退出登录
+好友</translation>
+    </message>
+    <message>
+        <source>Rebuilds titles, icons and play data in the list</source>
+        <translation>重建列表中的标题、图标和游玩数据</translation>
+    </message>
+    <message>
+        <source>Over the game window, after a few seconds</source>
+        <translation>几秒后显示在游戏窗口上方</translation>
+    </message>
+    <message>
+        <source>Lichii scans these for games</source>
+        <translation>Lichii 会扫描这些位置寻找游戏</translation>
+    </message>
+    <message>
+        <source>External content</source>
+        <translation>外部内容</translation>
+    </message>
+    <message>
+        <source>Updates and DLC without installing them</source>
+        <translation>无需安装即可使用更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Game list</source>
+        <translation>游戏列表</translation>
+    </message>
+    <message>
+        <source>Download artwork automatically</source>
+        <translation>自动下载封面图</translation>
+    </message>
+    <message>
+        <source>Banners and missing icons from SteamGridDB</source>
+        <translation>从 SteamGridDB 获取横幅和缺失的图标</translation>
+    </message>
+    <message>
+        <source>Optional: not needed for artwork</source>
+        <translation>可选：获取封面图不需要</translation>
+    </message>
+    <message>
+        <source>Used when you host or join a public room</source>
+        <translation>在创建或加入公开房间时使用</translation>
+    </message>
+    <message>
+        <source>GPU logging level</source>
+        <translation>GPU 日志级别</translation>
+    </message>
+    <message>
+        <source>Resets when Lichii closes</source>
+        <translation>Lichii 关闭时重置</translation>
+    </message>
+    <message>
+        <source>FS access log</source>
+        <translation>文件系统访问日志</translation>
+    </message>
+    <message>
+        <source>For modders</source>
+        <translation>供 Mod 制作者使用</translation>
+    </message>
+    <message>
+        <source>Arguments</source>
+        <translation>启动参数</translation>
+    </message>
+    <message>
+        <source>Needs the Vulkan SDK; slows everything</source>
+        <translation>需要 Vulkan SDK；会拖慢一切</translation>
+    </message>
+    <message>
+        <source>Dump guest shaders</source>
+        <translation>转储客户机着色器</translation>
+    </message>
+    <message>
+        <source>Dump SPIR-V shaders</source>
+        <translation>转储 SPIR-V 着色器</translation>
+    </message>
+    <message>
+        <source>Dump Maxwell macros</source>
+        <translation>转储 Maxwell 宏</translation>
+    </message>
+    <message>
+        <source>Disable macro JIT</source>
+        <translation>禁用宏 JIT</translation>
+    </message>
+    <message>
+        <source>Disable macro HLE</source>
+        <translation>禁用宏 HLE</translation>
+    </message>
+    <message>
+        <source>Driver workarounds</source>
+        <translation>驱动兼容处理</translation>
+    </message>
+    <message>
+        <source>Change only when support asks</source>
+        <translation>仅在支持人员要求时更改</translation>
+    </message>
+    <message>
+        <source>Also scan game folders for updates and DLC</source>
+        <translation>同时扫描游戏文件夹以查找更新和 DLC</translation>
+    </message>
+    <message>
+        <source>For updates and DLC kept next to the games</source>
+        <translation>用于放在游戏旁边的更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Dark or Light</source>
+        <translation>深色或浅色</translation>
+    </message>
+    <message>
+        <source>Can only change while you are not hosting a public room</source>
+        <translation>仅在未创建公开房间时才能更改</translation>
+    </message>
+    <message>
+        <source>API base URL</source>
+        <translation>API 基础地址</translation>
+    </message>
+    <message>
+        <source>Where the Mod Store downloads mods from</source>
+        <translation>Mod 商店下载 Mod 的位置</translation>
+    </message>
+    <message>
+        <source>Pipeline wait per frame</source>
+        <translation>每帧管线等待</translation>
+    </message>
+    <message>
+        <source>Bounded unbuilt-shader mode only</source>
+        <translation>仅用于有界未构建着色器模式</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle texture size</source>
+        <translation>GPU 反 swizzle 纹理大小</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle stream size</source>
+        <translation>GPU 反 swizzle 流大小</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle chunk size</source>
+        <translation>GPU 反 swizzle 块大小</translation>
+    </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
+    </message>
+    <message>
+        <source>Host MMU emulation</source>
+        <translation>主机 MMU 模拟</translation>
+    </message>
+    <message>
+        <source>CPU fastmem, used with Unsafe CPU accuracy</source>
+        <translation>CPU 快速内存，配合“不安全”CPU 精度使用</translation>
+    </message>
+    <message>
+        <source>Dump root</source>
+        <translation>转储根目录</translation>
+    </message>
+    <message>
+        <source>Dump decompressed NSOs</source>
+        <translation>转储解压后的 NSO</translation>
+    </message>
+    <message>
+        <source>Graphics preset</source>
+        <translation>图形预设</translation>
+    </message>
+    <message>
+        <source>Vibration options</source>
+        <translation>振动选项</translation>
+    </message>
+    <message>
+        <source>Per-controller strength and tests</source>
+        <translation>每个手柄的强度与测试</translation>
+    </message>
+    <message>
+        <source>Motion and touch</source>
+        <translation>体感与触摸</translation>
+    </message>
+    <message>
+        <source>UDP servers, touch from button</source>
+        <translation>UDP 服务器、按键触发触摸</translation>
+    </message>
+    <message>
+        <source>Retro controller types</source>
+        <translation>复古手柄类型</translation>
+    </message>
+    <message>
+        <source>NES, SNES, N64, Genesis and Poké Ball Plus. Listed after reopening Settings.</source>
+        <translation>NES、SNES、N64、Genesis 和 Poké Ball Plus。重新打开设置后列出。</translation>
+    </message>
+    <message>
+        <source>Pick a compatible language and region if a game starts in the wrong locale</source>
+        <translation>如果游戏以错误的区域设置启动，请选择兼容的语言和区域</translation>
+    </message>
+    <message>
+        <source>Custom RTC date</source>
+        <translation>自定义 RTC 日期</translation>
+    </message>
+    <message>
+        <source>Limit speed percent</source>
+        <translation>速度限制百分比</translation>
+    </message>
+    <message>
+        <source>Synchronize core speed</source>
+        <translation>同步核心速度</translation>
+    </message>
+    <message>
+        <source>Real applets need their firmware files</source>
+        <translation>真实小程序需要其固件文件</translation>
+    </message>
+    <message>
+        <source>No Mod Store mods yet</source>
+        <translation>还没有来自 Mod 商店的 Mod</translation>
+    </message>
+    <message>
+        <source>Mods you install from the Mod Store show here.</source>
+        <translation>你从 Mod 商店安装的 Mod 会显示在这里。</translation>
+    </message>
+    <message>
+        <source>Looks up a banner for every game, and an icon for games without one, on steamgriddb.com. Art you choose yourself is never replaced, and art already downloaded is kept when this is off.</source>
+        <translation>在 steamgriddb.com 上为每个游戏查找横幅，并为没有图标的游戏查找图标。你自己选择的封面不会被替换，关闭此选项时已下载的封面仍会保留。</translation>
+    </message>
+    <message>
+        <source>Optional</source>
+        <translation>可选</translation>
+    </message>
+    <message>
+        <source>Optional. Without a key, artwork comes through a shared proxy that needs none. With your own key, Lichii asks steamgriddb.com directly.</source>
+        <translation>可选。不填密钥时，封面图通过无需密钥的共享代理获取。填入自己的密钥后，Lichii 会直接请求 steamgriddb.com。</translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <source>%1, verified</source>
+        <translation>%1（已验证）</translation>
+    </message>
+    <message>
+        <source>Choose the SteamGridDB Game</source>
+        <translation>选择 SteamGridDB 游戏</translation>
+    </message>
+    <message>
+        <source>Pick the game %1 takes its banner from. Your choice stays until you go back to the automatic match.</source>
+        <translation>选择 %1 使用哪个游戏的横幅。你的选择会一直保留，直到你改回自动匹配。</translation>
+    </message>
+    <message>
+        <source>Use the automatic match</source>
+        <translation>使用自动匹配</translation>
+    </message>
+    <message>
+        <source>SteamGridDB is busy. Try again in a minute.</source>
+        <translation>SteamGridDB 繁忙，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB could not be reached.</source>
+        <translation>无法连接到 SteamGridDB。</translation>
+    </message>
+    <message>
+        <source>No games found. Try another name.</source>
+        <translation>未找到游戏。请尝试其他名称。</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n game(s) found</source>
+        <translation><numerusform>找到 %n 个游戏</numerusform></translation>
     </message>
 </context>
 <context>
@@ -35656,6 +36142,102 @@ Connect to a network and try again.</source>
         <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
         <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
     </message>
+    <message>
+        <source>Turn mods, cheats, updates and DLC on per game. Changes apply next launch.</source>
+        <translation>按游戏开启 Mod、金手指、更新和 DLC。更改在下次启动时生效。</translation>
+    </message>
+    <message>
+        <source>Rows use the global value until you change them.</source>
+        <translation>在你更改之前，各行使用全局值。</translation>
+    </message>
+    <message>
+        <source>Input profiles</source>
+        <translation>输入配置档</translation>
+    </message>
+    <message>
+        <source>Your own files</source>
+        <translation>你自己的文件</translation>
+    </message>
+    <message>
+        <source>Cheats included</source>
+        <translation>包含金手指</translation>
+    </message>
+    <message>
+        <source>From the Mod Store</source>
+        <translation>来自 Mod 商店</translation>
+    </message>
+    <message>
+        <source>Install more from the game&apos;s Library menu</source>
+        <translation>从游戏的库菜单安装更多</translation>
+    </message>
+    <message>
+        <source>Drop to 30 FPS when slow</source>
+        <translation>性能不足时降至 30 FPS</translation>
+    </message>
+    <message>
+        <source>Dynamic FPS</source>
+        <translation>动态 FPS</translation>
+    </message>
+    <message>
+        <source>AMD FSR 3.1 upscaling</source>
+        <translation>AMD FSR 3.1 超分辨率</translation>
+    </message>
+    <message>
+        <source>Auto flow scale</source>
+        <translation>自动流程缩放</translation>
+    </message>
+    <message>
+        <source>Only for this game</source>
+        <translation>仅限此游戏</translation>
+    </message>
+    <message>
+        <source>Intel GPUs only</source>
+        <translation>仅限 Intel GPU</translation>
+    </message>
+    <message>
+        <source>Global: %1×</source>
+        <translation>全局：%1×</translation>
+    </message>
+    <message>
+        <source>Banner</source>
+        <translation>横幅</translation>
+    </message>
+    <message>
+        <source>Select Banner</source>
+        <translation>选择横幅</translation>
+    </message>
+    <message>
+        <source>No banner</source>
+        <translation>无横幅</translation>
+    </message>
+    <message>
+        <source>Your image.</source>
+        <translation>你的图片。</translation>
+    </message>
+    <message>
+        <source>Downloaded automatically, for the SteamGridDB game you chose.</source>
+        <translation>为你选择的 SteamGridDB 游戏自动下载。</translation>
+    </message>
+    <message>
+        <source>Downloaded automatically.</source>
+        <translation>自动下载。</translation>
+    </message>
+    <message>
+        <source>Automatic artwork is off: turn it on in Settings, Library, Advanced.</source>
+        <translation>自动封面图已关闭：请在“设置 › 游戏库 › 高级”中开启。</translation>
+    </message>
+    <message>
+        <source>Looking for a banner…</source>
+        <translation>正在查找横幅…</translation>
+    </message>
+    <message>
+        <source>No banner found. Choose another match or an image of your own.</source>
+        <translation>未找到横幅。请选择其他匹配或使用自己的图片。</translation>
+    </message>
+    <message>
+        <source>Browse</source>
+        <translation>浏览</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -44686,6 +45268,18 @@ Restore defaults</source>
     <message>
         <source>Select game folder</source>
         <translation>选择游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Looks up a banner for every game, and an icon for games without one, on steamgriddb.com. Art you choose yourself is never replaced, and art already downloaded is kept when this is off.</source>
+        <translation>在 steamgriddb.com 上为每个游戏查找横幅，并为没有图标的游戏查找图标。你自己选择的封面不会被替换，关闭此选项时已下载的封面仍会保留。</translation>
+    </message>
+    <message>
+        <source>Optional</source>
+        <translation>可选</translation>
+    </message>
+    <message>
+        <source>Optional. Without a key, artwork comes through a shared proxy that needs none. With your own key, Lichii asks steamgriddb.com directly.</source>
+        <translation>可选。不填密钥时，封面图通过无需密钥的共享代理获取。填入自己的密钥后，Lichii 会直接请求 steamgriddb.com。</translation>
     </message>
 </context>
 <context>
@@ -68979,6 +69573,98 @@ Connect to a network and try again.</source>
         <source>Drag to resize the banner. Double-click to reset it.</source>
         <translation>拖动可调整横幅大小。双击可恢复默认。</translation>
     </message>
+    <message>
+        <source>FS access log</source>
+        <translation>文件系统访问日志</translation>
+    </message>
+    <message>
+        <source>For modders</source>
+        <translation>供 Mod 制作者使用</translation>
+    </message>
+    <message>
+        <source>Arguments</source>
+        <translation>启动参数</translation>
+    </message>
+    <message>
+        <source>Needs the Vulkan SDK; slows everything</source>
+        <translation>需要 Vulkan SDK；会拖慢一切</translation>
+    </message>
+    <message>
+        <source>Dump guest shaders</source>
+        <translation>转储客户机着色器</translation>
+    </message>
+    <message>
+        <source>Dump SPIR-V shaders</source>
+        <translation>转储 SPIR-V 着色器</translation>
+    </message>
+    <message>
+        <source>Dump Maxwell macros</source>
+        <translation>转储 Maxwell 宏</translation>
+    </message>
+    <message>
+        <source>Disable macro JIT</source>
+        <translation>禁用宏 JIT</translation>
+    </message>
+    <message>
+        <source>Disable macro HLE</source>
+        <translation>禁用宏 HLE</translation>
+    </message>
+    <message>
+        <source>Driver workarounds</source>
+        <translation>驱动兼容处理</translation>
+    </message>
+    <message>
+        <source>Change only when support asks</source>
+        <translation>仅在支持人员要求时更改</translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <source>%1, verified</source>
+        <translation>%1（已验证）</translation>
+    </message>
+    <message>
+        <source>Choose the SteamGridDB Game</source>
+        <translation>选择 SteamGridDB 游戏</translation>
+    </message>
+    <message>
+        <source>Pick the game %1 takes its banner from. Your choice stays until you go back to the automatic match.</source>
+        <translation>选择 %1 使用哪个游戏的横幅。你的选择会一直保留，直到你改回自动匹配。</translation>
+    </message>
+    <message>
+        <source>Use the automatic match</source>
+        <translation>使用自动匹配</translation>
+    </message>
+    <message>
+        <source>SteamGridDB is busy. Try again in a minute.</source>
+        <translation>SteamGridDB 繁忙，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB could not be reached.</source>
+        <translation>无法连接到 SteamGridDB。</translation>
+    </message>
+    <message>
+        <source>No games found. Try another name.</source>
+        <translation>未找到游戏。请尝试其他名称。</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n game(s) found</source>
+        <translation><numerusform>找到 %n 个游戏</numerusform></translation>
+    </message>
+    <message>
+        <source>OpenGL GLSL (Switch 1 only)</source>
+        <translation>OpenGL GLSL（仅 Switch 1）</translation>
+    </message>
+    <message>
+        <source>OpenGL GLASM (Switch 1 only, assembly shaders, NVIDIA only)</source>
+        <translation>OpenGL GLASM（仅 Switch 1，汇编着色器，仅 NVIDIA）</translation>
+    </message>
+    <message>
+        <source>OpenGL SPIR-V (Switch 1 only, experimental, AMD/Mesa only)</source>
+        <translation>OpenGL SPIR-V（仅 Switch 1，实验性，仅 AMD/Mesa）</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -78347,6 +79033,14 @@ or click to browse</source>
     <message>
         <source>Create a free key on the SteamGridDB API preferences page.</source>
         <translation>在 SteamGridDB API 偏好页面创建免费密钥。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB rejected the saved API key. Clear it to search without a key.</source>
+        <translation>SteamGridDB 拒绝了保存的 API 密钥。清除它即可无密钥搜索。</translation>
+    </message>
+    <message>
+        <source>Empty: search without a key</source>
+        <translation>留空：无密钥搜索</translation>
     </message>
 </context>
 <context>
@@ -93143,6 +93837,86 @@ Connect to a network and try again.</source>
         <source>Drag to resize the banner. Double-click to reset it.</source>
         <translation>拖动可调整横幅大小。双击可恢复默认。</translation>
     </message>
+    <message>
+        <source>FS access log</source>
+        <translation>文件系统访问日志</translation>
+    </message>
+    <message>
+        <source>For modders</source>
+        <translation>供 Mod 制作者使用</translation>
+    </message>
+    <message>
+        <source>Arguments</source>
+        <translation>启动参数</translation>
+    </message>
+    <message>
+        <source>Needs the Vulkan SDK; slows everything</source>
+        <translation>需要 Vulkan SDK；会拖慢一切</translation>
+    </message>
+    <message>
+        <source>Dump guest shaders</source>
+        <translation>转储客户机着色器</translation>
+    </message>
+    <message>
+        <source>Dump SPIR-V shaders</source>
+        <translation>转储 SPIR-V 着色器</translation>
+    </message>
+    <message>
+        <source>Dump Maxwell macros</source>
+        <translation>转储 Maxwell 宏</translation>
+    </message>
+    <message>
+        <source>Disable macro JIT</source>
+        <translation>禁用宏 JIT</translation>
+    </message>
+    <message>
+        <source>Disable macro HLE</source>
+        <translation>禁用宏 HLE</translation>
+    </message>
+    <message>
+        <source>Driver workarounds</source>
+        <translation>驱动兼容处理</translation>
+    </message>
+    <message>
+        <source>Change only when support asks</source>
+        <translation>仅在支持人员要求时更改</translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <source>%1, verified</source>
+        <translation>%1（已验证）</translation>
+    </message>
+    <message>
+        <source>Choose the SteamGridDB Game</source>
+        <translation>选择 SteamGridDB 游戏</translation>
+    </message>
+    <message>
+        <source>Pick the game %1 takes its banner from. Your choice stays until you go back to the automatic match.</source>
+        <translation>选择 %1 使用哪个游戏的横幅。你的选择会一直保留，直到你改回自动匹配。</translation>
+    </message>
+    <message>
+        <source>Use the automatic match</source>
+        <translation>使用自动匹配</translation>
+    </message>
+    <message>
+        <source>SteamGridDB is busy. Try again in a minute.</source>
+        <translation>SteamGridDB 繁忙，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB could not be reached.</source>
+        <translation>无法连接到 SteamGridDB。</translation>
+    </message>
+    <message>
+        <source>No games found. Try another name.</source>
+        <translation>未找到游戏。请尝试其他名称。</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n game(s) found</source>
+        <translation><numerusform>找到 %n 个游戏</numerusform></translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -105034,6 +105808,50 @@ Restore defaults</source>
         <source>Personal API key:</source>
         <translation>个人 API 密钥：</translation>
     </message>
+    <message>
+        <source>How Lichii behaves, and where your games are</source>
+        <translation>Lichii 的行为方式，以及你的游戏位置</translation>
+    </message>
+    <message>
+        <source>How Lichii runs game code. We recommend Auto.</source>
+        <translation>Lichii 如何运行游戏代码。建议使用自动。</translation>
+    </message>
+    <message>
+        <source>Auto, Accurate, Unsafe or Paranoid. Unsafe trades accuracy for speed.</source>
+        <translation>自动、精确、不安全或偏执。不安全模式用精度换速度。</translation>
+    </message>
+    <message>
+        <source>Off uses the game’s timing</source>
+        <translation>关闭则使用游戏自身的时序</translation>
+    </message>
+    <message>
+        <source>CPU backend</source>
+        <translation>CPU 后端</translation>
+    </message>
+    <message>
+        <source>Auto picks an available audio backend</source>
+        <translation>自动会选择可用的音频后端</translation>
+    </message>
+    <message>
+        <source>Mute when Lichii is in the background</source>
+        <translation>Lichii 在后台时静音</translation>
+    </message>
+    <message>
+        <source>Run the first-start setup again: keys, firmware, folders</source>
+        <translation>重新运行首次启动设置：密钥、固件、文件夹</translation>
+    </message>
+    <message>
+        <source>Choose image</source>
+        <translation>选择图片</translation>
+    </message>
+    <message>
+        <source>Change match</source>
+        <translation>更改匹配</translation>
+    </message>
+    <message>
+        <source>Use automatic</source>
+        <translation>使用自动</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -109529,6 +110347,468 @@ Restore defaults</source>
     <message>
         <source>Apply the changes and return to the library</source>
         <translation>应用更改并返回游戏库</translation>
+    </message>
+    <message>
+        <source>API settings</source>
+        <translation>API 设置</translation>
+    </message>
+    <message>
+        <source>Vulkan. OpenGL only for Switch 1 games on broken drivers.</source>
+        <translation>Vulkan。仅在驱动有问题的 Switch 1 游戏上使用 OpenGL。</translation>
+    </message>
+    <message>
+        <source>Auto follows the game</source>
+        <translation>自动跟随游戏</translation>
+    </message>
+    <message>
+        <source>Max FPS</source>
+        <translation>最高 FPS</translation>
+    </message>
+    <message>
+        <source>Display refresh rate</source>
+        <translation>显示刷新率</translation>
+    </message>
+    <message>
+        <source>The refresh rate games are told the screen runs at (Switch 2)</source>
+        <translation>告知游戏的屏幕刷新率（Switch 2）</translation>
+    </message>
+    <message>
+        <source>VSync</source>
+        <translation>垂直同步</translation>
+    </message>
+    <message>
+        <source>Upscaling</source>
+        <translation>超分辨率</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS quality</source>
+        <translation>NVIDIA DLSS 质量</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS model preset</source>
+        <translation>NVIDIA DLSS 模型预设</translation>
+    </message>
+    <message>
+        <source>HDR</source>
+        <translation>HDR</translation>
+    </message>
+    <message>
+        <source>Needs an HDR-capable display and Vulkan</source>
+        <translation>需要支持 HDR 的显示器和 Vulkan</translation>
+    </message>
+    <message>
+        <source>The first thing to try for missing effects</source>
+        <translation>缺失特效时首先尝试的选项</translation>
+    </message>
+    <message>
+        <source>Textures and memory</source>
+        <translation>纹理与内存</translation>
+    </message>
+    <message>
+        <source>Video</source>
+        <translation>视频</translation>
+    </message>
+    <message>
+        <source>Sync and pacing</source>
+        <translation>同步与帧节奏</translation>
+    </message>
+    <message>
+        <source>Changing these from their default may cause issues</source>
+        <translation>更改默认值可能导致问题</translation>
+    </message>
+    <message>
+        <source>Less stutter, brief missing objects</source>
+        <translation>减少卡顿，但对象会短暂缺失</translation>
+    </message>
+    <message>
+        <source>Vulkan extensions</source>
+        <translation>Vulkan 扩展</translation>
+    </message>
+    <message>
+        <source>Joy-Con colours</source>
+        <translation>Joy-Con 颜色</translation>
+    </message>
+    <message>
+        <source>Emulated devices</source>
+        <translation>模拟设备</translation>
+    </message>
+    <message>
+        <source>Restart the game after changing</source>
+        <translation>更改后需重启游戏</translation>
+    </message>
+    <message>
+        <source>Both hands</source>
+        <translation>双手</translation>
+    </message>
+    <message>
+        <source>Debug controller</source>
+        <translation>调试手柄</translation>
+    </message>
+    <message>
+        <source>Emulate analog with keyboard input</source>
+        <translation>用键盘输入模拟摇杆</translation>
+    </message>
+    <message>
+        <source>XInput 8 player support</source>
+        <translation>XInput 8 玩家支持</translation>
+    </message>
+    <message>
+        <source>Disables the web applet. Requires restarting Lichii.</source>
+        <translation>禁用 Web 小程序。需要重启 Lichii。</translation>
+    </message>
+    <message>
+        <source>Not needed for motion</source>
+        <translation>体感不需要</translation>
+    </message>
+    <message>
+        <source>UDP controllers</source>
+        <translation>UDP 手柄</translation>
+    </message>
+    <message>
+        <source>Direct Joy-Con driver</source>
+        <translation>直接 Joy-Con 驱动</translation>
+    </message>
+    <message>
+        <source>Direct Pro Controller driver</source>
+        <translation>直接 Pro 手柄驱动</translation>
+    </message>
+    <message>
+        <source>Experimental. Requires restarting Lichii.</source>
+        <translation>实验性。需要重启 Lichii。</translation>
+    </message>
+    <message>
+        <source>Random amiibo ID</source>
+        <translation>随机 amiibo ID</translation>
+    </message>
+    <message>
+        <source>Disable SDL WGI/XInput</source>
+        <translation>禁用 SDL WGI/XInput</translation>
+    </message>
+    <message>
+        <source>100% is full speed</source>
+        <translation>100% 为全速</translation>
+    </message>
+    <message>
+        <source>Switch 1 games. Switch 2 games always get 12 GB.</source>
+        <translation>Switch 1 游戏。Switch 2 游戏始终为 12 GB。</translation>
+    </message>
+    <message>
+        <source>Changes reach the running game after it restarts</source>
+        <translation>游戏重启后更改才会生效</translation>
+    </message>
+    <message>
+        <source>When a game starts</source>
+        <translation>游戏启动时</translation>
+    </message>
+    <message>
+        <source>Unavailable while a game runs</source>
+        <translation>游戏运行时不可用</translation>
+    </message>
+    <message>
+        <source>For the current user</source>
+        <translation>对当前用户</translation>
+    </message>
+    <message>
+        <source>Use my Nextendo name and picture</source>
+        <translation>使用我的 Nextendo 名称和头像</translation>
+    </message>
+    <message>
+        <source>Storage directories</source>
+        <translation>存储目录</translation>
+    </message>
+    <message>
+        <source>Patch manager</source>
+        <translation>补丁管理器</translation>
+    </message>
+    <message>
+        <source>Mod load root</source>
+        <translation>Mod 加载根目录</translation>
+    </message>
+    <message>
+        <source>Lichii&apos;s own version of each console applet, or the real one</source>
+        <translation>每个主机小程序使用 Lichii 自带版本，还是真实版本</translation>
+    </message>
+    <message>
+        <source>Overlay applet</source>
+        <translation>叠加小程序</translation>
+    </message>
+    <message>
+        <source>Docked runs at the higher resolution</source>
+        <translation>主机模式以更高分辨率运行</translation>
+    </message>
+    <message>
+        <source>This language isn&apos;t valid for this region</source>
+        <translation>此语言在该区域无效</translation>
+    </message>
+    <message>
+        <source>Ask for a profile</source>
+        <translation>询问配置档</translation>
+    </message>
+    <message>
+        <source>Pick who plays each time a game starts</source>
+        <translation>每次游戏启动时选择玩家</translation>
+    </message>
+    <message>
+        <source>Nextendo account
+Sign in to Nextendo
+Sign out
+Friends</source>
+        <translation>Nextendo 账号
+登录 Nextendo
+退出登录
+好友</translation>
+    </message>
+    <message>
+        <source>Rebuilds titles, icons and play data in the list</source>
+        <translation>重建列表中的标题、图标和游玩数据</translation>
+    </message>
+    <message>
+        <source>Over the game window, after a few seconds</source>
+        <translation>几秒后显示在游戏窗口上方</translation>
+    </message>
+    <message>
+        <source>Lichii scans these for games</source>
+        <translation>Lichii 会扫描这些位置寻找游戏</translation>
+    </message>
+    <message>
+        <source>External content</source>
+        <translation>外部内容</translation>
+    </message>
+    <message>
+        <source>Updates and DLC without installing them</source>
+        <translation>无需安装即可使用更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Game list</source>
+        <translation>游戏列表</translation>
+    </message>
+    <message>
+        <source>Download artwork automatically</source>
+        <translation>自动下载封面图</translation>
+    </message>
+    <message>
+        <source>Banners and missing icons from SteamGridDB</source>
+        <translation>从 SteamGridDB 获取横幅和缺失的图标</translation>
+    </message>
+    <message>
+        <source>Optional: not needed for artwork</source>
+        <translation>可选：获取封面图不需要</translation>
+    </message>
+    <message>
+        <source>Used when you host or join a public room</source>
+        <translation>在创建或加入公开房间时使用</translation>
+    </message>
+    <message>
+        <source>GPU logging level</source>
+        <translation>GPU 日志级别</translation>
+    </message>
+    <message>
+        <source>Resets when Lichii closes</source>
+        <translation>Lichii 关闭时重置</translation>
+    </message>
+    <message>
+        <source>FS access log</source>
+        <translation>文件系统访问日志</translation>
+    </message>
+    <message>
+        <source>For modders</source>
+        <translation>供 Mod 制作者使用</translation>
+    </message>
+    <message>
+        <source>Arguments</source>
+        <translation>启动参数</translation>
+    </message>
+    <message>
+        <source>Needs the Vulkan SDK; slows everything</source>
+        <translation>需要 Vulkan SDK；会拖慢一切</translation>
+    </message>
+    <message>
+        <source>Dump guest shaders</source>
+        <translation>转储客户机着色器</translation>
+    </message>
+    <message>
+        <source>Dump SPIR-V shaders</source>
+        <translation>转储 SPIR-V 着色器</translation>
+    </message>
+    <message>
+        <source>Dump Maxwell macros</source>
+        <translation>转储 Maxwell 宏</translation>
+    </message>
+    <message>
+        <source>Disable macro JIT</source>
+        <translation>禁用宏 JIT</translation>
+    </message>
+    <message>
+        <source>Disable macro HLE</source>
+        <translation>禁用宏 HLE</translation>
+    </message>
+    <message>
+        <source>Driver workarounds</source>
+        <translation>驱动兼容处理</translation>
+    </message>
+    <message>
+        <source>Change only when support asks</source>
+        <translation>仅在支持人员要求时更改</translation>
+    </message>
+    <message>
+        <source>Also scan game folders for updates and DLC</source>
+        <translation>同时扫描游戏文件夹以查找更新和 DLC</translation>
+    </message>
+    <message>
+        <source>For updates and DLC kept next to the games</source>
+        <translation>用于放在游戏旁边的更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Dark or Light</source>
+        <translation>深色或浅色</translation>
+    </message>
+    <message>
+        <source>Can only change while you are not hosting a public room</source>
+        <translation>仅在未创建公开房间时才能更改</translation>
+    </message>
+    <message>
+        <source>API base URL</source>
+        <translation>API 基础地址</translation>
+    </message>
+    <message>
+        <source>Where the Mod Store downloads mods from</source>
+        <translation>Mod 商店下载 Mod 的位置</translation>
+    </message>
+    <message>
+        <source>Pipeline wait per frame</source>
+        <translation>每帧管线等待</translation>
+    </message>
+    <message>
+        <source>Bounded unbuilt-shader mode only</source>
+        <translation>仅用于有界未构建着色器模式</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle texture size</source>
+        <translation>GPU 反 swizzle 纹理大小</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle stream size</source>
+        <translation>GPU 反 swizzle 流大小</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle chunk size</source>
+        <translation>GPU 反 swizzle 块大小</translation>
+    </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
+    </message>
+    <message>
+        <source>Host MMU emulation</source>
+        <translation>主机 MMU 模拟</translation>
+    </message>
+    <message>
+        <source>CPU fastmem, used with Unsafe CPU accuracy</source>
+        <translation>CPU 快速内存，配合“不安全”CPU 精度使用</translation>
+    </message>
+    <message>
+        <source>Dump root</source>
+        <translation>转储根目录</translation>
+    </message>
+    <message>
+        <source>Dump decompressed NSOs</source>
+        <translation>转储解压后的 NSO</translation>
+    </message>
+    <message>
+        <source>Graphics preset</source>
+        <translation>图形预设</translation>
+    </message>
+    <message>
+        <source>Vibration options</source>
+        <translation>振动选项</translation>
+    </message>
+    <message>
+        <source>Per-controller strength and tests</source>
+        <translation>每个手柄的强度与测试</translation>
+    </message>
+    <message>
+        <source>Motion and touch</source>
+        <translation>体感与触摸</translation>
+    </message>
+    <message>
+        <source>UDP servers, touch from button</source>
+        <translation>UDP 服务器、按键触发触摸</translation>
+    </message>
+    <message>
+        <source>Retro controller types</source>
+        <translation>复古手柄类型</translation>
+    </message>
+    <message>
+        <source>NES, SNES, N64, Genesis and Poké Ball Plus. Listed after reopening Settings.</source>
+        <translation>NES、SNES、N64、Genesis 和 Poké Ball Plus。重新打开设置后列出。</translation>
+    </message>
+    <message>
+        <source>Pick a compatible language and region if a game starts in the wrong locale</source>
+        <translation>如果游戏以错误的区域设置启动，请选择兼容的语言和区域</translation>
+    </message>
+    <message>
+        <source>Custom RTC date</source>
+        <translation>自定义 RTC 日期</translation>
+    </message>
+    <message>
+        <source>Limit speed percent</source>
+        <translation>速度限制百分比</translation>
+    </message>
+    <message>
+        <source>Synchronize core speed</source>
+        <translation>同步核心速度</translation>
+    </message>
+    <message>
+        <source>Real applets need their firmware files</source>
+        <translation>真实小程序需要其固件文件</translation>
+    </message>
+    <message>
+        <source>No Mod Store mods yet</source>
+        <translation>还没有来自 Mod 商店的 Mod</translation>
+    </message>
+    <message>
+        <source>Mods you install from the Mod Store show here.</source>
+        <translation>你从 Mod 商店安装的 Mod 会显示在这里。</translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <source>%1, verified</source>
+        <translation>%1（已验证）</translation>
+    </message>
+    <message>
+        <source>Choose the SteamGridDB Game</source>
+        <translation>选择 SteamGridDB 游戏</translation>
+    </message>
+    <message>
+        <source>Pick the game %1 takes its banner from. Your choice stays until you go back to the automatic match.</source>
+        <translation>选择 %1 使用哪个游戏的横幅。你的选择会一直保留，直到你改回自动匹配。</translation>
+    </message>
+    <message>
+        <source>Use the automatic match</source>
+        <translation>使用自动匹配</translation>
+    </message>
+    <message>
+        <source>SteamGridDB is busy. Try again in a minute.</source>
+        <translation>SteamGridDB 繁忙，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB could not be reached.</source>
+        <translation>无法连接到 SteamGridDB。</translation>
+    </message>
+    <message>
+        <source>No games found. Try another name.</source>
+        <translation>未找到游戏。请尝试其他名称。</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n game(s) found</source>
+        <translation><numerusform>找到 %n 个游戏</numerusform></translation>
     </message>
 </context>
 <context>
@@ -121729,6 +123009,18 @@ You can change this in Configure, Graphics, Advanced.</source>
     <message>
         <source>Auto (%1)</source>
         <translation>自动 (%1)</translation>
+    </message>
+    <message>
+        <source>OpenGL GLSL (Switch 1 only)</source>
+        <translation>OpenGL GLSL（仅 Switch 1）</translation>
+    </message>
+    <message>
+        <source>OpenGL GLASM (Switch 1 only, assembly shaders, NVIDIA only)</source>
+        <translation>OpenGL GLASM（仅 Switch 1，汇编着色器，仅 NVIDIA）</translation>
+    </message>
+    <message>
+        <source>OpenGL SPIR-V (Switch 1 only, experimental, AMD/Mesa only)</source>
+        <translation>OpenGL SPIR-V（仅 Switch 1，实验性，仅 AMD/Mesa）</translation>
     </message>
 </context>
 <context>
@@ -232451,6 +233743,512 @@ NUP 未被更改。</translation>
         <source>Apply the changes and return to the library</source>
         <translation>应用更改并返回游戏库</translation>
     </message>
+    <message>
+        <source>How Lichii behaves, and where your games are</source>
+        <translation>Lichii 的行为方式，以及你的游戏位置</translation>
+    </message>
+    <message>
+        <source>How Lichii runs game code. We recommend Auto.</source>
+        <translation>Lichii 如何运行游戏代码。建议使用自动。</translation>
+    </message>
+    <message>
+        <source>Auto, Accurate, Unsafe or Paranoid. Unsafe trades accuracy for speed.</source>
+        <translation>自动、精确、不安全或偏执。不安全模式用精度换速度。</translation>
+    </message>
+    <message>
+        <source>Off uses the game’s timing</source>
+        <translation>关闭则使用游戏自身的时序</translation>
+    </message>
+    <message>
+        <source>CPU backend</source>
+        <translation>CPU 后端</translation>
+    </message>
+    <message>
+        <source>Auto picks an available audio backend</source>
+        <translation>自动会选择可用的音频后端</translation>
+    </message>
+    <message>
+        <source>Mute when Lichii is in the background</source>
+        <translation>Lichii 在后台时静音</translation>
+    </message>
+    <message>
+        <source>API settings</source>
+        <translation>API 设置</translation>
+    </message>
+    <message>
+        <source>Vulkan. OpenGL only for Switch 1 games on broken drivers.</source>
+        <translation>Vulkan。仅在驱动有问题的 Switch 1 游戏上使用 OpenGL。</translation>
+    </message>
+    <message>
+        <source>Auto follows the game</source>
+        <translation>自动跟随游戏</translation>
+    </message>
+    <message>
+        <source>Max FPS</source>
+        <translation>最高 FPS</translation>
+    </message>
+    <message>
+        <source>Display refresh rate</source>
+        <translation>显示刷新率</translation>
+    </message>
+    <message>
+        <source>The refresh rate games are told the screen runs at (Switch 2)</source>
+        <translation>告知游戏的屏幕刷新率（Switch 2）</translation>
+    </message>
+    <message>
+        <source>VSync</source>
+        <translation>垂直同步</translation>
+    </message>
+    <message>
+        <source>Upscaling</source>
+        <translation>超分辨率</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS quality</source>
+        <translation>NVIDIA DLSS 质量</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS model preset</source>
+        <translation>NVIDIA DLSS 模型预设</translation>
+    </message>
+    <message>
+        <source>HDR</source>
+        <translation>HDR</translation>
+    </message>
+    <message>
+        <source>Needs an HDR-capable display and Vulkan</source>
+        <translation>需要支持 HDR 的显示器和 Vulkan</translation>
+    </message>
+    <message>
+        <source>The first thing to try for missing effects</source>
+        <translation>缺失特效时首先尝试的选项</translation>
+    </message>
+    <message>
+        <source>Textures and memory</source>
+        <translation>纹理与内存</translation>
+    </message>
+    <message>
+        <source>Video</source>
+        <translation>视频</translation>
+    </message>
+    <message>
+        <source>Sync and pacing</source>
+        <translation>同步与帧节奏</translation>
+    </message>
+    <message>
+        <source>Changing these from their default may cause issues</source>
+        <translation>更改默认值可能导致问题</translation>
+    </message>
+    <message>
+        <source>Less stutter, brief missing objects</source>
+        <translation>减少卡顿，但对象会短暂缺失</translation>
+    </message>
+    <message>
+        <source>Vulkan extensions</source>
+        <translation>Vulkan 扩展</translation>
+    </message>
+    <message>
+        <source>Joy-Con colours</source>
+        <translation>Joy-Con 颜色</translation>
+    </message>
+    <message>
+        <source>Emulated devices</source>
+        <translation>模拟设备</translation>
+    </message>
+    <message>
+        <source>Restart the game after changing</source>
+        <translation>更改后需重启游戏</translation>
+    </message>
+    <message>
+        <source>Both hands</source>
+        <translation>双手</translation>
+    </message>
+    <message>
+        <source>Debug controller</source>
+        <translation>调试手柄</translation>
+    </message>
+    <message>
+        <source>Emulate analog with keyboard input</source>
+        <translation>用键盘输入模拟摇杆</translation>
+    </message>
+    <message>
+        <source>XInput 8 player support</source>
+        <translation>XInput 8 玩家支持</translation>
+    </message>
+    <message>
+        <source>Disables the web applet. Requires restarting Lichii.</source>
+        <translation>禁用 Web 小程序。需要重启 Lichii。</translation>
+    </message>
+    <message>
+        <source>Not needed for motion</source>
+        <translation>体感不需要</translation>
+    </message>
+    <message>
+        <source>UDP controllers</source>
+        <translation>UDP 手柄</translation>
+    </message>
+    <message>
+        <source>Direct Joy-Con driver</source>
+        <translation>直接 Joy-Con 驱动</translation>
+    </message>
+    <message>
+        <source>Direct Pro Controller driver</source>
+        <translation>直接 Pro 手柄驱动</translation>
+    </message>
+    <message>
+        <source>Experimental. Requires restarting Lichii.</source>
+        <translation>实验性。需要重启 Lichii。</translation>
+    </message>
+    <message>
+        <source>Random amiibo ID</source>
+        <translation>随机 amiibo ID</translation>
+    </message>
+    <message>
+        <source>Disable SDL WGI/XInput</source>
+        <translation>禁用 SDL WGI/XInput</translation>
+    </message>
+    <message>
+        <source>100% is full speed</source>
+        <translation>100% 为全速</translation>
+    </message>
+    <message>
+        <source>Switch 1 games. Switch 2 games always get 12 GB.</source>
+        <translation>Switch 1 游戏。Switch 2 游戏始终为 12 GB。</translation>
+    </message>
+    <message>
+        <source>Changes reach the running game after it restarts</source>
+        <translation>游戏重启后更改才会生效</translation>
+    </message>
+    <message>
+        <source>When a game starts</source>
+        <translation>游戏启动时</translation>
+    </message>
+    <message>
+        <source>Unavailable while a game runs</source>
+        <translation>游戏运行时不可用</translation>
+    </message>
+    <message>
+        <source>For the current user</source>
+        <translation>对当前用户</translation>
+    </message>
+    <message>
+        <source>Use my Nextendo name and picture</source>
+        <translation>使用我的 Nextendo 名称和头像</translation>
+    </message>
+    <message>
+        <source>Storage directories</source>
+        <translation>存储目录</translation>
+    </message>
+    <message>
+        <source>Patch manager</source>
+        <translation>补丁管理器</translation>
+    </message>
+    <message>
+        <source>Mod load root</source>
+        <translation>Mod 加载根目录</translation>
+    </message>
+    <message>
+        <source>Lichii&apos;s own version of each console applet, or the real one</source>
+        <translation>每个主机小程序使用 Lichii 自带版本，还是真实版本</translation>
+    </message>
+    <message>
+        <source>Overlay applet</source>
+        <translation>叠加小程序</translation>
+    </message>
+    <message>
+        <source>Docked runs at the higher resolution</source>
+        <translation>主机模式以更高分辨率运行</translation>
+    </message>
+    <message>
+        <source>This language isn&apos;t valid for this region</source>
+        <translation>此语言在该区域无效</translation>
+    </message>
+    <message>
+        <source>Ask for a profile</source>
+        <translation>询问配置档</translation>
+    </message>
+    <message>
+        <source>Pick who plays each time a game starts</source>
+        <translation>每次游戏启动时选择玩家</translation>
+    </message>
+    <message>
+        <source>Nextendo account
+Sign in to Nextendo
+Sign out
+Friends</source>
+        <translation>Nextendo 账号
+登录 Nextendo
+退出登录
+好友</translation>
+    </message>
+    <message>
+        <source>Rebuilds titles, icons and play data in the list</source>
+        <translation>重建列表中的标题、图标和游玩数据</translation>
+    </message>
+    <message>
+        <source>Over the game window, after a few seconds</source>
+        <translation>几秒后显示在游戏窗口上方</translation>
+    </message>
+    <message>
+        <source>Lichii scans these for games</source>
+        <translation>Lichii 会扫描这些位置寻找游戏</translation>
+    </message>
+    <message>
+        <source>External content</source>
+        <translation>外部内容</translation>
+    </message>
+    <message>
+        <source>Updates and DLC without installing them</source>
+        <translation>无需安装即可使用更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Game list</source>
+        <translation>游戏列表</translation>
+    </message>
+    <message>
+        <source>Download artwork automatically</source>
+        <translation>自动下载封面图</translation>
+    </message>
+    <message>
+        <source>Banners and missing icons from SteamGridDB</source>
+        <translation>从 SteamGridDB 获取横幅和缺失的图标</translation>
+    </message>
+    <message>
+        <source>Optional: not needed for artwork</source>
+        <translation>可选：获取封面图不需要</translation>
+    </message>
+    <message>
+        <source>Used when you host or join a public room</source>
+        <translation>在创建或加入公开房间时使用</translation>
+    </message>
+    <message>
+        <source>GPU logging level</source>
+        <translation>GPU 日志级别</translation>
+    </message>
+    <message>
+        <source>Resets when Lichii closes</source>
+        <translation>Lichii 关闭时重置</translation>
+    </message>
+    <message>
+        <source>FS access log</source>
+        <translation>文件系统访问日志</translation>
+    </message>
+    <message>
+        <source>For modders</source>
+        <translation>供 Mod 制作者使用</translation>
+    </message>
+    <message>
+        <source>Arguments</source>
+        <translation>启动参数</translation>
+    </message>
+    <message>
+        <source>Needs the Vulkan SDK; slows everything</source>
+        <translation>需要 Vulkan SDK；会拖慢一切</translation>
+    </message>
+    <message>
+        <source>Dump guest shaders</source>
+        <translation>转储客户机着色器</translation>
+    </message>
+    <message>
+        <source>Dump SPIR-V shaders</source>
+        <translation>转储 SPIR-V 着色器</translation>
+    </message>
+    <message>
+        <source>Dump Maxwell macros</source>
+        <translation>转储 Maxwell 宏</translation>
+    </message>
+    <message>
+        <source>Disable macro JIT</source>
+        <translation>禁用宏 JIT</translation>
+    </message>
+    <message>
+        <source>Disable macro HLE</source>
+        <translation>禁用宏 HLE</translation>
+    </message>
+    <message>
+        <source>Driver workarounds</source>
+        <translation>驱动兼容处理</translation>
+    </message>
+    <message>
+        <source>Change only when support asks</source>
+        <translation>仅在支持人员要求时更改</translation>
+    </message>
+    <message>
+        <source>Also scan game folders for updates and DLC</source>
+        <translation>同时扫描游戏文件夹以查找更新和 DLC</translation>
+    </message>
+    <message>
+        <source>For updates and DLC kept next to the games</source>
+        <translation>用于放在游戏旁边的更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Run the first-start setup again: keys, firmware, folders</source>
+        <translation>重新运行首次启动设置：密钥、固件、文件夹</translation>
+    </message>
+    <message>
+        <source>Dark or Light</source>
+        <translation>深色或浅色</translation>
+    </message>
+    <message>
+        <source>Can only change while you are not hosting a public room</source>
+        <translation>仅在未创建公开房间时才能更改</translation>
+    </message>
+    <message>
+        <source>API base URL</source>
+        <translation>API 基础地址</translation>
+    </message>
+    <message>
+        <source>Where the Mod Store downloads mods from</source>
+        <translation>Mod 商店下载 Mod 的位置</translation>
+    </message>
+    <message>
+        <source>Pipeline wait per frame</source>
+        <translation>每帧管线等待</translation>
+    </message>
+    <message>
+        <source>Bounded unbuilt-shader mode only</source>
+        <translation>仅用于有界未构建着色器模式</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle texture size</source>
+        <translation>GPU 反 swizzle 纹理大小</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle stream size</source>
+        <translation>GPU 反 swizzle 流大小</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle chunk size</source>
+        <translation>GPU 反 swizzle 块大小</translation>
+    </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
+    </message>
+    <message>
+        <source>Host MMU emulation</source>
+        <translation>主机 MMU 模拟</translation>
+    </message>
+    <message>
+        <source>CPU fastmem, used with Unsafe CPU accuracy</source>
+        <translation>CPU 快速内存，配合“不安全”CPU 精度使用</translation>
+    </message>
+    <message>
+        <source>Dump root</source>
+        <translation>转储根目录</translation>
+    </message>
+    <message>
+        <source>Dump decompressed NSOs</source>
+        <translation>转储解压后的 NSO</translation>
+    </message>
+    <message>
+        <source>Graphics preset</source>
+        <translation>图形预设</translation>
+    </message>
+    <message>
+        <source>Vibration options</source>
+        <translation>振动选项</translation>
+    </message>
+    <message>
+        <source>Per-controller strength and tests</source>
+        <translation>每个手柄的强度与测试</translation>
+    </message>
+    <message>
+        <source>Motion and touch</source>
+        <translation>体感与触摸</translation>
+    </message>
+    <message>
+        <source>UDP servers, touch from button</source>
+        <translation>UDP 服务器、按键触发触摸</translation>
+    </message>
+    <message>
+        <source>Retro controller types</source>
+        <translation>复古手柄类型</translation>
+    </message>
+    <message>
+        <source>NES, SNES, N64, Genesis and Poké Ball Plus. Listed after reopening Settings.</source>
+        <translation>NES、SNES、N64、Genesis 和 Poké Ball Plus。重新打开设置后列出。</translation>
+    </message>
+    <message>
+        <source>Pick a compatible language and region if a game starts in the wrong locale</source>
+        <translation>如果游戏以错误的区域设置启动，请选择兼容的语言和区域</translation>
+    </message>
+    <message>
+        <source>Custom RTC date</source>
+        <translation>自定义 RTC 日期</translation>
+    </message>
+    <message>
+        <source>Limit speed percent</source>
+        <translation>速度限制百分比</translation>
+    </message>
+    <message>
+        <source>Synchronize core speed</source>
+        <translation>同步核心速度</translation>
+    </message>
+    <message>
+        <source>Real applets need their firmware files</source>
+        <translation>真实小程序需要其固件文件</translation>
+    </message>
+    <message>
+        <source>Choose image</source>
+        <translation>选择图片</translation>
+    </message>
+    <message>
+        <source>Change match</source>
+        <translation>更改匹配</translation>
+    </message>
+    <message>
+        <source>Use automatic</source>
+        <translation>使用自动</translation>
+    </message>
+    <message>
+        <source>No Mod Store mods yet</source>
+        <translation>还没有来自 Mod 商店的 Mod</translation>
+    </message>
+    <message>
+        <source>Mods you install from the Mod Store show here.</source>
+        <translation>你从 Mod 商店安装的 Mod 会显示在这里。</translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <source>%1, verified</source>
+        <translation>%1（已验证）</translation>
+    </message>
+    <message>
+        <source>Choose the SteamGridDB Game</source>
+        <translation>选择 SteamGridDB 游戏</translation>
+    </message>
+    <message>
+        <source>Pick the game %1 takes its banner from. Your choice stays until you go back to the automatic match.</source>
+        <translation>选择 %1 使用哪个游戏的横幅。你的选择会一直保留，直到你改回自动匹配。</translation>
+    </message>
+    <message>
+        <source>Use the automatic match</source>
+        <translation>使用自动匹配</translation>
+    </message>
+    <message>
+        <source>SteamGridDB is busy. Try again in a minute.</source>
+        <translation>SteamGridDB 繁忙，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB could not be reached.</source>
+        <translation>无法连接到 SteamGridDB。</translation>
+    </message>
+    <message>
+        <source>No games found. Try another name.</source>
+        <translation>未找到游戏。请尝试其他名称。</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n game(s) found</source>
+        <translation><numerusform>找到 %n 个游戏</numerusform></translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -248439,6 +250237,294 @@ Connect to a network and try again.</source>
     <message>
         <source>Lichii couldn&apos;t remove a saved key. Remove “Lichii/iiDB API Key” in Windows Credential Manager. Any key entered here is session-only.</source>
         <translation>Lichii 无法删除已保存的密钥。请在 Windows 凭据管理器中删除「Lichii/iiDB API Key」。此处输入的密钥仅在本次会话有效。</translation>
+    </message>
+    <message>
+        <source>Turn mods, cheats, updates and DLC on per game. Changes apply next launch.</source>
+        <translation>按游戏开启 Mod、金手指、更新和 DLC。更改在下次启动时生效。</translation>
+    </message>
+    <message>
+        <source>Rows use the global value until you change them.</source>
+        <translation>在你更改之前，各行使用全局值。</translation>
+    </message>
+    <message>
+        <source>Input profiles</source>
+        <translation>输入配置档</translation>
+    </message>
+    <message>
+        <source>Your own files</source>
+        <translation>你自己的文件</translation>
+    </message>
+    <message>
+        <source>Cheats included</source>
+        <translation>包含金手指</translation>
+    </message>
+    <message>
+        <source>From the Mod Store</source>
+        <translation>来自 Mod 商店</translation>
+    </message>
+    <message>
+        <source>Install more from the game&apos;s Library menu</source>
+        <translation>从游戏的库菜单安装更多</translation>
+    </message>
+    <message>
+        <source>Drop to 30 FPS when slow</source>
+        <translation>性能不足时降至 30 FPS</translation>
+    </message>
+    <message>
+        <source>Dynamic FPS</source>
+        <translation>动态 FPS</translation>
+    </message>
+    <message>
+        <source>AMD FSR 3.1 upscaling</source>
+        <translation>AMD FSR 3.1 超分辨率</translation>
+    </message>
+    <message>
+        <source>Auto flow scale</source>
+        <translation>自动流程缩放</translation>
+    </message>
+    <message>
+        <source>Only for this game</source>
+        <translation>仅限此游戏</translation>
+    </message>
+    <message>
+        <source>Intel GPUs only</source>
+        <translation>仅限 Intel GPU</translation>
+    </message>
+    <message>
+        <source>Global: %1×</source>
+        <translation>全局：%1×</translation>
+    </message>
+    <message>
+        <source>Banner</source>
+        <translation>横幅</translation>
+    </message>
+    <message>
+        <source>Select Banner</source>
+        <translation>选择横幅</translation>
+    </message>
+    <message>
+        <source>No banner</source>
+        <translation>无横幅</translation>
+    </message>
+    <message>
+        <source>Your image.</source>
+        <translation>你的图片。</translation>
+    </message>
+    <message>
+        <source>Downloaded automatically, for the SteamGridDB game you chose.</source>
+        <translation>为你选择的 SteamGridDB 游戏自动下载。</translation>
+    </message>
+    <message>
+        <source>Downloaded automatically.</source>
+        <translation>自动下载。</translation>
+    </message>
+    <message>
+        <source>Automatic artwork is off: turn it on in Settings, Library, Advanced.</source>
+        <translation>自动封面图已关闭：请在“设置 › 游戏库 › 高级”中开启。</translation>
+    </message>
+    <message>
+        <source>Looking for a banner…</source>
+        <translation>正在查找横幅…</translation>
+    </message>
+    <message>
+        <source>No banner found. Choose another match or an image of your own.</source>
+        <translation>未找到横幅。请选择其他匹配或使用自己的图片。</translation>
+    </message>
+    <message>
+        <source>Browse</source>
+        <translation>浏览</translation>
+    </message>
+</context>
+<context>
+    <name>SteamGridDBMatchDialog</name>
+    <message>
+        <source>FS access log</source>
+        <translation>文件系统访问日志</translation>
+    </message>
+    <message>
+        <source>For modders</source>
+        <translation>供 Mod 制作者使用</translation>
+    </message>
+    <message>
+        <source>Arguments</source>
+        <translation>启动参数</translation>
+    </message>
+    <message>
+        <source>Needs the Vulkan SDK; slows everything</source>
+        <translation>需要 Vulkan SDK；会拖慢一切</translation>
+    </message>
+    <message>
+        <source>Dump guest shaders</source>
+        <translation>转储客户机着色器</translation>
+    </message>
+    <message>
+        <source>Dump SPIR-V shaders</source>
+        <translation>转储 SPIR-V 着色器</translation>
+    </message>
+    <message>
+        <source>Dump Maxwell macros</source>
+        <translation>转储 Maxwell 宏</translation>
+    </message>
+    <message>
+        <source>Disable macro JIT</source>
+        <translation>禁用宏 JIT</translation>
+    </message>
+    <message>
+        <source>Disable macro HLE</source>
+        <translation>禁用宏 HLE</translation>
+    </message>
+    <message>
+        <source>Driver workarounds</source>
+        <translation>驱动兼容处理</translation>
+    </message>
+    <message>
+        <source>Change only when support asks</source>
+        <translation>仅在支持人员要求时更改</translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <source>%1, verified</source>
+        <translation>%1（已验证）</translation>
+    </message>
+    <message>
+        <source>Choose the SteamGridDB Game</source>
+        <translation>选择 SteamGridDB 游戏</translation>
+    </message>
+    <message>
+        <source>Pick the game %1 takes its banner from. Your choice stays until you go back to the automatic match.</source>
+        <translation>选择 %1 使用哪个游戏的横幅。你的选择会一直保留，直到你改回自动匹配。</translation>
+    </message>
+    <message>
+        <source>Use the automatic match</source>
+        <translation>使用自动匹配</translation>
+    </message>
+    <message>
+        <source>SteamGridDB is busy. Try again in a minute.</source>
+        <translation>SteamGridDB 繁忙，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB could not be reached.</source>
+        <translation>无法连接到 SteamGridDB。</translation>
+    </message>
+    <message>
+        <source>No games found. Try another name.</source>
+        <translation>未找到游戏。请尝试其他名称。</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n game(s) found</source>
+        <translation><numerusform>找到 %n 个游戏</numerusform></translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SteamGridDBMatchDialog</name>
+    <message>
+        <source>FS access log</source>
+        <translation>文件系统访问日志</translation>
+    </message>
+    <message>
+        <source>For modders</source>
+        <translation>供 Mod 制作者使用</translation>
+    </message>
+    <message>
+        <source>Arguments</source>
+        <translation>启动参数</translation>
+    </message>
+    <message>
+        <source>Needs the Vulkan SDK; slows everything</source>
+        <translation>需要 Vulkan SDK；会拖慢一切</translation>
+    </message>
+    <message>
+        <source>Dump guest shaders</source>
+        <translation>转储客户机着色器</translation>
+    </message>
+    <message>
+        <source>Dump SPIR-V shaders</source>
+        <translation>转储 SPIR-V 着色器</translation>
+    </message>
+    <message>
+        <source>Dump Maxwell macros</source>
+        <translation>转储 Maxwell 宏</translation>
+    </message>
+    <message>
+        <source>Disable macro JIT</source>
+        <translation>禁用宏 JIT</translation>
+    </message>
+    <message>
+        <source>Disable macro HLE</source>
+        <translation>禁用宏 HLE</translation>
+    </message>
+    <message>
+        <source>Driver workarounds</source>
+        <translation>驱动兼容处理</translation>
+    </message>
+    <message>
+        <source>Change only when support asks</source>
+        <translation>仅在支持人员要求时更改</translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <source>%1, verified</source>
+        <translation>%1（已验证）</translation>
+    </message>
+    <message>
+        <source>Choose the SteamGridDB Game</source>
+        <translation>选择 SteamGridDB 游戏</translation>
+    </message>
+    <message>
+        <source>Pick the game %1 takes its banner from. Your choice stays until you go back to the automatic match.</source>
+        <translation>选择 %1 使用哪个游戏的横幅。你的选择会一直保留，直到你改回自动匹配。</translation>
+    </message>
+    <message>
+        <source>Use the automatic match</source>
+        <translation>使用自动匹配</translation>
+    </message>
+    <message>
+        <source>SteamGridDB is busy. Try again in a minute.</source>
+        <translation>SteamGridDB 繁忙，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB could not be reached.</source>
+        <translation>无法连接到 SteamGridDB。</translation>
+    </message>
+    <message>
+        <source>No games found. Try another name.</source>
+        <translation>未找到游戏。请尝试其他名称。</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n game(s) found</source>
+        <translation><numerusform>找到 %n 个游戏</numerusform></translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ConfigureUi</name>
+    <message>
+        <source>Looks up a banner for every game, and an icon for games without one, on steamgriddb.com. Art you choose yourself is never replaced, and art already downloaded is kept when this is off.</source>
+        <translation>在 steamgriddb.com 上为每个游戏查找横幅，并为没有图标的游戏查找图标。你自己选择的封面不会被替换，关闭此选项时已下载的封面仍会保留。</translation>
+    </message>
+    <message>
+        <source>Optional</source>
+        <translation>可选</translation>
+    </message>
+    <message>
+        <source>Optional. Without a key, artwork comes through a shared proxy that needs none. With your own key, Lichii asks steamgriddb.com directly.</source>
+        <translation>可选。不填密钥时，封面图通过无需密钥的共享代理获取。填入自己的密钥后，Lichii 会直接请求 steamgriddb.com。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::IconSearch</name>
+    <message>
+        <source>SteamGridDB rejected the saved API key. Clear it to search without a key.</source>
+        <translation>SteamGridDB 拒绝了保存的 API 密钥。清除它即可无密钥搜索。</translation>
+    </message>
+    <message>
+        <source>Empty: search without a key</source>
+        <translation>留空：无密钥搜索</translation>
     </message>
 </context>
 </TS>
