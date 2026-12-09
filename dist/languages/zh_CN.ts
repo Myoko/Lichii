@@ -3218,6 +3218,12 @@ Windows and Linux only. Takes effect when a game starts.</source>
         <source>OpenGL SPIR-V (Switch 1 only, experimental, AMD/Mesa only)</source>
         <translation>OpenGL SPIR-V（仅 Switch 1，实验性，仅 AMD/Mesa）</translation>
     </message>
+    <message>
+        <source>The GPU render thread records Vulkan commands off the GPU back thread, so the two run side by side on Switch 2 games.
+Takes effect after restarting the game.</source>
+        <translation>GPU 渲染线程在 GPU 后端线程之外录制 Vulkan 命令，因此在 Switch 2 游戏上两者并行运行。
+重启游戏后生效。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -19878,6 +19884,32 @@ Install them anyway?</source>
     <message>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
+    </message>
+    <message>
+        <source>Splits Vulkan recording onto a separate core</source>
+        <translation>将 Vulkan 录制拆分到独立的核心上</translation>
+    </message>
+    <message>
+        <source>Sign in again in Settings › System › Network.</source>
+        <translation>请在“设置 › 系统 › 网络”中重新登录。</translation>
+    </message>
+    <message>
+        <source>Nextendo online play is on, but you aren&apos;t signed in. Sign in in Settings › System › Network.</source>
+        <translation>Nextendo 在线游玩已开启，但你尚未登录。请在“设置 › 系统 › 网络”中登录。</translation>
+    </message>
+    <message>
+        <source>This game plays online through NextRupees. Sign in to Nextendo again in Settings › System › Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
+        <translation>此游戏通过 NextRupees 联机。请在“设置 › 系统 › 网络”中重新登录 Nextendo 并允许，然后在 Nextendo App 的 NextRupees 页面上开启“在线游玩”。</translation>
+    </message>
+    <message>
+        <source>There is not enough free space at %1 to extract the RomFS. Please free up space or select a different dump directory at Settings › General › Debug › Dump root</source>
+        <translation>%1 处空间不足，无法解压 RomFS。请清理空间，或在“设置 › 通用 › 调试 › 转储根目录”中选择其他转储目录</translation>
+    </message>
+    <message>
+        <source>The GPU render thread records Vulkan commands off the GPU back thread, so the two run side by side on Switch 2 games.
+Takes effect after restarting the game.</source>
+        <translation>GPU 渲染线程在 GPU 后端线程之外录制 Vulkan 命令，因此在 Switch 2 游戏上两者并行运行。
+重启游戏后生效。</translation>
     </message>
 </context>
 <context>
@@ -65976,6 +66008,40 @@ Install them anyway?</source>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
     </message>
+    <message>
+        <source>Sign in again in Settings › System › Network.</source>
+        <translation>请在“设置 › 系统 › 网络”中重新登录。</translation>
+    </message>
+    <message>
+        <source>Nextendo online play is on, but you aren&apos;t signed in. Sign in in Settings › System › Network.</source>
+        <translation>Nextendo 在线游玩已开启，但你尚未登录。请在“设置 › 系统 › 网络”中登录。</translation>
+    </message>
+    <message>
+        <source>This game plays online through NextRupees. Sign in to Nextendo again in Settings › System › Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
+        <translation>此游戏通过 NextRupees 联机。请在“设置 › 系统 › 网络”中重新登录 Nextendo 并允许，然后在 Nextendo App 的 NextRupees 页面上开启“在线游玩”。</translation>
+    </message>
+    <message>
+        <source>There is not enough free space at %1 to extract the RomFS. Please free up space or select a different dump directory at Settings › General › Debug › Dump root</source>
+        <translation>%1 处空间不足，无法解压 RomFS。请清理空间，或在“设置 › 通用 › 调试 › 转储根目录”中选择其他转储目录</translation>
+    </message>
+    <message>
+        <source>The shaders of this game are not precached yet. Precache them now?
+
+The game starts when they are done. The first time, the game files are read and their compute shaders are built on every CPU thread, which takes a few minutes. Later launches only build what is new, until the GPU driver changes. The loading screen has a Skip button.
+
+You can change this in Settings › Graphics › Advanced › Shaders.</source>
+        <translation>此游戏的着色器尚未预缓存。现在预缓存吗？
+
+完成后游戏即会启动。首次会读取游戏文件，并在每个 CPU 线程上构建其计算着色器，需要几分钟。之后的启动只构建新增部分，直到 GPU 驱动发生变化。加载画面有“跳过”按钮。
+
+你可以在“设置 › 图形 › 高级 › 着色器”中更改。</translation>
+    </message>
+    <message>
+        <source>Failed to announce the room to the public lobby. In order to host a room publicly, you must have a valid Eden account configured in Settings › General › Web. If you do not want to publish a room in the public lobby, then select Unlisted instead.
+Debug Message: </source>
+        <translation>无法在公开大厅中公布房间。要公开创建房间，必须在“设置 › 通用 › 网络”中配置有效的 Eden 账号。如果不想在公开大厅中发布房间，请改选“不公开”。
+调试信息：</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -67452,6 +67518,12 @@ NUP 未被更改。</translation>
 Connect to a network and try again.</source>
         <translation>未找到具有 IPv4 地址的网络适配器。
 请连接网络后重试。</translation>
+    </message>
+    <message>
+        <source>Failed to announce the room to the public lobby. In order to host a room publicly, you must have a valid Eden account configured in Settings › General › Web. If you do not want to publish a room in the public lobby, then select Unlisted instead.
+Debug Message: </source>
+        <translation>无法在公开大厅中公布房间。要公开创建房间，必须在“设置 › 通用 › 网络”中配置有效的 Eden 账号。如果不想在公开大厅中发布房间，请改选“不公开”。
+调试信息：</translation>
     </message>
 </context>
 <context>
@@ -77779,6 +77851,12 @@ Install them anyway?</source>
     <message>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
+    </message>
+    <message>
+        <source>The GPU render thread records Vulkan commands off the GPU back thread, so the two run side by side on Switch 2 games.
+Takes effect after restarting the game.</source>
+        <translation>GPU 渲染线程在 GPU 后端线程之外录制 Vulkan 命令，因此在 Switch 2 游戏上两者并行运行。
+重启游戏后生效。</translation>
     </message>
 </context>
 <context>
@@ -103081,6 +103159,40 @@ Install them anyway?</source>
     <message>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
+    </message>
+    <message>
+        <source>Sign in again in Settings › System › Network.</source>
+        <translation>请在“设置 › 系统 › 网络”中重新登录。</translation>
+    </message>
+    <message>
+        <source>Nextendo online play is on, but you aren&apos;t signed in. Sign in in Settings › System › Network.</source>
+        <translation>Nextendo 在线游玩已开启，但你尚未登录。请在“设置 › 系统 › 网络”中登录。</translation>
+    </message>
+    <message>
+        <source>This game plays online through NextRupees. Sign in to Nextendo again in Settings › System › Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
+        <translation>此游戏通过 NextRupees 联机。请在“设置 › 系统 › 网络”中重新登录 Nextendo 并允许，然后在 Nextendo App 的 NextRupees 页面上开启“在线游玩”。</translation>
+    </message>
+    <message>
+        <source>There is not enough free space at %1 to extract the RomFS. Please free up space or select a different dump directory at Settings › General › Debug › Dump root</source>
+        <translation>%1 处空间不足，无法解压 RomFS。请清理空间，或在“设置 › 通用 › 调试 › 转储根目录”中选择其他转储目录</translation>
+    </message>
+    <message>
+        <source>The shaders of this game are not precached yet. Precache them now?
+
+The game starts when they are done. The first time, the game files are read and their compute shaders are built on every CPU thread, which takes a few minutes. Later launches only build what is new, until the GPU driver changes. The loading screen has a Skip button.
+
+You can change this in Settings › Graphics › Advanced › Shaders.</source>
+        <translation>此游戏的着色器尚未预缓存。现在预缓存吗？
+
+完成后游戏即会启动。首次会读取游戏文件，并在每个 CPU 线程上构建其计算着色器，需要几分钟。之后的启动只构建新增部分，直到 GPU 驱动发生变化。加载画面有“跳过”按钮。
+
+你可以在“设置 › 图形 › 高级 › 着色器”中更改。</translation>
+    </message>
+    <message>
+        <source>Failed to announce the room to the public lobby. In order to host a room publicly, you must have a valid Eden account configured in Settings › General › Web. If you do not want to publish a room in the public lobby, then select Unlisted instead.
+Debug Message: </source>
+        <translation>无法在公开大厅中公布房间。要公开创建房间，必须在“设置 › 通用 › 网络”中配置有效的 Eden 账号。如果不想在公开大厅中发布房间，请改选“不公开”。
+调试信息：</translation>
     </message>
 </context>
 <context>
@@ -128751,6 +128863,32 @@ Install them anyway?</source>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
     </message>
+    <message>
+        <source>Splits Vulkan recording onto a separate core</source>
+        <translation>将 Vulkan 录制拆分到独立的核心上</translation>
+    </message>
+    <message>
+        <source>Sign in again in Settings › System › Network.</source>
+        <translation>请在“设置 › 系统 › 网络”中重新登录。</translation>
+    </message>
+    <message>
+        <source>Nextendo online play is on, but you aren&apos;t signed in. Sign in in Settings › System › Network.</source>
+        <translation>Nextendo 在线游玩已开启，但你尚未登录。请在“设置 › 系统 › 网络”中登录。</translation>
+    </message>
+    <message>
+        <source>This game plays online through NextRupees. Sign in to Nextendo again in Settings › System › Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
+        <translation>此游戏通过 NextRupees 联机。请在“设置 › 系统 › 网络”中重新登录 Nextendo 并允许，然后在 Nextendo App 的 NextRupees 页面上开启“在线游玩”。</translation>
+    </message>
+    <message>
+        <source>There is not enough free space at %1 to extract the RomFS. Please free up space or select a different dump directory at Settings › General › Debug › Dump root</source>
+        <translation>%1 处空间不足，无法解压 RomFS。请清理空间，或在“设置 › 通用 › 调试 › 转储根目录”中选择其他转储目录</translation>
+    </message>
+    <message>
+        <source>The GPU render thread records Vulkan commands off the GPU back thread, so the two run side by side on Switch 2 games.
+Takes effect after restarting the game.</source>
+        <translation>GPU 渲染线程在 GPU 后端线程之外录制 Vulkan 命令，因此在 Switch 2 游戏上两者并行运行。
+重启游戏后生效。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -131835,6 +131973,40 @@ Install them anyway?</source>
     <message>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
+    </message>
+    <message>
+        <source>Sign in again in Settings › System › Network.</source>
+        <translation>请在“设置 › 系统 › 网络”中重新登录。</translation>
+    </message>
+    <message>
+        <source>Nextendo online play is on, but you aren&apos;t signed in. Sign in in Settings › System › Network.</source>
+        <translation>Nextendo 在线游玩已开启，但你尚未登录。请在“设置 › 系统 › 网络”中登录。</translation>
+    </message>
+    <message>
+        <source>This game plays online through NextRupees. Sign in to Nextendo again in Settings › System › Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
+        <translation>此游戏通过 NextRupees 联机。请在“设置 › 系统 › 网络”中重新登录 Nextendo 并允许，然后在 Nextendo App 的 NextRupees 页面上开启“在线游玩”。</translation>
+    </message>
+    <message>
+        <source>There is not enough free space at %1 to extract the RomFS. Please free up space or select a different dump directory at Settings › General › Debug › Dump root</source>
+        <translation>%1 处空间不足，无法解压 RomFS。请清理空间，或在“设置 › 通用 › 调试 › 转储根目录”中选择其他转储目录</translation>
+    </message>
+    <message>
+        <source>The shaders of this game are not precached yet. Precache them now?
+
+The game starts when they are done. The first time, the game files are read and their compute shaders are built on every CPU thread, which takes a few minutes. Later launches only build what is new, until the GPU driver changes. The loading screen has a Skip button.
+
+You can change this in Settings › Graphics › Advanced › Shaders.</source>
+        <translation>此游戏的着色器尚未预缓存。现在预缓存吗？
+
+完成后游戏即会启动。首次会读取游戏文件，并在每个 CPU 线程上构建其计算着色器，需要几分钟。之后的启动只构建新增部分，直到 GPU 驱动发生变化。加载画面有“跳过”按钮。
+
+你可以在“设置 › 图形 › 高级 › 着色器”中更改。</translation>
+    </message>
+    <message>
+        <source>Failed to announce the room to the public lobby. In order to host a room publicly, you must have a valid Eden account configured in Settings › General › Web. If you do not want to publish a room in the public lobby, then select Unlisted instead.
+Debug Message: </source>
+        <translation>无法在公开大厅中公布房间。要公开创建房间，必须在“设置 › 通用 › 网络”中配置有效的 Eden 账号。如果不想在公开大厅中发布房间，请改选“不公开”。
+调试信息：</translation>
     </message>
 </context>
 <context>
@@ -141293,6 +141465,18 @@ You can change this in Configure, Graphics, Advanced.</source>
     <message>
         <source>Start without</source>
         <translation>不预编译直接启动</translation>
+    </message>
+    <message>
+        <source>The shaders of this game are not precached yet. Precache them now?
+
+The game starts when they are done. The first time, the game files are read and their compute shaders are built on every CPU thread, which takes a few minutes. Later launches only build what is new, until the GPU driver changes. The loading screen has a Skip button.
+
+You can change this in Settings › Graphics › Advanced › Shaders.</source>
+        <translation>此游戏的着色器尚未预缓存。现在预缓存吗？
+
+完成后游戏即会启动。首次会读取游戏文件，并在每个 CPU 线程上构建其计算着色器，需要几分钟。之后的启动只构建新增部分，直到 GPU 驱动发生变化。加载画面有“跳过”按钮。
+
+你可以在“设置 › 图形 › 高级 › 着色器”中更改。</translation>
     </message>
 </context>
 <context>
@@ -259895,6 +260079,32 @@ Install them anyway?</source>
     <message>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
+    </message>
+    <message>
+        <source>Splits Vulkan recording onto a separate core</source>
+        <translation>将 Vulkan 录制拆分到独立的核心上</translation>
+    </message>
+    <message>
+        <source>Sign in again in Settings › System › Network.</source>
+        <translation>请在“设置 › 系统 › 网络”中重新登录。</translation>
+    </message>
+    <message>
+        <source>Nextendo online play is on, but you aren&apos;t signed in. Sign in in Settings › System › Network.</source>
+        <translation>Nextendo 在线游玩已开启，但你尚未登录。请在“设置 › 系统 › 网络”中登录。</translation>
+    </message>
+    <message>
+        <source>This game plays online through NextRupees. Sign in to Nextendo again in Settings › System › Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
+        <translation>此游戏通过 NextRupees 联机。请在“设置 › 系统 › 网络”中重新登录 Nextendo 并允许，然后在 Nextendo App 的 NextRupees 页面上开启“在线游玩”。</translation>
+    </message>
+    <message>
+        <source>There is not enough free space at %1 to extract the RomFS. Please free up space or select a different dump directory at Settings › General › Debug › Dump root</source>
+        <translation>%1 处空间不足，无法解压 RomFS。请清理空间，或在“设置 › 通用 › 调试 › 转储根目录”中选择其他转储目录</translation>
+    </message>
+    <message>
+        <source>The GPU render thread records Vulkan commands off the GPU back thread, so the two run side by side on Switch 2 games.
+Takes effect after restarting the game.</source>
+        <translation>GPU 渲染线程在 GPU 后端线程之外录制 Vulkan 命令，因此在 Switch 2 游戏上两者并行运行。
+重启游戏后生效。</translation>
     </message>
 </context>
 <context>
