@@ -277,11 +277,20 @@ private:
     bool query_sync_lent_only{};
     /// The back: the device addresses of the Z-pass reports it posted since the last sync.
     std::vector<DAddr> samples_slots;
+    /// 1-slot page cache for ZPassPixelCount64 reports on GPUBack.
+    GPUVAddr last_zpass_gpu_page{~GPUVAddr{0}};
+    DAddr last_zpass_cpu_page{};
+    const Tegra::MemoryManager* last_zpass_mem{};
+    u64 last_zpass_map_serial{};
+    GPUVAddr last_payload_gpu_page{~GPUVAddr{0}};
+    DAddr last_payload_cpu_page{};
+    const Tegra::MemoryManager* last_payload_mem{};
+    u64 last_payload_map_serial{};
     /// The value syncs of a posted fence or wait for idle, collected by the back at its place.
     struct QuerySyncPacket {
         VideoCommon::CommandArena commands;
         u64 stamp{};
-        std::vector<QuerySyncTarget> targets;
+        boost::container::small_vector<QuerySyncTarget, 4> targets;
     };
     void CollectQuerySync(QuerySyncPacket& packet);
     /// The back: whether a sync made now has to be lent for its query values.
@@ -764,7 +773,12 @@ private:
     };
     UnlentLookup unlent_lookup;
     /// Ensures `engine.render_view_writes` exists with Vulkan's dynamic-features-aware KeyMask.
-    void EnsureRenderViewWrites(Tegra::Engines::Maxwell3D& engine);
+    void EnsureRenderViewWrites(Tegra::Engines::Maxwell3D& engine) {
+        if (!engine.render_view_writes) [[unlikely]] {
+            InitRenderViewWrites(engine);
+        }
+    }
+    void InitRenderViewWrites(Tegra::Engines::Maxwell3D& engine);
 
     /// Engine whose vertex buffer bindings GPURender's shadow cache currently holds.
     const Tegra::Engines::Maxwell3D* unlent_vb_engine{};
@@ -779,6 +793,24 @@ private:
         bool operator==(const CleanInvalGens&) const = default;
     };
     CleanInvalGens clean_inval_gens{};
+    struct AcceptedBlitEntry {
+        GPUVAddr src_addr{};
+        GPUVAddr dst_addr{};
+        u64 map_serial{};
+        u64 gen{};
+        u32 src_w{};
+        u32 src_h{};
+        u32 dst_w{};
+        u32 dst_h{};
+        u32 src_fmt{};
+        u32 dst_fmt{};
+        u8 src_lin{};
+        u8 dst_lin{};
+        bool must_accel{};
+    };
+    std::array<AcceptedBlitEntry, 16> accepted_blits{};
+    u32 accepted_blits_cursor{};
+    std::atomic<u64> accepted_blits_gen{1};
     struct CleanInvalEntry {
         DAddr page{};
         u32 epoch{};

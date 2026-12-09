@@ -920,11 +920,9 @@ RasterizerVulkan::RasterizerVulkan(Core::Frontend::EmuWindow& emu_window_, Tegra
     }
 }
 
-void RasterizerVulkan::EnsureRenderViewWrites(Tegra::Engines::Maxwell3D& engine) {
-    if (!engine.render_view_writes) {
-        engine.render_view_writes = std::make_unique<VideoCommon::Nx2RenderView::Writes>(engine);
-        engine.render_view_writes->SetKeyMask(vulkan_key_mask);
-    }
+void RasterizerVulkan::InitRenderViewWrites(Tegra::Engines::Maxwell3D& engine) {
+    engine.render_view_writes = std::make_unique<VideoCommon::Nx2RenderView::Writes>(engine);
+    engine.render_view_writes->SetKeyMask(vulkan_key_mask);
 }
 
 RasterizerVulkan::~RasterizerVulkan() {
@@ -2020,7 +2018,7 @@ void RasterizerVulkan::CollectQuerySync(QuerySyncPacket& packet) {
     if (back_payload_sync.empty() && samples_slots.empty()) {
         return;
     }
-    std::vector<DAddr> pages;
+    boost::container::small_vector<DAddr, 16> pages;
     pages.reserve(samples_slots.size() * 2);
     for (const DAddr slot : samples_slots) {
         pages.push_back(Common::AlignDown(slot, Core::DEVICE_PAGESIZE));
@@ -2094,11 +2092,11 @@ void RasterizerVulkan::PostCheckedFence(VideoCommon::GpuSplit::PostedOp kind, Op
         if (!sync.commands.Empty()) {
             buffer_cache_runtime.Arena().PlayCollected(sync.commands, sync.stamp);
         }
-        t_query_sync_targets = &sync.targets;
+        t_query_sync_targets = {sync.targets.data(), sync.targets.size()};
         posted_fence_playing = true;
         fence_manager.skip_buffer_half = true;
         SCOPE_EXIT {
-            t_query_sync_targets = nullptr;
+            t_query_sync_targets = {};
             posted_fence_playing = false;
             fence_manager.skip_buffer_half = false;
         };
@@ -2206,7 +2204,9 @@ bool RasterizerVulkan::TryUnlendDraw(bool is_indexed, u32 instance_count) {
     if (regs.IsMeshEnabled() && !unlend_mesh) {
         return lend(Reason::Mesh);
     }
-    if (MayRunNx2IndirectReset(is_indexed, instance_count, true)) {
+    if (indirect_reset_enabled && !is_indexed && instance_count == 1 &&
+        draw_state.topology == Maxwell::PrimitiveTopology::Points &&
+        MayRunNx2IndirectReset(is_indexed, instance_count, true)) [[unlikely]] {
         return lend(Reason::IndirectReset);
     }
     // A direct draw with no vertices or no instances records nothing (as Draw skips it).
@@ -2232,11 +2232,13 @@ bool RasterizerVulkan::TryUnlendDraw(bool is_indexed, u32 instance_count) {
     }
     // The draw's start: cached writes reach the caches, lent where they reach GPURender's.
     unlend_gather_hit = false;
-    gpu_memory->FlushCaching();
-    if (unlend_gather_hit) {
-        return lend(Reason::Gather);
+    if (gpu_memory->HasCachedWrites()) {
+        gpu_memory->FlushCaching();
+        if (unlend_gather_hit) [[unlikely]] {
+            return lend(Reason::Gather);
+        }
     }
-    const View::Flags& forwarded = View::Forwarded();
+    static const View::Flags forwarded = View::Forwarded();
     const View::Flags start_flags = maxwell3d->dirty.flags & forwarded;
     // EDEN_NX2_RENDER_UNLEND_FAST_DELTA: only draw parameters written since the last unlent draw,
     // whose lookup was the cache's last, keep its pipeline.
@@ -2332,7 +2334,7 @@ bool RasterizerVulkan::TryUnlendDraw(bool is_indexed, u32 instance_count) {
         return lend(Reason::ListOwed);
     }
     // Ocarina of Time's No Sharpening bypass: the back's next dispatches read the tracked target.
-    if (VideoCommon::OotNetwork::BypassEnabled(Settings::GetCurrentProgramID())) {
+    if (program_id == 0x0400486024DEC000ULL && VideoCommon::OotNetwork::BypassEnabled(program_id)) {
         TrackOotTonemappedImage();
     }
     if (buffer_cache_runtime.HasVertexRepackPass()) {
@@ -2437,6 +2439,9 @@ void RasterizerVulkan::PlayUnlentDraw(UnlentDraw& draw) {
     Tegra::Engines::Maxwell3D* const query_engine = query_cache.SwapMaxwell3D(&view);
     auto* const flags = state_tracker.SwapFlags(&view.dirty.flags);
     SCOPE_EXIT {
+        if (draw.half.inline_ring_end != 0) {
+            buffer_cache_runtime.ReleaseRenderInline(draw.half.inline_ring_end);
+        }
         state_tracker.SwapFlags(flags);
         query_cache.SwapMaxwell3D(query_engine);
         texture_cache.SwapMaxwell3D(texture_engine);
@@ -3770,6 +3775,9 @@ void RasterizerVulkan::PlayUnlentDispatch(UnlentDispatch& dispatch) {
     auto* const flags =
         state_tracker.SwapFlags(&dispatch.engine->render_view_writes->View().dirty.flags);
     SCOPE_EXIT {
+        if (dispatch.half.inline_ring_end != 0) {
+            buffer_cache_runtime.ReleaseRenderInline(dispatch.half.inline_ring_end);
+        }
         state_tracker.SwapFlags(flags);
         VideoCommon::GpuSplit::SetPlayingPosition(~u64{0});
     };
@@ -3793,6 +3801,7 @@ void RasterizerVulkan::PlayUnlentDispatch(UnlentDispatch& dispatch) {
         Profile::Scope scope{Profile::Zone::Configure};
         configured = pipeline->ConfigureRender(dispatch.half, dispatch.pools, scheduler,
                                                texture_cache, buffer_cache_runtime,
+                                               buffer_cache.DeviceMemory(),
                                                marking_effects ? &deferred_bind : nullptr);
     }
     if (!configured) {
@@ -4173,6 +4182,10 @@ void RasterizerVulkan::RecordPayloadSyncs(std::span<const PayloadSync> syncs) {
     buffer_cache.BufferOperations([&] {
         targets.clear();
         for (const PayloadSync& sync : syncs) {
+            if (!buffer_cache.IsRegionRegistered(sync.address, sync.size)) {
+                targets.push_back({nullptr, 0});
+                continue;
+            }
             targets.push_back(
                 buffer_cache.ObtainCPUBuffer(sync.address, static_cast<u32>(sync.size),
                                              VideoCommon::ObtainBufferSynchronize::FullSynchronize,
@@ -4257,7 +4270,28 @@ void RasterizerVulkan::Query(GPUVAddr gpu_addr, VideoCommon::QueryType type,
     using VideoCommon::GpuSplit;
     const bool is_fence = True(flags & VideoCommon::QueryPropertiesFlags::IsAFence);
     const bool lends = GpuSplit::LendsToRender();
-    if (lends && !gpu_memory->GpuToCpuAddress(gpu_addr)) {
+    const GPUVAddr gpu_page = gpu_addr & ~GPUVAddr{0xfff};
+    const u64 page_off = gpu_addr & 0xfff;
+    const u64 map_serial = gpu_memory->MapSerial();
+    std::optional<DAddr> cpu_addr;
+    bool zpass_page_marked = false;
+    if (page_off <= 0xff0 && gpu_memory == last_zpass_mem && map_serial == last_zpass_map_serial &&
+        gpu_page == last_zpass_gpu_page) [[likely]] {
+        cpu_addr = last_zpass_cpu_page + page_off;
+        zpass_page_marked = true;
+    } else if (page_off <= 0xff0 && gpu_memory == last_payload_mem &&
+               map_serial == last_payload_map_serial && gpu_page == last_payload_gpu_page) {
+        cpu_addr = last_payload_cpu_page + page_off;
+    } else {
+        cpu_addr = gpu_memory->GpuToCpuAddress(gpu_addr);
+        if (cpu_addr && page_off <= 0xff0 && type != VideoCommon::QueryType::ZPassPixelCount64) {
+            last_payload_gpu_page = gpu_page;
+            last_payload_cpu_page = *cpu_addr - page_off;
+            last_payload_mem = gpu_memory;
+            last_payload_map_serial = map_serial;
+        }
+    }
+    if (lends && !cpu_addr) {
         static const bool trace =
             std::getenv("EDEN_NX2_QUERY_TRACE") || std::getenv("EDEN_NX2_SEM_WATCH");
         if (trace || Common::DkbFrameTrace::Enabled()) {
@@ -4283,7 +4317,6 @@ void RasterizerVulkan::Query(GPUVAddr gpu_addr, VideoCommon::QueryType type,
         // may still land there (FinishRead stays on GPURender), the write is lent. Its later
         // writes follow on this thread. The host sync waits in back_payload_sync for the next
         // lent call, and fence_query_owed lends the next sync.
-        const auto cpu_addr = gpu_memory->GpuToCpuAddress(gpu_addr);
         if (!cpu_addr) {
             return;
         }
@@ -4292,16 +4325,29 @@ void RasterizerVulkan::Query(GPUVAddr gpu_addr, VideoCommon::QueryType type,
         const u64 size = wide ? 16 : 4;
         auto& split = GpuSplit::Get();
         VideoCommon::Nx2FastDraw::NoteSync();
+        const bool read_dl = VideoCore::ReadDownloadsMayCover(*cpu_addr, size);
         const auto where = split.Guarding() ? GpuSplit::PayloadWrite::LentBehind
-                           : VideoCore::ReadDownloadsMayCover(*cpu_addr, size)
-                               ? GpuSplit::PayloadWrite::LentDownload
-                               : GpuSplit::PayloadWrite::OnBack;
-        split.NotePayloadOnBack(where);
-        if (where != GpuSplit::PayloadWrite::OnBack) {
-            split.LendRender(
-                [&] { query_cache.WriteImmediate(gpu_addr, *cpu_addr, payload, wide, mirrored); });
+                           : read_dl        ? GpuSplit::PayloadWrite::LentDownload
+                                            : GpuSplit::PayloadWrite::OnBack;
+        if (where == GpuSplit::PayloadWrite::LentBehind && !read_dl &&
+            split.Posts(GpuSplit::PostedOp::PayloadWrite) && maxwell3d != nullptr &&
+            !buffer_cache.IsRegionShaderRead(*cpu_addr, size)) {
+            split.NotePendingPayloadWrite(*cpu_addr, size);
+            PostRenderOp(GpuSplit::PostedOp::PayloadWrite,
+                         [this, gpu_addr, addr = *cpu_addr, payload, wide, mirrored] {
+                             query_cache.WriteImmediate(gpu_addr, addr, payload, wide, mirrored);
+                         });
+            split.MarkGuestWrite();
         } else {
-            query_cache.WriteImmediate(gpu_addr, *cpu_addr, payload, wide, mirrored);
+            split.NoteStreamWritten(*cpu_addr, size);
+            split.NotePayloadOnBack(where);
+            if (where != GpuSplit::PayloadWrite::OnBack) {
+                split.LendRender([&] {
+                    query_cache.WriteImmediate(gpu_addr, *cpu_addr, payload, wide, mirrored);
+                });
+            } else {
+                query_cache.WriteImmediate(gpu_addr, *cpu_addr, payload, wide, mirrored);
+            }
         }
         back_payload_sync.push_back({*cpu_addr, payload, wide ? u64{8} : u64{4}});
         return;
@@ -4312,13 +4358,21 @@ void RasterizerVulkan::Query(GPUVAddr gpu_addr, VideoCommon::QueryType type,
         // EDEN_NX2_RENDER_POST_QUERY: the back takes the report's buffer cache note and marks
         // its page at the report's place in the stream, so its later invalidations and flushes
         // there reach GPURender behind it. GPURender records and registers the report.
-        if (const auto cpu_addr = gpu_memory->GpuToCpuAddress(gpu_addr)) {
+        if (cpu_addr) {
             const bool wide = True(flags & VideoCommon::QueryPropertiesFlags::HasTimeout);
             const QueryCache::PostedReport posted{
                 .device = *cpu_addr,
                 .noted = NoteReportPending(*cpu_addr, wide ? 16 : 4),
             };
-            query_cache.page_filter.Mark(*cpu_addr, 16);
+            if (!zpass_page_marked) {
+                query_cache.page_filter.Mark(*cpu_addr, 16);
+                if (page_off <= 0xff0) {
+                    last_zpass_gpu_page = gpu_page;
+                    last_zpass_cpu_page = *cpu_addr - page_off;
+                    last_zpass_mem = gpu_memory;
+                    last_zpass_map_serial = map_serial;
+                }
+            }
             if (GpuSplit::TracksPendingReports()) {
                 query_cache.NotePendingReport(*cpu_addr);
             }
@@ -5145,7 +5199,8 @@ void RasterizerVulkan::InvalidateCachedWrites(
             texture_cache.WriteMemory(addr, size);
         }
     }
-    if (allow_skip && Settings::SkipCpuInnerInvalidation()) {
+    if (allow_skip && Settings::values.skip_cpu_inner_invalidation.GetValue() &&
+        !Settings::values.keep_cpu_inner_invalidation) {
         return;
     }
     // Constant buffer data only streamed uniform buffers read needs no buffer cache work: those
@@ -5346,6 +5401,14 @@ void RasterizerVulkan::UnmapMemory(DAddr addr, u64 size) {
 }
 
 void RasterizerVulkan::ModifyGPUMemory(size_t as_id, GPUVAddr addr, u64 size) {
+    if (VideoCommon::GpuSplit::LendsToRender() &&
+        PostRenderOp(VideoCommon::GpuSplit::PostedOp::FlushCommands, [this, as_id, addr, size] {
+            std::scoped_lock lock{texture_cache.mutex};
+            texture_cache.UnmapGPUMemory(as_id, addr, size);
+        })) {
+        buffer_cache.UnmapGPUMemory(as_id, addr, size);
+        return;
+    }
     RENDER_LEND(ModifyGPUMemory(as_id, addr, size))
     {
         std::scoped_lock lock{texture_cache.mutex};
@@ -5505,9 +5568,9 @@ void RasterizerVulkan::WaitForIdle() {
             if (!GpuSplit::QuerySyncEnabled() && query_cache.HasPendingSync()) [[unlikely]] {
                 GpuSplit::Get().NotePostedWaitSynced();
             }
-            t_query_sync_targets = &sync.targets;
+            t_query_sync_targets = {sync.targets.data(), sync.targets.size()};
             SCOPE_EXIT {
-                t_query_sync_targets = nullptr;
+                t_query_sync_targets = {};
             };
             WaitForIdle();
         });
@@ -6256,6 +6319,7 @@ void RasterizerVulkan::FrameDumpPass(const Framebuffer* framebuffer) {
 }
 
 void RasterizerVulkan::TickFrameRender() {
+    buffer_cache_runtime.TickFrameRender();
     frame_dump.TickFrame();
     ++render_trace_frame;
     render_trace_draws = 0;
@@ -6446,9 +6510,65 @@ bool RasterizerVulkan::HasDrawTransformFeedback() {
 bool RasterizerVulkan::AccelerateSurfaceCopy(const Tegra::Engines::Fermi2D::Surface& src,
                                              const Tegra::Engines::Fermi2D::Surface& dst,
                                              const Tegra::Engines::Fermi2D::Config& copy_config) {
-    RENDER_LEND_RESULT(AccelerateSurfaceCopy(src, dst, copy_config))
-    std::scoped_lock lock{texture_cache.mutex};
-    return texture_cache.BlitImage(dst, src, copy_config);
+    const bool back_lends = VideoCommon::GpuSplit::LendsToRender();
+    const u64 blit_gen = accepted_blits_gen.load(std::memory_order_acquire);
+    const u64 map_serial = gpu_memory != nullptr ? gpu_memory->MapSerial() : 0;
+    const GPUVAddr src_addr = src.Address();
+    const GPUVAddr dst_addr = dst.Address();
+    if (back_lends && maxwell3d != nullptr && gpu_memory != nullptr) {
+        bool cached_hit = false;
+        for (const auto& e : accepted_blits) {
+            if (e.gen == blit_gen && e.map_serial == map_serial && e.src_addr == src_addr &&
+                e.dst_addr == dst_addr && e.src_w == src.width && e.src_h == src.height &&
+                e.dst_w == dst.width && e.dst_h == dst.height &&
+                e.src_fmt == static_cast<u32>(src.format) &&
+                e.dst_fmt == static_cast<u32>(dst.format) &&
+                e.src_lin == static_cast<u8>(src.linear) &&
+                e.dst_lin == static_cast<u8>(dst.linear) &&
+                e.must_accel == copy_config.must_accelerate) {
+                cached_hit = true;
+                break;
+            }
+        }
+        if (cached_hit &&
+            PostRenderOp(VideoCommon::GpuSplit::PostedOp::FlushCommands,
+                         [this, src, dst, copy_config] {
+                             std::scoped_lock lock{texture_cache.mutex};
+                             if (!texture_cache.BlitImage(dst, src, copy_config)) [[unlikely]] {
+                                 accepted_blits_gen.fetch_add(1, std::memory_order_release);
+                                 static std::atomic<u32> warned{};
+                                 if (warned.fetch_add(1, std::memory_order_relaxed) < 8) {
+                                     LOG_WARNING(Render_Vulkan,
+                                                 "Posted AccelerateSurfaceCopy returned false");
+                                 }
+                             }
+                         })) {
+            return true;
+        }
+    }
+    const bool result = [&] {
+        RENDER_LEND_RESULT(AccelerateSurfaceCopy(src, dst, copy_config))
+        std::scoped_lock lock{texture_cache.mutex};
+        return texture_cache.BlitImage(dst, src, copy_config);
+    }();
+    if (result && back_lends && gpu_memory != nullptr) {
+        accepted_blits[accepted_blits_cursor++ & (accepted_blits.size() - 1)] = AcceptedBlitEntry{
+            .src_addr = src_addr,
+            .dst_addr = dst_addr,
+            .map_serial = map_serial,
+            .gen = blit_gen,
+            .src_w = src.width,
+            .src_h = src.height,
+            .dst_w = dst.width,
+            .dst_h = dst.height,
+            .src_fmt = static_cast<u32>(src.format),
+            .dst_fmt = static_cast<u32>(dst.format),
+            .src_lin = static_cast<u8>(src.linear),
+            .dst_lin = static_cast<u8>(dst.linear),
+            .must_accel = copy_config.must_accelerate,
+        };
+    }
+    return result;
 }
 
 bool RasterizerVulkan::UsesNvidiaDlss() const {
@@ -6558,6 +6678,7 @@ bool RasterizerVulkan::InlineBufferHalf(DAddr cpu_addr, size_t copy_size,
             }
         }
     } else {
+        VideoCommon::GpuSplit::Get().NoteStreamWritten(cpu_addr, copy_size);
         std::optional<BufferArena::Collect> collect;
         if (collect_arena != nullptr) {
             collect.emplace(*collect_arena);
@@ -6807,6 +6928,43 @@ AccelerateDMA::AccelerateDMA(BufferCache& buffer_cache_, TextureCache& texture_c
     : buffer_cache{buffer_cache_}, texture_cache{texture_cache_}, scheduler{scheduler_} {}
 
 bool AccelerateDMA::BufferClear(GPUVAddr src_address, u64 amount, u32 value) {
+    if (VideoCommon::GpuSplit::LendsToRender()) {
+        auto& split = VideoCommon::GpuSplit::Get();
+        if (split.Posts(VideoCommon::GpuSplit::PostedOp::FlushCommands)) {
+            VideoCommon::CommandArena cmds;
+            bool cleared = false;
+            bool fallback_list = false;
+            u64 stamp = 0;
+            {
+                std::scoped_lock lock{buffer_cache.mutex};
+                const auto* const gpu_mem = buffer_cache.GpuMemory();
+                const auto cpu_dst = gpu_mem ? gpu_mem->GpuToCpuAddress(src_address) : std::nullopt;
+                const u64 bytes = amount * sizeof(u32);
+                if (!cpu_dst || !buffer_cache.IsRegionRegistered(*cpu_dst, bytes)) {
+                    return false;
+                }
+                if (buffer_cache.Nx2IsListPageRange(*cpu_dst, bytes)) {
+                    fallback_list = true;
+                } else {
+                    const BufferArena::Collect collect{cmds};
+                    const BufferArena::SideScope side;
+                    cleared = buffer_cache.DMAClear(src_address, amount, value);
+                    if (cleared) {
+                        stamp = buffer_cache.runtime.Arena().CloseCollected();
+                    }
+                }
+            }
+            if (!fallback_list) {
+                if (cleared) {
+                    split.PostOp(VideoCommon::GpuSplit::PostedOp::FlushCommands,
+                                 [this, cmds = std::move(cmds), stamp] {
+                                     buffer_cache.runtime.Arena().PlayCollected(cmds, stamp);
+                                 });
+                }
+                return cleared;
+            }
+        }
+    }
     RENDER_LEND_RESULT(BufferClear(src_address, amount, value))
     std::scoped_lock lock{buffer_cache.mutex};
     buffer_cache.Nx2CollectListCopies(true);
