@@ -3300,13 +3300,11 @@ void BufferCache<P>::BindHostGraphicsUniformBuffers(size_t stage) {
             if (mask == 0) {
                 return;
             }
-            auto& split = VideoCommon::GpuSplit::Get();
             const bool has_owed = Nx2HasOwed();
             const bool ampere = Tegra::g_nx2_ampere.load(std::memory_order_relaxed);
             constexpr u32 MaxStream =
                 VideoCommon::UniformStreamReuse<typename Runtime::StreamUniformRef>::MaxBytes;
             constexpr u32 MaxDeferredLarge = 16384;
-            constexpr u32 MaxInlineStreamUniform = MaxDeferredLarge;
             const u32 skip_limit =
                 (std::min)(channel_state->uniform_buffer_skip_cache_size, MaxStream);
             const bool native_tiling = gpu_memory != nullptr && gpu_memory->UsesNativeTiling();
@@ -3314,7 +3312,6 @@ void BufferCache<P>::BindHostGraphicsUniformBuffers(size_t stage) {
             const auto& stage_sizes = (*channel_state->uniform_buffer_sizes)[stage];
             auto& stage_touches = uniform_touches[stage];
             auto& fast_mask = channel_state->fast_bound_uniform_buffers[stage];
-            const u64 next_pkt_seq = split.NextDeferredPacketSeq();
             const u32 uniform_alignment = runtime.GetUniformBufferAlignment();
             const bool uniform_align_pow2 =
                 uniform_alignment <= 1 || (uniform_alignment & (uniform_alignment - 1)) == 0;
@@ -3328,53 +3325,33 @@ void BufferCache<P>::BindHostGraphicsUniformBuffers(size_t stage) {
                     const u32 shader_size = stage_sizes[index];
                     const u32 size = (std::min)(binding.size, shader_size);
                     const DAddr device_addr = binding.device_addr;
-                    if (binding.buffer_id != NULL_BUFFER_ID && size > 0 &&
-                        size <= MaxDeferredLarge &&
+                    if (deferred_uniforms_allow_inline && binding.buffer_id != NULL_BUFFER_ID &&
+                        size > 0 && size <= MaxDeferredLarge &&
                         (size <= skip_limit || (shader_size == 0x10000 && native_tiling) ||
                          memory_tracker.IsRegionCpuModified(device_addr, size)) &&
                         (!has_owed || !Nx2Owes(device_addr, size))) [[likely]] {
-                        const bool stream_wr = split.IsStreamWritten(device_addr, size);
-                        const bool can_inline =
-                            stream_wr && size <= MaxInlineStreamUniform &&
-                            deferred_uniforms_allow_inline;
-                        if (!stream_wr || can_inline) [[likely]] {
-                            const bool may_be_gpu_mod =
-                                !ampere || Tegra::Nx2MayBeGpuWritten(device_addr, size);
-                            if (!may_be_gpu_mod ||
-                                !memory_tracker.IsRegionGpuModified(device_addr, size) ||
-                                !gpu_modified_ranges.Intersects(device_addr, size)) [[likely]] {
-                                u64 encoded_addr = device_addr;
-                                bool ready = true;
-                                if (!stream_wr) {
-                                    split.NoteDeferredRenderReadFast(device_addr, size,
-                                                                     next_pkt_seq);
-                                } else if constexpr (requires { runtime.AllocRenderInline(size); }) {
-                                    const auto [dst, ring_off] = runtime.AllocRenderInline(size);
-                                    if (dst != nullptr) [[likely]] {
-                                        const u32 page_off =
-                                            static_cast<u32>(device_addr & Core::DEVICE_PAGEMASK);
-                                        if (page_off + size <= Core::DEVICE_PAGESIZE) [[likely]] {
-                                            if (const u8* const p =
-                                                    device_memory.template GetPointer<u8>(
-                                                        device_addr)) [[likely]] {
-                                                std::memcpy(dst, p, size);
-                                            } else {
-                                                device_memory.ReadBlockUnsafe(device_addr, dst,
-                                                                              size);
-                                            }
+                        const bool may_be_gpu_mod =
+                            !ampere || Tegra::Nx2MayBeGpuWritten(device_addr, size);
+                        if (!may_be_gpu_mod ||
+                            !memory_tracker.IsRegionGpuModified(device_addr, size) ||
+                            !gpu_modified_ranges.Intersects(device_addr, size)) [[likely]] {
+                            if constexpr (requires { runtime.AllocRenderInline(size); }) {
+                                const auto [dst, ring_off] = runtime.AllocRenderInline(size);
+                                if (dst != nullptr) [[likely]] {
+                                    const u32 page_off =
+                                        static_cast<u32>(device_addr & Core::DEVICE_PAGEMASK);
+                                    if (page_off + size <= Core::DEVICE_PAGESIZE) [[likely]] {
+                                        if (const u8* const p =
+                                                device_memory.template GetPointer<u8>(device_addr))
+                                            [[likely]] {
+                                            std::memcpy(dst, p, size);
                                         } else {
                                             device_memory.ReadBlockUnsafe(device_addr, dst, size);
                                         }
-                                        encoded_addr =
-                                            (u64{1} << 63) | static_cast<u64>(ring_off);
-                                        shader_read_pages.Mark(device_addr, size);
                                     } else {
-                                        ready = false;
+                                        device_memory.ReadBlockUnsafe(device_addr, dst, size);
                                     }
-                                } else {
-                                    ready = false;
-                                }
-                                if (ready) [[likely]] {
+                                    shader_read_pages.Mark(device_addr, size);
                                     ++shots;
                                     TouchBufferOnce(stage_touches[index], binding.buffer_id);
                                     deferred_mask |= 1u << index;
@@ -3385,7 +3362,8 @@ void BufferCache<P>::BindHostGraphicsUniformBuffers(size_t stage) {
                                     const u16 entry_idx = runtime.ReserveDeferredUniformEntry();
                                     deferred_uniforms_out->push_back(
                                         VideoCommon::DeferredStreamUniform{
-                                            .device_addr = encoded_addr,
+                                            .device_addr =
+                                                (u64{1} << 63) | static_cast<u64>(ring_off),
                                             .size = size,
                                             .entry_index = entry_idx,
                                             .stage = static_cast<u8>(stage),
@@ -3731,16 +3709,10 @@ void BufferCache<P>::BindHostGraphicsUniformBuffer(size_t stage, u32 index, u32 
                     const bool entry_matches =
                         it != native_indirect_hashes.end() && it->second.size == chunk &&
                         it->second.creation_id == buf_creation_id;
-                    if (entry_matches && it->second.stable_checks >= 2 &&
-                        ((frame_tick + (sub_begin >> 16)) & 31) != 0) {
-                        hash_unchanged = true;
-                    } else if (const u8* const direct = device_memory.GetSpan(sub_begin, chunk)) {
+                    if (const u8* const direct = device_memory.GetSpan(sub_begin, chunk)) {
                         chunk_hash = hash_bytes(direct, chunk);
                         has_chunk_hash = true;
                         if (entry_matches && it->second.hash == chunk_hash) {
-                            if (it->second.stable_checks < 64) {
-                                ++it->second.stable_checks;
-                            }
                             hash_unchanged = true;
                         }
                     }
@@ -3762,7 +3734,6 @@ void BufferCache<P>::BindHostGraphicsUniformBuffer(size_t stage, u32 index, u32 
                             .size = chunk,
                             .hash = chunk_hash,
                             .creation_id = buf_creation_id,
-                            .stable_checks = 0,
                         };
                     }
                 }
@@ -4153,57 +4124,38 @@ void BufferCache<P>::BindHostComputeUniformBuffers() {
             if (use_fast_buffer) {
                 if constexpr (!NEEDS_BIND_UNIFORM_INDEX &&
                               VideoCommon::StreamUniformReusable<Runtime> &&
-                              requires { runtime.ReserveDeferredUniformEntry(); }) {
+                              requires {
+                                  runtime.ReserveDeferredUniformEntry();
+                                  runtime.AllocRenderInline(u32{});
+                              }) {
                     constexpr u32 MaxDeferredLarge = 16384;
-                    constexpr u32 MaxInlineStreamUniform = 16384;
-                    if (deferred_uniforms_out != nullptr && size > 0 && size <= MaxDeferredLarge &&
+                    if (deferred_uniforms_out != nullptr && deferred_uniforms_allow_inline &&
+                        size > 0 && size <= MaxDeferredLarge &&
                         !Nx2Owes(binding.device_addr, size)) {
-                        auto& split = VideoCommon::GpuSplit::Get();
-                        const bool stream_wr = split.IsStreamWritten(binding.device_addr, size);
-                        const bool can_inline = stream_wr && size <= MaxInlineStreamUniform &&
-                                                deferred_uniforms_allow_inline;
-                        if (!stream_wr || can_inline) {
-                            u64 encoded_addr = binding.device_addr;
-                            bool ready = true;
-                            if (!stream_wr) {
-                                split.NoteDeferredRenderRead(binding.device_addr, size);
-                            } else if constexpr (requires { runtime.AllocRenderInline(size); }) {
-                                const auto [dst, ring_off] = runtime.AllocRenderInline(size);
-                                if (dst != nullptr) [[likely]] {
-                                    const u32 page_off = static_cast<u32>(
-                                        binding.device_addr & Core::DEVICE_PAGEMASK);
-                                    if (page_off + size <= Core::DEVICE_PAGESIZE) [[likely]] {
-                                        if (const u8* const p =
-                                                device_memory.template GetPointer<u8>(
-                                                    binding.device_addr)) [[likely]] {
-                                            std::memcpy(dst, p, size);
-                                        } else {
-                                            device_memory.ReadBlockUnsafe(binding.device_addr, dst,
-                                                                          size);
-                                        }
-                                    } else {
-                                        device_memory.ReadBlockUnsafe(binding.device_addr, dst,
-                                                                      size);
-                                    }
-                                    encoded_addr = (u64{1} << 63) | static_cast<u64>(ring_off);
-                                    shader_read_pages.Mark(binding.device_addr, size);
+                        const auto [dst, ring_off] = runtime.AllocRenderInline(size);
+                        if (dst != nullptr) [[likely]] {
+                            const u32 page_off =
+                                static_cast<u32>(binding.device_addr & Core::DEVICE_PAGEMASK);
+                            if (page_off + size <= Core::DEVICE_PAGESIZE) [[likely]] {
+                                if (const u8* const p = device_memory.template GetPointer<u8>(
+                                        binding.device_addr)) [[likely]] {
+                                    std::memcpy(dst, p, size);
                                 } else {
-                                    ready = false;
+                                    device_memory.ReadBlockUnsafe(binding.device_addr, dst, size);
                                 }
                             } else {
-                                ready = false;
+                                device_memory.ReadBlockUnsafe(binding.device_addr, dst, size);
                             }
-                            if (ready) [[likely]] {
-                                const u16 entry_idx = runtime.ReserveDeferredUniformEntry();
-                                deferred_uniforms_out->push_back(VideoCommon::DeferredStreamUniform{
-                                    .device_addr = encoded_addr,
-                                    .size = size,
-                                    .entry_index = entry_idx,
-                                    .stage = 0,
-                                    .slot = static_cast<u8>(index),
-                                });
-                                return;
-                            }
+                            shader_read_pages.Mark(binding.device_addr, size);
+                            const u16 entry_idx = runtime.ReserveDeferredUniformEntry();
+                            deferred_uniforms_out->push_back(VideoCommon::DeferredStreamUniform{
+                                .device_addr = (u64{1} << 63) | static_cast<u64>(ring_off),
+                                .size = size,
+                                .entry_index = entry_idx,
+                                .stage = 0,
+                                .slot = static_cast<u8>(index),
+                            });
+                            return;
                         }
                     }
                 }

@@ -960,7 +960,6 @@ public:
         u64 size{};
         u64 hash{};
         u64 creation_id{};
-        u32 stable_checks{};
     };
     Common::unordered_map<DAddr, NativeBankHash> native_indirect_hashes;
     u64 next_buffer_creation_id{1};

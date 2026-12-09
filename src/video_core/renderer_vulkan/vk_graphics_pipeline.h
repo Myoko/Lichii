@@ -317,7 +317,7 @@ public:
             u32 size;
             u32 ring_offset;
         };
-        std::array<InlineCbufSlice, 3> inline_cbuf_slices;
+        std::array<InlineCbufSlice, 6> inline_cbuf_slices;
         u64 inline_ring_end{};
         u8 inline_cbuf_count{};
         /// The buffer commands, played on GPURender as the draw's stamp.

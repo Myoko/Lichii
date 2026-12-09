@@ -1430,6 +1430,7 @@ TEST_CASE("The Xenoblade GOB selector covers XC2, DE and X",
     CHECK(VideoCommon::UsesXenobladeLutLayout(0x0400FF500E34A001ULL));
     CHECK(VideoCommon::UsesXenobladeLutLayout(0x0400453019AA8001ULL));
     CHECK(VideoCommon::UsesXenobladeLutLayout(0x0100453019AA8000ULL));
+    CHECK(VideoCommon::UsesXenobladeLutLayout(0x0400F2C0115B6001ULL));
     CHECK_FALSE(VideoCommon::UsesXenobladeLutLayout(0x0400C3F00006E000ULL));
 }
 

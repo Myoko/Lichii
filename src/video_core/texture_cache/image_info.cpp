@@ -34,6 +34,9 @@ constexpr u32 DownscaleHeightThreshold = 512;
 namespace {
 
 bool IsBlockCompressed(PixelFormat format) {
+    if (VideoCore::Surface::IsPixelFormatASTC(format)) {
+        return true;
+    }
     switch (format) {
     case PixelFormat::BC1_RGBA_UNORM:
     case PixelFormat::BC2_UNORM:

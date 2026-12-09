@@ -793,24 +793,6 @@ private:
         bool operator==(const CleanInvalGens&) const = default;
     };
     CleanInvalGens clean_inval_gens{};
-    struct AcceptedBlitEntry {
-        GPUVAddr src_addr{};
-        GPUVAddr dst_addr{};
-        u64 map_serial{};
-        u64 gen{};
-        u32 src_w{};
-        u32 src_h{};
-        u32 dst_w{};
-        u32 dst_h{};
-        u32 src_fmt{};
-        u32 dst_fmt{};
-        u8 src_lin{};
-        u8 dst_lin{};
-        bool must_accel{};
-    };
-    std::array<AcceptedBlitEntry, 16> accepted_blits{};
-    u32 accepted_blits_cursor{};
-    std::atomic<u64> accepted_blits_gen{1};
     struct CleanInvalEntry {
         DAddr page{};
         u32 epoch{};

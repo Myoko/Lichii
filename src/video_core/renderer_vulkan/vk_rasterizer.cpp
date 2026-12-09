@@ -3270,12 +3270,15 @@ bool RasterizerVulkan::TryUnlendClear(u32 layer_count) {
             .view = maxwell3d->render_view_writes->Pack(*maxwell3d, true),
             .layer_count = layer_count,
         };
-        // The packet raised the forwarded flags: GPURender consumes them on the view. Shaders
-        // stays: the back's next pipeline lookup consumes it (ShaderCache::RefreshStages), and a
-        // clear runs none, so dropping it kept the previous draw's shaders.
+        // The packet raised the forwarded flags: GPURender consumes them on the view. Shaders,
+        // VertexBuffers and VertexInput stay on the back: the next draw's pipeline lookup,
+        // BufferCache::UpdateVertexBuffers and SetVertexRepackLayout consume them there, and a
+        // clear runs none of those, so dropping them kept stale shaders or vertex buffers.
         static const View::Flags taken = [] {
             View::Flags flags = View::Forwarded();
             flags.reset(VideoCommon::Dirty::Shaders);
+            flags.reset(VideoCommon::Dirty::VertexBuffers);
+            flags.reset(Dirty::VertexInput);
             return flags;
         }();
         maxwell3d->dirty.flags &= ~taken;
@@ -5401,14 +5404,6 @@ void RasterizerVulkan::UnmapMemory(DAddr addr, u64 size) {
 }
 
 void RasterizerVulkan::ModifyGPUMemory(size_t as_id, GPUVAddr addr, u64 size) {
-    if (VideoCommon::GpuSplit::LendsToRender() &&
-        PostRenderOp(VideoCommon::GpuSplit::PostedOp::FlushCommands, [this, as_id, addr, size] {
-            std::scoped_lock lock{texture_cache.mutex};
-            texture_cache.UnmapGPUMemory(as_id, addr, size);
-        })) {
-        buffer_cache.UnmapGPUMemory(as_id, addr, size);
-        return;
-    }
     RENDER_LEND(ModifyGPUMemory(as_id, addr, size))
     {
         std::scoped_lock lock{texture_cache.mutex};
@@ -6510,65 +6505,9 @@ bool RasterizerVulkan::HasDrawTransformFeedback() {
 bool RasterizerVulkan::AccelerateSurfaceCopy(const Tegra::Engines::Fermi2D::Surface& src,
                                              const Tegra::Engines::Fermi2D::Surface& dst,
                                              const Tegra::Engines::Fermi2D::Config& copy_config) {
-    const bool back_lends = VideoCommon::GpuSplit::LendsToRender();
-    const u64 blit_gen = accepted_blits_gen.load(std::memory_order_acquire);
-    const u64 map_serial = gpu_memory != nullptr ? gpu_memory->MapSerial() : 0;
-    const GPUVAddr src_addr = src.Address();
-    const GPUVAddr dst_addr = dst.Address();
-    if (back_lends && maxwell3d != nullptr && gpu_memory != nullptr) {
-        bool cached_hit = false;
-        for (const auto& e : accepted_blits) {
-            if (e.gen == blit_gen && e.map_serial == map_serial && e.src_addr == src_addr &&
-                e.dst_addr == dst_addr && e.src_w == src.width && e.src_h == src.height &&
-                e.dst_w == dst.width && e.dst_h == dst.height &&
-                e.src_fmt == static_cast<u32>(src.format) &&
-                e.dst_fmt == static_cast<u32>(dst.format) &&
-                e.src_lin == static_cast<u8>(src.linear) &&
-                e.dst_lin == static_cast<u8>(dst.linear) &&
-                e.must_accel == copy_config.must_accelerate) {
-                cached_hit = true;
-                break;
-            }
-        }
-        if (cached_hit &&
-            PostRenderOp(VideoCommon::GpuSplit::PostedOp::FlushCommands,
-                         [this, src, dst, copy_config] {
-                             std::scoped_lock lock{texture_cache.mutex};
-                             if (!texture_cache.BlitImage(dst, src, copy_config)) [[unlikely]] {
-                                 accepted_blits_gen.fetch_add(1, std::memory_order_release);
-                                 static std::atomic<u32> warned{};
-                                 if (warned.fetch_add(1, std::memory_order_relaxed) < 8) {
-                                     LOG_WARNING(Render_Vulkan,
-                                                 "Posted AccelerateSurfaceCopy returned false");
-                                 }
-                             }
-                         })) {
-            return true;
-        }
-    }
-    const bool result = [&] {
-        RENDER_LEND_RESULT(AccelerateSurfaceCopy(src, dst, copy_config))
-        std::scoped_lock lock{texture_cache.mutex};
-        return texture_cache.BlitImage(dst, src, copy_config);
-    }();
-    if (result && back_lends && gpu_memory != nullptr) {
-        accepted_blits[accepted_blits_cursor++ & (accepted_blits.size() - 1)] = AcceptedBlitEntry{
-            .src_addr = src_addr,
-            .dst_addr = dst_addr,
-            .map_serial = map_serial,
-            .gen = blit_gen,
-            .src_w = src.width,
-            .src_h = src.height,
-            .dst_w = dst.width,
-            .dst_h = dst.height,
-            .src_fmt = static_cast<u32>(src.format),
-            .dst_fmt = static_cast<u32>(dst.format),
-            .src_lin = static_cast<u8>(src.linear),
-            .dst_lin = static_cast<u8>(dst.linear),
-            .must_accel = copy_config.must_accelerate,
-        };
-    }
-    return result;
+    RENDER_LEND_RESULT(AccelerateSurfaceCopy(src, dst, copy_config))
+    std::scoped_lock lock{texture_cache.mutex};
+    return texture_cache.BlitImage(dst, src, copy_config);
 }
 
 bool RasterizerVulkan::UsesNvidiaDlss() const {
@@ -6928,43 +6867,6 @@ AccelerateDMA::AccelerateDMA(BufferCache& buffer_cache_, TextureCache& texture_c
     : buffer_cache{buffer_cache_}, texture_cache{texture_cache_}, scheduler{scheduler_} {}
 
 bool AccelerateDMA::BufferClear(GPUVAddr src_address, u64 amount, u32 value) {
-    if (VideoCommon::GpuSplit::LendsToRender()) {
-        auto& split = VideoCommon::GpuSplit::Get();
-        if (split.Posts(VideoCommon::GpuSplit::PostedOp::FlushCommands)) {
-            VideoCommon::CommandArena cmds;
-            bool cleared = false;
-            bool fallback_list = false;
-            u64 stamp = 0;
-            {
-                std::scoped_lock lock{buffer_cache.mutex};
-                const auto* const gpu_mem = buffer_cache.GpuMemory();
-                const auto cpu_dst = gpu_mem ? gpu_mem->GpuToCpuAddress(src_address) : std::nullopt;
-                const u64 bytes = amount * sizeof(u32);
-                if (!cpu_dst || !buffer_cache.IsRegionRegistered(*cpu_dst, bytes)) {
-                    return false;
-                }
-                if (buffer_cache.Nx2IsListPageRange(*cpu_dst, bytes)) {
-                    fallback_list = true;
-                } else {
-                    const BufferArena::Collect collect{cmds};
-                    const BufferArena::SideScope side;
-                    cleared = buffer_cache.DMAClear(src_address, amount, value);
-                    if (cleared) {
-                        stamp = buffer_cache.runtime.Arena().CloseCollected();
-                    }
-                }
-            }
-            if (!fallback_list) {
-                if (cleared) {
-                    split.PostOp(VideoCommon::GpuSplit::PostedOp::FlushCommands,
-                                 [this, cmds = std::move(cmds), stamp] {
-                                     buffer_cache.runtime.Arena().PlayCollected(cmds, stamp);
-                                 });
-                }
-                return cleared;
-            }
-        }
-    }
     RENDER_LEND_RESULT(BufferClear(src_address, amount, value))
     std::scoped_lock lock{buffer_cache.mutex};
     buffer_cache.Nx2CollectListCopies(true);
