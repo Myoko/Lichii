@@ -3224,6 +3224,14 @@ Takes effect after restarting the game.</source>
         <translation>GPU 渲染线程在 GPU 后端线程之外录制 Vulkan 命令，因此在 Switch 2 游戏上两者并行运行。
 重启游戏后生效。</translation>
     </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -26280,6 +26288,14 @@ Restore defaults</source>
     <message>
         <source>Select game folder</source>
         <translation>选择游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
     </message>
 </context>
 <context>
@@ -66042,6 +66058,14 @@ Debug Message: </source>
         <translation>无法在公开大厅中公布房间。要公开创建房间，必须在“设置 › 通用 › 网络”中配置有效的 Eden 账号。如果不想在公开大厅中发布房间，请改选“不公开”。
 调试信息：</translation>
     </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -77857,6 +77881,14 @@ Install them anyway?</source>
 Takes effect after restarting the game.</source>
         <translation>GPU 渲染线程在 GPU 后端线程之外录制 Vulkan 命令，因此在 Switch 2 游戏上两者并行运行。
 重启游戏后生效。</translation>
+    </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
     </message>
 </context>
 <context>
@@ -103193,6 +103225,14 @@ You can change this in Settings › Graphics › Advanced › Shaders.</source>
 Debug Message: </source>
         <translation>无法在公开大厅中公布房间。要公开创建房间，必须在“设置 › 通用 › 网络”中配置有效的 Eden 账号。如果不想在公开大厅中发布房间，请改选“不公开”。
 调试信息：</translation>
+    </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
     </message>
 </context>
 <context>
@@ -142158,6 +142198,14 @@ You can change this in Settings › Graphics › Advanced › Shaders.</source>
     <message>
         <source>OpenGL SPIR-V (Switch 1 only, experimental, AMD/Mesa only)</source>
         <translation>OpenGL SPIR-V（仅 Switch 1，实验性，仅 AMD/Mesa）</translation>
+    </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
     </message>
 </context>
 <context>
@@ -302822,6 +302870,28 @@ Install them anyway?</source>
     <message>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ConfigureGraphics</name>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
+    </message>
+</context>
+<context>
+    <name>GraphicsPage</name>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+        <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
     </message>
 </context>
 </TS>
