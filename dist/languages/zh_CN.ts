@@ -20595,6 +20595,10 @@ Takes effect after restarting the game.</source>
         <source>Not in your library</source>
         <translation>不在你的游戏库中</translation>
     </message>
+    <message>
+        <source>In games Nextendo supports, it uses the Normal CPU clock and turns off Sync core speed, even offline. Turn Nextendo off and restart the game to use your clock settings.</source>
+        <translation>在 Nextendo 支持的游戏中，它会使用“正常”CPU 时钟并关闭“同步核心速度”，即使离线也是如此。关闭 Nextendo 并重启游戏即可使用你的时钟设置。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -40231,6 +40235,10 @@ Restore defaults</source>
 Connect to a network and try again.</source>
         <translation>未找到具有 IPv4 地址的网络适配器。
 请连接网络后重试。</translation>
+    </message>
+    <message>
+        <source>In games Nextendo supports, it uses the Normal CPU clock and turns off Sync core speed, even offline. Turn Nextendo off and restart the game to use your clock settings.</source>
+        <translation>在 Nextendo 支持的游戏中，它会使用“正常”CPU 时钟并关闭“同步核心速度”，即使离线也是如此。关闭 Nextendo 并重启游戏即可使用你的时钟设置。</translation>
     </message>
 </context>
 <context>
@@ -111822,6 +111830,10 @@ To: %2</source>
         <source>Not in your library</source>
         <translation>不在你的游戏库中</translation>
     </message>
+    <message>
+        <source>In games Nextendo supports, it uses the Normal CPU clock and turns off Sync core speed, even offline. Turn Nextendo off and restart the game to use your clock settings.</source>
+        <translation>在 Nextendo 支持的游戏中，它会使用“正常”CPU 时钟并关闭“同步核心速度”，即使离线也是如此。关闭 Nextendo 并重启游戏即可使用你的时钟设置。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -138764,6 +138776,10 @@ Takes effect after restarting the game.</source>
     <message>
         <source>Not in your library</source>
         <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>In games Nextendo supports, it uses the Normal CPU clock and turns off Sync core speed, even offline. Turn Nextendo off and restart the game to use your clock settings.</source>
+        <translation>在 Nextendo 支持的游戏中，它会使用“正常”CPU 时钟并关闭“同步核心速度”，即使离线也是如此。关闭 Nextendo 并重启游戏即可使用你的时钟设置。</translation>
     </message>
 </context>
 <context>
@@ -270557,6 +270573,10 @@ Takes effect after restarting the game.</source>
     <message>
         <source>Not in your library</source>
         <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <source>In games Nextendo supports, it uses the Normal CPU clock and turns off Sync core speed, even offline. Turn Nextendo off and restart the game to use your clock settings.</source>
+        <translation>在 Nextendo 支持的游戏中，它会使用“正常”CPU 时钟并关闭“同步核心速度”，即使离线也是如此。关闭 Nextendo 并重启游戏即可使用你的时钟设置。</translation>
     </message>
 </context>
 <context>
