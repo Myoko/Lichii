@@ -27,6 +27,7 @@
 #include <fmt/format.h>
 
 #include "video_core/renderer_vulkan/renderer_vulkan.h"
+#include "video_core/renderer_vulkan/vertex_repack.h"
 
 #include "common/alignment.h"
 #include "common/assert.h"
@@ -2343,16 +2344,25 @@ bool RasterizerVulkan::TryUnlendDraw(bool is_indexed, u32 instance_count) {
         auto& flags = maxwell3d->dirty.flags;
         if (flags[Dirty::VertexInput] || flags[VideoCommon::Dirty::VertexBuffers] ||
             dyn_vi != last_repack_dynamic_input || maxwell3d != last_repack_engine) {
+            const u32 next_mask =
+                buffer_cache_runtime.ComputeVertexRepackMask(maxwell3d->regs, dyn_vi);
+            const auto plan = PlanUnlentVertexRepackUpdate(
+                buffer_cache_runtime.VertexRepackBindingsMask(), next_mask);
+            if (plan.lend) {
+                return lend(Reason::Repack);
+            }
             last_repack_dynamic_input = dyn_vi;
             last_repack_engine = maxwell3d;
-            const u32 repack_dirty =
-                buffer_cache_runtime.SetVertexRepackLayout(maxwell3d->regs, dyn_vi);
-            if (repack_dirty) {
-                flags[VideoCommon::Dirty::VertexBuffers] = true;
-                flags[Dirty::VertexInput] = true;
-                for (u32 binding = 0; binding < 32; ++binding) {
-                    if (repack_dirty & (1U << binding)) {
-                        flags[VideoCommon::Dirty::VertexBuffer0 + binding] = true;
+            if (plan.clear_mask) {
+                const u32 repack_dirty =
+                    buffer_cache_runtime.SetVertexRepackLayout(maxwell3d->regs, dyn_vi);
+                if (repack_dirty) {
+                    flags[VideoCommon::Dirty::VertexBuffers] = true;
+                    flags[Dirty::VertexInput] = true;
+                    for (u32 binding = 0; binding < 32; ++binding) {
+                        if (repack_dirty & (1U << binding)) {
+                            flags[VideoCommon::Dirty::VertexBuffer0 + binding] = true;
+                        }
                     }
                 }
             }
@@ -3308,14 +3318,15 @@ bool RasterizerVulkan::TryUnlendClear(u32 layer_count) {
             .layer_count = layer_count,
         };
         // The packet raised the forwarded flags: GPURender consumes them on the view. Shaders,
-        // VertexBuffers and VertexInput stay on the back: the next draw's pipeline lookup,
-        // BufferCache::UpdateVertexBuffers and SetVertexRepackLayout consume them there, and a
-        // clear runs none of those, so dropping them kept stale shaders or vertex buffers.
+        // VertexBuffers, VertexInput and ViewportSwizzles stay on the back: the next draw's
+        // pipeline lookup, BufferCache::UpdateVertexBuffers and SetVertexRepackLayout consume them
+        // there, and a clear runs none of those, so dropping them kept stale state.
         static const View::Flags taken = [] {
             View::Flags flags = View::Forwarded();
             flags.reset(VideoCommon::Dirty::Shaders);
             flags.reset(VideoCommon::Dirty::VertexBuffers);
             flags.reset(Dirty::VertexInput);
+            flags.reset(Dirty::ViewportSwizzles);
             return flags;
         }();
         maxwell3d->dirty.flags &= ~taken;
@@ -4717,6 +4728,7 @@ void RasterizerVulkan::FlushRegion(DAddr addr, u64 size, VideoCommon::CacheType 
                 }
             }
             if (clean && True(which & CacheType::QueryCache)) {
+                split.GuardPendingPayload(addr, size);
                 clean = !query_cache.page_filter.Any(addr, size);
             }
         }
@@ -5577,6 +5589,9 @@ void RasterizerVulkan::KickPendingFences() {
 
 void RasterizerVulkan::FlushQueryResults(DAddr addr, u64 size) {
     using VideoCommon::GpuSplit;
+    if (addr != 0 && size != 0) {
+        GpuSplit::Get().GuardPendingPayload(addr, size);
+    }
     // EDEN_NX2_RENDER_POST_QUERY: SemiFlushRegion does nothing on pages no report was registered
     // on, and the back sees every mark: lent reports mark them with the back parked, posted ones
     // are marked by the back before they are posted. The filter is never cleared.
@@ -6515,6 +6530,9 @@ void RasterizerVulkan::TickFrameBackFull() {
 }
 
 void RasterizerVulkan::TickFrameBackLight() {
+    OnBackFrameBoundary();
+    buffer_cache_runtime.Nx2Slots().LandDone(
+        std::bind_front(&RasterizerVulkan::Nx2LandOwedWord, this));
     bool need_full = VideoCore::Nx2Debug::HasRequests();
     if (!need_full) {
         std::scoped_lock lock{buffer_cache.mutex};

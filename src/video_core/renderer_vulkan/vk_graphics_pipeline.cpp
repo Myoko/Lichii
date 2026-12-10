@@ -1212,30 +1212,34 @@ void GraphicsPipeline::ConfigureBack(bool is_indexed, BackHalf& half,
             if (cur_size != snap.size || cur_addr != snap.gpu_addr) {
                 return false;
             }
-            if ((check_writes || gpu_changed) && cur_size != 0 && snap.watch_size != 0) {
-                if (!snap.single_page) {
+            if (cur_size != 0 && snap.watch_size != 0) {
+                if (!snap.single_page ||
+                    !gpu_memory->IsDeviceRangeCached(snap.dev_addr, snap.watch_size)) {
                     return false;
                 }
-                const DAddr c_begin = snap.dev_addr;
-                const DAddr c_end = c_begin + snap.watch_size;
-                if (gpu_changed && Tegra::Nx2MayBeGpuWritten(c_begin, snap.watch_size)) {
-                    return false;
-                }
-                if (!no_tracked_writes &&
-                    !buffer_cache.CleanSince(ext_cpu_serial, saved_tracked, c_begin,
-                                             snap.watch_size)) {
-                    return false;
-                }
-                if (!no_cb_writes) {
-                    if (consecutive_delta) {
-                        for (u32 w = 0; w < delta->num_device_writes; ++w) {
-                            if (delta->device_begin[w] < c_end && c_begin < delta->device_end[w]) {
-                                return false;
-                            }
-                        }
-                    } else if (!VideoCommon::Nx2FastDraw::DeviceWritesCleanSince(saved_cb, c_begin,
-                                                                                  c_end)) {
+                if (check_writes || gpu_changed) {
+                    const DAddr c_begin = snap.dev_addr;
+                    const DAddr c_end = c_begin + snap.watch_size;
+                    if (gpu_changed && Tegra::Nx2MayBeGpuWritten(c_begin, snap.watch_size)) {
                         return false;
+                    }
+                    if (!no_tracked_writes &&
+                        !buffer_cache.CleanSince(ext_cpu_serial, saved_tracked, c_begin,
+                                                 snap.watch_size)) {
+                        return false;
+                    }
+                    if (!no_cb_writes) {
+                        if (consecutive_delta) {
+                            for (u32 w = 0; w < delta->num_device_writes; ++w) {
+                                if (delta->device_begin[w] < c_end &&
+                                    c_begin < delta->device_end[w]) {
+                                    return false;
+                                }
+                            }
+                        } else if (!VideoCommon::Nx2FastDraw::DeviceWritesCleanSince(
+                                       saved_cb, c_begin, c_end)) {
+                            return false;
+                        }
                     }
                 }
             }
@@ -1256,14 +1260,12 @@ void GraphicsPipeline::ConfigureBack(bool is_indexed, BackHalf& half,
                    ssbo_back_cache.sync_serial == sync_serial &&
                    (!ssbo_has_indirect || !buffer_cache.Nx2HasOwed())) {
             const bool gpu_changed = ssbo_back_cache.gpu_serial != gpu_serial;
-            const bool check_writes = ssbo_back_cache.cb_write_serial != cb_write_serial ||
-                                      ssbo_back_cache.tracked_write_serial != tracked_write_serial;
             if ((!ssbo_has_indirect || !gpu_changed) &&
                 cbufs_unchanged(ssbo_back_cache.cbufs, ssbo_back_cache.gpu_serial,
                                 ssbo_back_cache.tracked_write_serial,
                                 ssbo_back_cache.cb_write_serial,
                                 ssbo_back_cache.draw_generation)) {
-                if (!ssbo_has_indirect || !check_writes ||
+                if (!ssbo_has_indirect ||
                     buffer_cache.AllGraphicsStorageCleanSince(
                         ext_cpu_serial, ssbo_back_cache.tracked_write_serial,
                         ssbo_back_cache.cb_write_serial)) {
@@ -1351,28 +1353,23 @@ void GraphicsPipeline::ConfigureBack(bool is_indexed, BackHalf& half,
     bool cache_hit = false;
     if (num_image_elements != 0 && back_cache.valid && back_cache.engine == maxwell3d &&
         back_cache.memory == gpu_memory && back_cache.channel_id == channel_id &&
-        back_cache.host_serial == host_serial && back_cache.deletions == deletions &&
-        back_cache.ext_cpu_serial == ext_cpu_serial && back_cache.sync_serial == sync_serial &&
+        back_cache.host_serial == host_serial && back_cache.map_serial == map_serial &&
+        back_cache.deletions == deletions && back_cache.ext_cpu_serial == ext_cpu_serial &&
+        back_cache.sync_serial == sync_serial &&
         (!back_has_indirect_reads || !buffer_cache.Nx2HasOwed())) {
         const bool gpu_changed = back_cache.gpu_serial != gpu_serial;
-        const bool no_cb_writes = back_cache.cb_write_serial == cb_write_serial;
-        const bool no_tracked_writes = back_cache.tracked_write_serial == tracked_write_serial;
         const bool can_check_indirect =
-            !back_has_indirect_reads ||
-            (!gpu_changed && ((no_cb_writes && no_tracked_writes) || same_ssbo_pipeline));
+            !back_has_indirect_reads || (!gpu_changed && same_ssbo_pipeline);
         if (can_check_indirect &&
             cbufs_unchanged(back_cache.cbufs, back_cache.gpu_serial,
                             back_cache.tracked_write_serial, back_cache.cb_write_serial,
                             back_cache.draw_generation)) {
             cache_hit = true;
-            const bool check_writes = !no_cb_writes || !no_tracked_writes;
-            if (check_writes && back_has_indirect_reads) {
-                if (!same_ssbo_pipeline ||
-                    !buffer_cache.AllGraphicsStorageCleanSince(
-                        ext_cpu_serial, back_cache.tracked_write_serial,
-                        back_cache.cb_write_serial)) {
-                    cache_hit = false;
-                }
+            if (back_has_indirect_reads &&
+                !buffer_cache.AllGraphicsStorageCleanSince(ext_cpu_serial,
+                                                           back_cache.tracked_write_serial,
+                                                           back_cache.cb_write_serial)) {
+                cache_hit = false;
             }
         }
     }
@@ -1673,6 +1670,7 @@ void GraphicsPipeline::ConfigureBack(bool is_indexed, BackHalf& half,
         back_cache.memory = gpu_memory;
         back_cache.channel_id = channel_id;
         back_cache.host_serial = host_serial;
+        back_cache.map_serial = map_serial;
         back_cache.deletions = deletions;
         back_cache.ext_cpu_serial = ext_cpu_serial;
         back_cache.tracked_write_serial = tracked_write_serial;
@@ -1751,11 +1749,15 @@ bool GraphicsPipeline::ConfigureRender(BackHalf& half,
         Profile::Scope scope{Profile::Zone::SyncDescriptors};
         texture_cache.SynchronizeDescriptors(false);
     }
-    if (!half.stream_uniforms.empty()) {
-        buffer_cache.runtime.ResolveDeferredUniforms(
-            half.channel_id, half.stream_uniforms, half.entries, uses_descriptor_buffer,
-            buffer_cache.DeviceMemory(), buffer_cache.runtime.RenderInlineSpan());
-    }
+    u64 uniform_resolve_tick{};
+    const auto resolve_deferred_uniforms = [&] {
+        if (!half.stream_uniforms.empty()) {
+            uniform_resolve_tick = scheduler.CurrentTick();
+            buffer_cache.runtime.ResolveDeferredUniforms(
+                half.channel_id, half.stream_uniforms, half.entries, uses_descriptor_buffer,
+                buffer_cache.DeviceMemory(), buffer_cache.runtime.RenderInlineSpan());
+        }
+    };
     boost::container::small_vector<u32, 64> local_handles;
     if (half.handles_deferred) {
         Profile::Scope scope{Profile::Zone::ReadHandles};
@@ -1884,8 +1886,8 @@ bool GraphicsPipeline::ConfigureRender(BackHalf& half,
     const auto& regs{view.regs};
     const bool via_header_index{regs.sampler_binding == Maxwell::SamplerBinding::ViaHeaderBinding};
     const bool can_cache_images = !unlend_images && !separate_set_layout &&
-                                  num_image_elements > 0 && num_image_elements <= 32 &&
-                                  handles_span.size() <= 32 &&
+                                  num_image_elements > 0 && num_image_elements == num_textures &&
+                                  num_image_elements <= 32 && handles_span.size() <= 32 &&
                                   texture_cache.GetRuntime().OcarinaFsrLodBias() == 0.0f;
     u64 handle_hash{};
     size_t cache_bucket{};
@@ -1955,6 +1957,7 @@ bool GraphicsPipeline::ConfigureRender(BackHalf& half,
             guest_descriptor_queue.Acquire(scheduler, num_descriptor_entries,
                                            uses_descriptor_buffer);
         }
+        resolve_deferred_uniforms();
         const DescriptorUpdateEntry* entries{half.entries.data()};
         for (size_t stage = 0; stage < NUM_STAGES; ++stage) {
             if (!stages_present[stage]) {
@@ -2057,6 +2060,7 @@ bool GraphicsPipeline::ConfigureRender(BackHalf& half,
             guest_descriptor_queue.Acquire(scheduler, num_descriptor_entries,
                                            uses_descriptor_buffer);
         }
+        resolve_deferred_uniforms();
         const VideoCommon::SamplerId* samplers_it{samplers.data()};
         const VideoCommon::ImageViewInOut* views_it{views.data()};
         const DescriptorUpdateEntry* entries{half.entries.data()};
@@ -2159,6 +2163,10 @@ bool GraphicsPipeline::ConfigureRender(BackHalf& half,
              texture_cache.SamplesRenderTarget(view_span))) {
             scheduler.RequestOutsideRenderPassOperationContext();
         }
+    }
+    if (!half.stream_uniforms.empty() && scheduler.CurrentTick() != uniform_resolve_tick)
+        [[unlikely]] {
+        buffer_cache.runtime.ExtendRenderUniformsTick(uniform_resolve_tick);
     }
     if (IsBuilt() && (!pipeline || build->Failed())) {
         return false;
