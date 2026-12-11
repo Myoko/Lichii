@@ -3232,6 +3232,66 @@ Takes effect after restarting the game.</source>
         <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
         <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
     </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -20598,6 +20658,66 @@ Takes effect after restarting the game.</source>
     <message>
         <source>In games Nextendo supports, it uses the Normal CPU clock and turns off Sync core speed, even offline. Turn Nextendo off and restart the game to use your clock settings.</source>
         <translation>在 Nextendo 支持的游戏中，它会使用“正常”CPU 时钟并关闭“同步核心速度”，即使离线也是如此。关闭 Nextendo 并重启游戏即可使用你的时钟设置。</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
     </message>
 </context>
 <context>
@@ -46561,6 +46681,66 @@ To: %2</source>
         <source>The local profile that signs in</source>
         <translation>用于登录的本地配置档</translation>
     </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -71284,6 +71464,134 @@ Debug Message: </source>
         <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
         <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
     </message>
+    <message>
+        <source>&amp;Export Settings...</source>
+        <translation>&amp;导出设置…</translation>
+    </message>
+    <message>
+        <source>&amp;Import Settings...</source>
+        <translation>&amp;导入设置…</translation>
+    </message>
+    <message>
+        <source>&amp;Undo Settings Import</source>
+        <translation>&amp;撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Export Settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1)</source>
+        <translation>Lichii 设置 (*.%1)</translation>
+    </message>
+    <message>
+        <source>Import Settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1);;All files (*)</source>
+        <translation>Lichii 设置 (*.%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>No nightly build is published yet. Try again later, or switch the update channel back to Stable.</source>
+        <translation>尚未发布 Nightly 构建。请稍后再试，或将更新通道切回 Stable。</translation>
+    </message>
+    <message>
+        <source>Export settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Export...</source>
+        <translation>导出…</translation>
+    </message>
+    <message>
+        <source>Save your settings to one file, then import it into a new Lichii install or on another PC.</source>
+        <translation>将你的设置保存为一个文件，然后导入到新的 Lichii 安装或其他电脑。</translation>
+    </message>
+    <message>
+        <source>Settings exported</source>
+        <translation>设置已导出</translation>
+    </message>
+    <message>
+        <source>Your settings are saved in this file:</source>
+        <translation>你的设置已保存到此文件：</translation>
+    </message>
+    <message>
+        <source>To use them, open Tools › Import Settings... in the other Lichii and pick this file.</source>
+        <translation>要使用它们，请在另一个 Lichii 中打开“工具 › 导入设置…”，然后选择此文件。</translation>
+    </message>
+    <message>
+        <source>A settings file can&apos;t be read, so nothing was exported. The log names the file.</source>
+        <translation>无法读取某个设置文件，因此未导出任何内容。日志中给出了该文件名。</translation>
+    </message>
+    <message>
+        <source>The settings could not be saved to %1. Pick another folder.</source>
+        <translation>无法将设置保存到 %1。请选择其他文件夹。</translation>
+    </message>
+    <message>
+        <source>Import settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>This file comes from a newer Lichii (%1) and uses a settings format this build can&apos;t read (format %2; this build reads up to format %3). Update Lichii, then import it again.
+
+Your settings did not change.</source>
+        <translation>此文件来自更新版本的 Lichii（%1），使用了本构建无法读取的设置格式（格式 %2；本构建最高支持格式 %3）。请更新 Lichii 后重新导入。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>This file is not a Lichii settings file, or it is damaged.
+
+Your settings did not change.</source>
+        <translation>此文件不是 Lichii 设置文件，或已损坏。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>Folders this PC doesn&apos;t have</source>
+        <translation>本机不存在的文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii keeps a copy of your current settings: Tools › Undo Settings Import puts them back.</source>
+        <translation>Lichii 会保留当前设置的副本：使用“工具 › 撤销设置导入”即可恢复。</translation>
+    </message>
+    <message>
+        <source>Folders inside the other install&apos;s Lichii folders use this install&apos;s instead. </source>
+        <translation>另一个安装的 Lichii 文件夹内的子文件夹会改用本安装的。</translation>
+    </message>
+    <message>
+        <source>Settings imported</source>
+        <translation>设置已导入</translation>
+    </message>
+    <message>
+        <source>A few settings, such as the language, apply the next time Lichii starts. To go back, use Tools › Undo Settings Import.</source>
+        <translation>少数设置（例如语言）会在下次启动 Lichii 时生效。要返回，请使用“工具 › 撤销设置导入”。</translation>
+    </message>
+    <message>
+        <source>Lichii now uses the imported settings.</source>
+        <translation>Lichii 现在使用导入的设置。</translation>
+    </message>
+    <message>
+        <source>The settings could not be imported: a current settings file can&apos;t be copied, or the new ones can&apos;t be written. Your settings are as they were; the log has the details.</source>
+        <translation>无法导入设置：无法复制当前设置文件，或无法写入新设置。你的设置保持原样；详情见日志。</translation>
+    </message>
+    <message>
+        <source>Undo settings import</source>
+        <translation>撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Put back the settings you had before the last import? Changes made since the import are lost.</source>
+        <translation>恢复上次导入之前的设置吗？导入后所做的更改将会丢失。</translation>
+    </message>
+    <message>
+        <source>Your settings from before the import are back.</source>
+        <translation>已恢复导入前的设置。</translation>
+    </message>
+    <message>
+        <source>The previous settings could not be put back; the log has the details.</source>
+        <translation>无法恢复之前的设置；详情见日志。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -83108,6 +83416,138 @@ Takes effect after restarting the game.</source>
         <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
         <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
     </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>&amp;Export Settings...</source>
+        <translation>&amp;导出设置…</translation>
+    </message>
+    <message>
+        <source>&amp;Import Settings...</source>
+        <translation>&amp;导入设置…</translation>
+    </message>
+    <message>
+        <source>&amp;Undo Settings Import</source>
+        <translation>&amp;撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Import Settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1);;All files (*)</source>
+        <translation>Lichii 设置 (*.%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Lichii · nightly %1</source>
+        <translation>Lichii · nightly %1</translation>
+    </message>
+    <message>
+        <source>Switch to Nightly</source>
+        <translation>切换到 Nightly</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest nightly: an untested build of nx2 that can break games or settings. Use Stable again to go back.</source>
+        <translation>你正在运行 %1。%2 是最新的 nightly：未经测试的 nx2 构建，可能破坏游戏或设置。再次使用 Stable 即可返回。</translation>
+    </message>
+    <message>
+        <source>Install the nightly build?</source>
+        <translation>安装 nightly 构建吗？</translation>
+    </message>
+    <message>
+        <source>Switch to Stable</source>
+        <translation>切换到 Stable</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest stable release. It can be older than your build, so installing it may remove fixes and features you have now.</source>
+        <translation>你正在运行 %1。%2 是最新的稳定版。它可能比你的构建更旧，因此安装它可能会移除你现有的修复和功能。</translation>
+    </message>
+    <message>
+        <source>Install %1 even if it is older?</source>
+        <translation>仍要安装较旧的 %1 吗？</translation>
+    </message>
+    <message>
+        <source>%1 is available. Nightly builds are untested.</source>
+        <translation>%1 可用。Nightly 构建未经测试。</translation>
+    </message>
+    <message>
+        <source>Could not unpack the update.</source>
+        <translation>无法解压更新。</translation>
+    </message>
+    <message>
+        <source>The download does not hold a Lichii package.</source>
+        <translation>下载内容不包含 Lichii 安装包。</translation>
+    </message>
+    <message>
+        <source>Could not replace the files in %1. Your installation was not changed.</source>
+        <translation>无法替换 %1 中的文件。你的安装未更改。</translation>
+    </message>
+    <message>
+        <source>The new version is installed. Help › Restore Previous Version brings back this one. Restart now?</source>
+        <translation>新版本已安装。使用“帮助 › 恢复上一版本”可回到当前版本。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
+        <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -90044,6 +90484,58 @@ Restart now?</source>
     <message>
         <source>ghost</source>
         <translation>ghost</translation>
+    </message>
+    <message>
+        <source>Lichii · nightly %1</source>
+        <translation>Lichii · nightly %1</translation>
+    </message>
+    <message>
+        <source>Switch to Nightly</source>
+        <translation>切换到 Nightly</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest nightly: an untested build of nx2 that can break games or settings. Use Stable again to go back.</source>
+        <translation>你正在运行 %1。%2 是最新的 nightly：未经测试的 nx2 构建，可能破坏游戏或设置。再次使用 Stable 即可返回。</translation>
+    </message>
+    <message>
+        <source>Install the nightly build?</source>
+        <translation>安装 nightly 构建吗？</translation>
+    </message>
+    <message>
+        <source>Switch to Stable</source>
+        <translation>切换到 Stable</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest stable release. It can be older than your build, so installing it may remove fixes and features you have now.</source>
+        <translation>你正在运行 %1。%2 是最新的稳定版。它可能比你的构建更旧，因此安装它可能会移除你现有的修复和功能。</translation>
+    </message>
+    <message>
+        <source>Install %1 even if it is older?</source>
+        <translation>仍要安装较旧的 %1 吗？</translation>
+    </message>
+    <message>
+        <source>%1 is available. Nightly builds are untested.</source>
+        <translation>%1 可用。Nightly 构建未经测试。</translation>
+    </message>
+    <message>
+        <source>Could not unpack the update.</source>
+        <translation>无法解压更新。</translation>
+    </message>
+    <message>
+        <source>The download does not hold a Lichii package.</source>
+        <translation>下载内容不包含 Lichii 安装包。</translation>
+    </message>
+    <message>
+        <source>Could not replace the files in %1. Your installation was not changed.</source>
+        <translation>无法替换 %1 中的文件。你的安装未更改。</translation>
+    </message>
+    <message>
+        <source>The new version is installed. Help › Restore Previous Version brings back this one. Restart now?</source>
+        <translation>新版本已安装。使用“帮助 › 恢复上一版本”可回到当前版本。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
+        <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
     </message>
 </context>
 <context>
@@ -111834,6 +112326,246 @@ To: %2</source>
         <source>In games Nextendo supports, it uses the Normal CPU clock and turns off Sync core speed, even offline. Turn Nextendo off and restart the game to use your clock settings.</source>
         <translation>在 Nextendo 支持的游戏中，它会使用“正常”CPU 时钟并关闭“同步核心速度”，即使离线也是如此。关闭 Nextendo 并重启游戏即可使用你的时钟设置。</translation>
     </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>&amp;Export Settings...</source>
+        <translation>&amp;导出设置…</translation>
+    </message>
+    <message>
+        <source>&amp;Import Settings...</source>
+        <translation>&amp;导入设置…</translation>
+    </message>
+    <message>
+        <source>&amp;Undo Settings Import</source>
+        <translation>&amp;撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Export Settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1)</source>
+        <translation>Lichii 设置 (*.%1)</translation>
+    </message>
+    <message>
+        <source>Import Settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1);;All files (*)</source>
+        <translation>Lichii 设置 (*.%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>No nightly build is published yet. Try again later, or switch the update channel back to Stable.</source>
+        <translation>尚未发布 Nightly 构建。请稍后再试，或将更新通道切回 Stable。</translation>
+    </message>
+    <message>
+        <source>Export settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Export...</source>
+        <translation>导出…</translation>
+    </message>
+    <message>
+        <source>Save your settings to one file, then import it into a new Lichii install or on another PC.</source>
+        <translation>将你的设置保存为一个文件，然后导入到新的 Lichii 安装或其他电脑。</translation>
+    </message>
+    <message>
+        <source>Settings exported</source>
+        <translation>设置已导出</translation>
+    </message>
+    <message>
+        <source>Your settings are saved in this file:</source>
+        <translation>你的设置已保存到此文件：</translation>
+    </message>
+    <message>
+        <source>To use them, open Tools › Import Settings... in the other Lichii and pick this file.</source>
+        <translation>要使用它们，请在另一个 Lichii 中打开“工具 › 导入设置…”，然后选择此文件。</translation>
+    </message>
+    <message>
+        <source>A settings file can&apos;t be read, so nothing was exported. The log names the file.</source>
+        <translation>无法读取某个设置文件，因此未导出任何内容。日志中给出了该文件名。</translation>
+    </message>
+    <message>
+        <source>The settings could not be saved to %1. Pick another folder.</source>
+        <translation>无法将设置保存到 %1。请选择其他文件夹。</translation>
+    </message>
+    <message>
+        <source>Import settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>This file comes from a newer Lichii (%1) and uses a settings format this build can&apos;t read (format %2; this build reads up to format %3). Update Lichii, then import it again.
+
+Your settings did not change.</source>
+        <translation>此文件来自更新版本的 Lichii（%1），使用了本构建无法读取的设置格式（格式 %2；本构建最高支持格式 %3）。请更新 Lichii 后重新导入。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>This file is not a Lichii settings file, or it is damaged.
+
+Your settings did not change.</source>
+        <translation>此文件不是 Lichii 设置文件，或已损坏。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>Folders this PC doesn&apos;t have</source>
+        <translation>本机不存在的文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii keeps a copy of your current settings: Tools › Undo Settings Import puts them back.</source>
+        <translation>Lichii 会保留当前设置的副本：使用“工具 › 撤销设置导入”即可恢复。</translation>
+    </message>
+    <message>
+        <source>Folders inside the other install&apos;s Lichii folders use this install&apos;s instead. </source>
+        <translation>另一个安装的 Lichii 文件夹内的子文件夹会改用本安装的。</translation>
+    </message>
+    <message>
+        <source>Settings imported</source>
+        <translation>设置已导入</translation>
+    </message>
+    <message>
+        <source>A few settings, such as the language, apply the next time Lichii starts. To go back, use Tools › Undo Settings Import.</source>
+        <translation>少数设置（例如语言）会在下次启动 Lichii 时生效。要返回，请使用“工具 › 撤销设置导入”。</translation>
+    </message>
+    <message>
+        <source>Lichii now uses the imported settings.</source>
+        <translation>Lichii 现在使用导入的设置。</translation>
+    </message>
+    <message>
+        <source>The settings could not be imported: a current settings file can&apos;t be copied, or the new ones can&apos;t be written. Your settings are as they were; the log has the details.</source>
+        <translation>无法导入设置：无法复制当前设置文件，或无法写入新设置。你的设置保持原样；详情见日志。</translation>
+    </message>
+    <message>
+        <source>Undo settings import</source>
+        <translation>撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Put back the settings you had before the last import? Changes made since the import are lost.</source>
+        <translation>恢复上次导入之前的设置吗？导入后所做的更改将会丢失。</translation>
+    </message>
+    <message>
+        <source>Your settings from before the import are back.</source>
+        <translation>已恢复导入前的设置。</translation>
+    </message>
+    <message>
+        <source>The previous settings could not be put back; the log has the details.</source>
+        <translation>无法恢复之前的设置；详情见日志。</translation>
+    </message>
+    <message>
+        <source>Lichii · nightly %1</source>
+        <translation>Lichii · nightly %1</translation>
+    </message>
+    <message>
+        <source>Switch to Nightly</source>
+        <translation>切换到 Nightly</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest nightly: an untested build of nx2 that can break games or settings. Use Stable again to go back.</source>
+        <translation>你正在运行 %1。%2 是最新的 nightly：未经测试的 nx2 构建，可能破坏游戏或设置。再次使用 Stable 即可返回。</translation>
+    </message>
+    <message>
+        <source>Install the nightly build?</source>
+        <translation>安装 nightly 构建吗？</translation>
+    </message>
+    <message>
+        <source>Switch to Stable</source>
+        <translation>切换到 Stable</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest stable release. It can be older than your build, so installing it may remove fixes and features you have now.</source>
+        <translation>你正在运行 %1。%2 是最新的稳定版。它可能比你的构建更旧，因此安装它可能会移除你现有的修复和功能。</translation>
+    </message>
+    <message>
+        <source>Install %1 even if it is older?</source>
+        <translation>仍要安装较旧的 %1 吗？</translation>
+    </message>
+    <message>
+        <source>%1 is available. Nightly builds are untested.</source>
+        <translation>%1 可用。Nightly 构建未经测试。</translation>
+    </message>
+    <message>
+        <source>Could not unpack the update.</source>
+        <translation>无法解压更新。</translation>
+    </message>
+    <message>
+        <source>The download does not hold a Lichii package.</source>
+        <translation>下载内容不包含 Lichii 安装包。</translation>
+    </message>
+    <message>
+        <source>Could not replace the files in %1. Your installation was not changed.</source>
+        <translation>无法替换 %1 中的文件。你的安装未更改。</translation>
+    </message>
+    <message>
+        <source>The new version is installed. Help › Restore Previous Version brings back this one. Restart now?</source>
+        <translation>新版本已安装。使用“帮助 › 恢复上一版本”可回到当前版本。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
+        <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -111913,6 +112645,14 @@ To: %2</source>
     <message numerus="yes">
         <source>%n generated frames per game frame.</source>
         <translation><numerusform>每个游戏帧生成 %n 帧</numerusform></translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
     </message>
 </context>
 <context>
@@ -129098,6 +129838,194 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Not in your library</source>
         <translation>不在你的游戏库中</translation>
     </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>&amp;Export Settings...</source>
+        <translation>&amp;导出设置…</translation>
+    </message>
+    <message>
+        <source>&amp;Import Settings...</source>
+        <translation>&amp;导入设置…</translation>
+    </message>
+    <message>
+        <source>&amp;Undo Settings Import</source>
+        <translation>&amp;撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Export Settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1)</source>
+        <translation>Lichii 设置 (*.%1)</translation>
+    </message>
+    <message>
+        <source>Import Settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1);;All files (*)</source>
+        <translation>Lichii 设置 (*.%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Export settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Export...</source>
+        <translation>导出…</translation>
+    </message>
+    <message>
+        <source>Save your settings to one file, then import it into a new Lichii install or on another PC.</source>
+        <translation>将你的设置保存为一个文件，然后导入到新的 Lichii 安装或其他电脑。</translation>
+    </message>
+    <message>
+        <source>Settings exported</source>
+        <translation>设置已导出</translation>
+    </message>
+    <message>
+        <source>Your settings are saved in this file:</source>
+        <translation>你的设置已保存到此文件：</translation>
+    </message>
+    <message>
+        <source>To use them, open Tools › Import Settings... in the other Lichii and pick this file.</source>
+        <translation>要使用它们，请在另一个 Lichii 中打开“工具 › 导入设置…”，然后选择此文件。</translation>
+    </message>
+    <message>
+        <source>Folders this PC doesn&apos;t have</source>
+        <translation>本机不存在的文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii keeps a copy of your current settings: Tools › Undo Settings Import puts them back.</source>
+        <translation>Lichii 会保留当前设置的副本：使用“工具 › 撤销设置导入”即可恢复。</translation>
+    </message>
+    <message>
+        <source>Folders inside the other install&apos;s Lichii folders use this install&apos;s instead. </source>
+        <translation>另一个安装的 Lichii 文件夹内的子文件夹会改用本安装的。</translation>
+    </message>
+    <message>
+        <source>Settings imported</source>
+        <translation>设置已导入</translation>
+    </message>
+    <message>
+        <source>A few settings, such as the language, apply the next time Lichii starts. To go back, use Tools › Undo Settings Import.</source>
+        <translation>少数设置（例如语言）会在下次启动 Lichii 时生效。要返回，请使用“工具 › 撤销设置导入”。</translation>
+    </message>
+    <message>
+        <source>Lichii now uses the imported settings.</source>
+        <translation>Lichii 现在使用导入的设置。</translation>
+    </message>
+    <message>
+        <source>Lichii · nightly %1</source>
+        <translation>Lichii · nightly %1</translation>
+    </message>
+    <message>
+        <source>Switch to Nightly</source>
+        <translation>切换到 Nightly</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest nightly: an untested build of nx2 that can break games or settings. Use Stable again to go back.</source>
+        <translation>你正在运行 %1。%2 是最新的 nightly：未经测试的 nx2 构建，可能破坏游戏或设置。再次使用 Stable 即可返回。</translation>
+    </message>
+    <message>
+        <source>Install the nightly build?</source>
+        <translation>安装 nightly 构建吗？</translation>
+    </message>
+    <message>
+        <source>Switch to Stable</source>
+        <translation>切换到 Stable</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest stable release. It can be older than your build, so installing it may remove fixes and features you have now.</source>
+        <translation>你正在运行 %1。%2 是最新的稳定版。它可能比你的构建更旧，因此安装它可能会移除你现有的修复和功能。</translation>
+    </message>
+    <message>
+        <source>Install %1 even if it is older?</source>
+        <translation>仍要安装较旧的 %1 吗？</translation>
+    </message>
+    <message>
+        <source>%1 is available. Nightly builds are untested.</source>
+        <translation>%1 可用。Nightly 构建未经测试。</translation>
+    </message>
+    <message>
+        <source>Could not unpack the update.</source>
+        <translation>无法解压更新。</translation>
+    </message>
+    <message>
+        <source>The download does not hold a Lichii package.</source>
+        <translation>下载内容不包含 Lichii 安装包。</translation>
+    </message>
+    <message>
+        <source>Could not replace the files in %1. Your installation was not changed.</source>
+        <translation>无法替换 %1 中的文件。你的安装未更改。</translation>
+    </message>
+    <message>
+        <source>The new version is installed. Help › Restore Previous Version brings back this one. Restart now?</source>
+        <translation>新版本已安装。使用“帮助 › 恢复上一版本”可回到当前版本。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
+        <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -138781,6 +139709,118 @@ Takes effect after restarting the game.</source>
         <source>In games Nextendo supports, it uses the Normal CPU clock and turns off Sync core speed, even offline. Turn Nextendo off and restart the game to use your clock settings.</source>
         <translation>在 Nextendo 支持的游戏中，它会使用“正常”CPU 时钟并关闭“同步核心速度”，即使离线也是如此。关闭 Nextendo 并重启游戏即可使用你的时钟设置。</translation>
     </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>No nightly build is published yet. Try again later, or switch the update channel back to Stable.</source>
+        <translation>尚未发布 Nightly 构建。请稍后再试，或将更新通道切回 Stable。</translation>
+    </message>
+    <message>
+        <source>A settings file can&apos;t be read, so nothing was exported. The log names the file.</source>
+        <translation>无法读取某个设置文件，因此未导出任何内容。日志中给出了该文件名。</translation>
+    </message>
+    <message>
+        <source>The settings could not be saved to %1. Pick another folder.</source>
+        <translation>无法将设置保存到 %1。请选择其他文件夹。</translation>
+    </message>
+    <message>
+        <source>Import settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>This file comes from a newer Lichii (%1) and uses a settings format this build can&apos;t read (format %2; this build reads up to format %3). Update Lichii, then import it again.
+
+Your settings did not change.</source>
+        <translation>此文件来自更新版本的 Lichii（%1），使用了本构建无法读取的设置格式（格式 %2；本构建最高支持格式 %3）。请更新 Lichii 后重新导入。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>This file is not a Lichii settings file, or it is damaged.
+
+Your settings did not change.</source>
+        <translation>此文件不是 Lichii 设置文件，或已损坏。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>The settings could not be imported: a current settings file can&apos;t be copied, or the new ones can&apos;t be written. Your settings are as they were; the log has the details.</source>
+        <translation>无法导入设置：无法复制当前设置文件，或无法写入新设置。你的设置保持原样；详情见日志。</translation>
+    </message>
+    <message>
+        <source>Undo settings import</source>
+        <translation>撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Put back the settings you had before the last import? Changes made since the import are lost.</source>
+        <translation>恢复上次导入之前的设置吗？导入后所做的更改将会丢失。</translation>
+    </message>
+    <message>
+        <source>Your settings from before the import are back.</source>
+        <translation>已恢复导入前的设置。</translation>
+    </message>
+    <message>
+        <source>The previous settings could not be put back; the log has the details.</source>
+        <translation>无法恢复之前的设置；详情见日志。</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -139765,6 +140805,66 @@ This software should not be used to play games you have not legally obtained.</s
     <message>
         <source>Grid View</source>
         <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
     </message>
 </context>
 <context>
@@ -141899,6 +142999,166 @@ You can change this in Settings › Graphics › Advanced › Shaders.</source>
 Debug Message: </source>
         <translation>无法在公开大厅中公布房间。要公开创建房间，必须在“设置 › 通用 › 网络”中配置有效的 Eden 账号。如果不想在公开大厅中发布房间，请改选“不公开”。
 调试信息：</translation>
+    </message>
+    <message>
+        <source>Export Settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1)</source>
+        <translation>Lichii 设置 (*.%1)</translation>
+    </message>
+    <message>
+        <source>No nightly build is published yet. Try again later, or switch the update channel back to Stable.</source>
+        <translation>尚未发布 Nightly 构建。请稍后再试，或将更新通道切回 Stable。</translation>
+    </message>
+    <message>
+        <source>Export settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Export...</source>
+        <translation>导出…</translation>
+    </message>
+    <message>
+        <source>Save your settings to one file, then import it into a new Lichii install or on another PC.</source>
+        <translation>将你的设置保存为一个文件，然后导入到新的 Lichii 安装或其他电脑。</translation>
+    </message>
+    <message>
+        <source>Settings exported</source>
+        <translation>设置已导出</translation>
+    </message>
+    <message>
+        <source>Your settings are saved in this file:</source>
+        <translation>你的设置已保存到此文件：</translation>
+    </message>
+    <message>
+        <source>To use them, open Tools › Import Settings... in the other Lichii and pick this file.</source>
+        <translation>要使用它们，请在另一个 Lichii 中打开“工具 › 导入设置…”，然后选择此文件。</translation>
+    </message>
+    <message>
+        <source>A settings file can&apos;t be read, so nothing was exported. The log names the file.</source>
+        <translation>无法读取某个设置文件，因此未导出任何内容。日志中给出了该文件名。</translation>
+    </message>
+    <message>
+        <source>The settings could not be saved to %1. Pick another folder.</source>
+        <translation>无法将设置保存到 %1。请选择其他文件夹。</translation>
+    </message>
+    <message>
+        <source>Import settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>This file comes from a newer Lichii (%1) and uses a settings format this build can&apos;t read (format %2; this build reads up to format %3). Update Lichii, then import it again.
+
+Your settings did not change.</source>
+        <translation>此文件来自更新版本的 Lichii（%1），使用了本构建无法读取的设置格式（格式 %2；本构建最高支持格式 %3）。请更新 Lichii 后重新导入。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>This file is not a Lichii settings file, or it is damaged.
+
+Your settings did not change.</source>
+        <translation>此文件不是 Lichii 设置文件，或已损坏。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>Folders this PC doesn&apos;t have</source>
+        <translation>本机不存在的文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii keeps a copy of your current settings: Tools › Undo Settings Import puts them back.</source>
+        <translation>Lichii 会保留当前设置的副本：使用“工具 › 撤销设置导入”即可恢复。</translation>
+    </message>
+    <message>
+        <source>Folders inside the other install&apos;s Lichii folders use this install&apos;s instead. </source>
+        <translation>另一个安装的 Lichii 文件夹内的子文件夹会改用本安装的。</translation>
+    </message>
+    <message>
+        <source>Settings imported</source>
+        <translation>设置已导入</translation>
+    </message>
+    <message>
+        <source>A few settings, such as the language, apply the next time Lichii starts. To go back, use Tools › Undo Settings Import.</source>
+        <translation>少数设置（例如语言）会在下次启动 Lichii 时生效。要返回，请使用“工具 › 撤销设置导入”。</translation>
+    </message>
+    <message>
+        <source>Lichii now uses the imported settings.</source>
+        <translation>Lichii 现在使用导入的设置。</translation>
+    </message>
+    <message>
+        <source>The settings could not be imported: a current settings file can&apos;t be copied, or the new ones can&apos;t be written. Your settings are as they were; the log has the details.</source>
+        <translation>无法导入设置：无法复制当前设置文件，或无法写入新设置。你的设置保持原样；详情见日志。</translation>
+    </message>
+    <message>
+        <source>Undo settings import</source>
+        <translation>撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Put back the settings you had before the last import? Changes made since the import are lost.</source>
+        <translation>恢复上次导入之前的设置吗？导入后所做的更改将会丢失。</translation>
+    </message>
+    <message>
+        <source>Your settings from before the import are back.</source>
+        <translation>已恢复导入前的设置。</translation>
+    </message>
+    <message>
+        <source>The previous settings could not be put back; the log has the details.</source>
+        <translation>无法恢复之前的设置；详情见日志。</translation>
+    </message>
+    <message>
+        <source>Lichii · nightly %1</source>
+        <translation>Lichii · nightly %1</translation>
+    </message>
+    <message>
+        <source>Switch to Nightly</source>
+        <translation>切换到 Nightly</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest nightly: an untested build of nx2 that can break games or settings. Use Stable again to go back.</source>
+        <translation>你正在运行 %1。%2 是最新的 nightly：未经测试的 nx2 构建，可能破坏游戏或设置。再次使用 Stable 即可返回。</translation>
+    </message>
+    <message>
+        <source>Install the nightly build?</source>
+        <translation>安装 nightly 构建吗？</translation>
+    </message>
+    <message>
+        <source>Switch to Stable</source>
+        <translation>切换到 Stable</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest stable release. It can be older than your build, so installing it may remove fixes and features you have now.</source>
+        <translation>你正在运行 %1。%2 是最新的稳定版。它可能比你的构建更旧，因此安装它可能会移除你现有的修复和功能。</translation>
+    </message>
+    <message>
+        <source>Install %1 even if it is older?</source>
+        <translation>仍要安装较旧的 %1 吗？</translation>
+    </message>
+    <message>
+        <source>%1 is available. Nightly builds are untested.</source>
+        <translation>%1 可用。Nightly 构建未经测试。</translation>
+    </message>
+    <message>
+        <source>Could not unpack the update.</source>
+        <translation>无法解压更新。</translation>
+    </message>
+    <message>
+        <source>The download does not hold a Lichii package.</source>
+        <translation>下载内容不包含 Lichii 安装包。</translation>
+    </message>
+    <message>
+        <source>Could not replace the files in %1. Your installation was not changed.</source>
+        <translation>无法替换 %1 中的文件。你的安装未更改。</translation>
+    </message>
+    <message>
+        <source>The new version is installed. Help › Restore Previous Version brings back this one. Restart now?</source>
+        <translation>新版本已安装。使用“帮助 › 恢复上一版本”可回到当前版本。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
+        <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
     </message>
 </context>
 <context>
@@ -183376,6 +184636,122 @@ Install them anyway?</source>
     <message>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>Export Settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1)</source>
+        <translation>Lichii 设置 (*.%1)</translation>
+    </message>
+    <message>
+        <source>Export settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Export...</source>
+        <translation>导出…</translation>
+    </message>
+    <message>
+        <source>Save your settings to one file, then import it into a new Lichii install or on another PC.</source>
+        <translation>将你的设置保存为一个文件，然后导入到新的 Lichii 安装或其他电脑。</translation>
+    </message>
+    <message>
+        <source>Settings exported</source>
+        <translation>设置已导出</translation>
+    </message>
+    <message>
+        <source>Your settings are saved in this file:</source>
+        <translation>你的设置已保存到此文件：</translation>
+    </message>
+    <message>
+        <source>To use them, open Tools › Import Settings... in the other Lichii and pick this file.</source>
+        <translation>要使用它们，请在另一个 Lichii 中打开“工具 › 导入设置…”，然后选择此文件。</translation>
+    </message>
+    <message>
+        <source>Folders this PC doesn&apos;t have</source>
+        <translation>本机不存在的文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii keeps a copy of your current settings: Tools › Undo Settings Import puts them back.</source>
+        <translation>Lichii 会保留当前设置的副本：使用“工具 › 撤销设置导入”即可恢复。</translation>
+    </message>
+    <message>
+        <source>Folders inside the other install&apos;s Lichii folders use this install&apos;s instead. </source>
+        <translation>另一个安装的 Lichii 文件夹内的子文件夹会改用本安装的。</translation>
+    </message>
+    <message>
+        <source>Settings imported</source>
+        <translation>设置已导入</translation>
+    </message>
+    <message>
+        <source>A few settings, such as the language, apply the next time Lichii starts. To go back, use Tools › Undo Settings Import.</source>
+        <translation>少数设置（例如语言）会在下次启动 Lichii 时生效。要返回，请使用“工具 › 撤销设置导入”。</translation>
+    </message>
+    <message>
+        <source>Lichii now uses the imported settings.</source>
+        <translation>Lichii 现在使用导入的设置。</translation>
+    </message>
+    <message>
+        <source>Lichii · nightly %1</source>
+        <translation>Lichii · nightly %1</translation>
+    </message>
+    <message>
+        <source>Switch to Nightly</source>
+        <translation>切换到 Nightly</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest nightly: an untested build of nx2 that can break games or settings. Use Stable again to go back.</source>
+        <translation>你正在运行 %1。%2 是最新的 nightly：未经测试的 nx2 构建，可能破坏游戏或设置。再次使用 Stable 即可返回。</translation>
+    </message>
+    <message>
+        <source>Install the nightly build?</source>
+        <translation>安装 nightly 构建吗？</translation>
+    </message>
+    <message>
+        <source>Switch to Stable</source>
+        <translation>切换到 Stable</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest stable release. It can be older than your build, so installing it may remove fixes and features you have now.</source>
+        <translation>你正在运行 %1。%2 是最新的稳定版。它可能比你的构建更旧，因此安装它可能会移除你现有的修复和功能。</translation>
+    </message>
+    <message>
+        <source>Install %1 even if it is older?</source>
+        <translation>仍要安装较旧的 %1 吗？</translation>
+    </message>
+    <message>
+        <source>%1 is available. Nightly builds are untested.</source>
+        <translation>%1 可用。Nightly 构建未经测试。</translation>
+    </message>
+    <message>
+        <source>Could not unpack the update.</source>
+        <translation>无法解压更新。</translation>
+    </message>
+    <message>
+        <source>The download does not hold a Lichii package.</source>
+        <translation>下载内容不包含 Lichii 安装包。</translation>
+    </message>
+    <message>
+        <source>Could not replace the files in %1. Your installation was not changed.</source>
+        <translation>无法替换 %1 中的文件。你的安装未更改。</translation>
+    </message>
+    <message>
+        <source>The new version is installed. Help › Restore Previous Version brings back this one. Restart now?</source>
+        <translation>新版本已安装。使用“帮助 › 恢复上一版本”可回到当前版本。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
+        <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
     </message>
 </context>
 <context>
@@ -270578,6 +271954,118 @@ Takes effect after restarting the game.</source>
         <source>In games Nextendo supports, it uses the Normal CPU clock and turns off Sync core speed, even offline. Turn Nextendo off and restart the game to use your clock settings.</source>
         <translation>在 Nextendo 支持的游戏中，它会使用“正常”CPU 时钟并关闭“同步核心速度”，即使离线也是如此。关闭 Nextendo 并重启游戏即可使用你的时钟设置。</translation>
     </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>No nightly build is published yet. Try again later, or switch the update channel back to Stable.</source>
+        <translation>尚未发布 Nightly 构建。请稍后再试，或将更新通道切回 Stable。</translation>
+    </message>
+    <message>
+        <source>A settings file can&apos;t be read, so nothing was exported. The log names the file.</source>
+        <translation>无法读取某个设置文件，因此未导出任何内容。日志中给出了该文件名。</translation>
+    </message>
+    <message>
+        <source>The settings could not be saved to %1. Pick another folder.</source>
+        <translation>无法将设置保存到 %1。请选择其他文件夹。</translation>
+    </message>
+    <message>
+        <source>Import settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>This file comes from a newer Lichii (%1) and uses a settings format this build can&apos;t read (format %2; this build reads up to format %3). Update Lichii, then import it again.
+
+Your settings did not change.</source>
+        <translation>此文件来自更新版本的 Lichii（%1），使用了本构建无法读取的设置格式（格式 %2；本构建最高支持格式 %3）。请更新 Lichii 后重新导入。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>This file is not a Lichii settings file, or it is damaged.
+
+Your settings did not change.</source>
+        <translation>此文件不是 Lichii 设置文件，或已损坏。
+
+你的设置未更改。</translation>
+    </message>
+    <message>
+        <source>The settings could not be imported: a current settings file can&apos;t be copied, or the new ones can&apos;t be written. Your settings are as they were; the log has the details.</source>
+        <translation>无法导入设置：无法复制当前设置文件，或无法写入新设置。你的设置保持原样；详情见日志。</translation>
+    </message>
+    <message>
+        <source>Undo settings import</source>
+        <translation>撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Put back the settings you had before the last import? Changes made since the import are lost.</source>
+        <translation>恢复上次导入之前的设置吗？导入后所做的更改将会丢失。</translation>
+    </message>
+    <message>
+        <source>Your settings from before the import are back.</source>
+        <translation>已恢复导入前的设置。</translation>
+    </message>
+    <message>
+        <source>The previous settings could not be put back; the log has the details.</source>
+        <translation>无法恢复之前的设置；详情见日志。</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -292320,6 +293808,66 @@ To: %2</source>
     <message>
         <source>The local profile that signs in</source>
         <translation>用于登录的本地配置档</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh。每对帧占用更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh。仅 Windows</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名无法解析，游戏只能访问本机和服务器地址。游戏会获得 Lichii 为当前用户生成的 id token。多人房间不受影响。</translation>
+    </message>
+    <message>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时以 800 行而非 400 行细化快速运动。每对帧消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <source>Windows only: Lichii&apos;s GPU work goes ahead of other programs&apos;, so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅 Windows：Lichii 的 GPU 工作会优先于其他程序，使生成的帧及时到达屏幕。无需管理员权限。</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 提供编号版本。Nightly 提供最新的、未经测试的 nx2 构建，在变更时重新构建，每 4 小时检查一次。</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>Stable</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>Nightly</translation>
     </message>
 </context>
 <context>
@@ -317930,6 +319478,179 @@ Install them anyway?</source>
     <message>
         <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
         <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
+    </message>
+</context>
+<context>
+    <name>SettingsTransferDialog</name>
+    <message>
+        <source>Export Settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1)</source>
+        <translation>Lichii 设置 (*.%1)</translation>
+    </message>
+    <message>
+        <source>Export settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Export...</source>
+        <translation>导出…</translation>
+    </message>
+    <message>
+        <source>Save your settings to one file, then import it into a new Lichii install or on another PC.</source>
+        <translation>将你的设置保存为一个文件，然后导入到新的 Lichii 安装或其他电脑。</translation>
+    </message>
+    <message>
+        <source>Settings exported</source>
+        <translation>设置已导出</translation>
+    </message>
+    <message>
+        <source>Your settings are saved in this file:</source>
+        <translation>你的设置已保存到此文件：</translation>
+    </message>
+    <message>
+        <source>To use them, open Tools › Import Settings... in the other Lichii and pick this file.</source>
+        <translation>要使用它们，请在另一个 Lichii 中打开“工具 › 导入设置…”，然后选择此文件。</translation>
+    </message>
+    <message>
+        <source>Folders this PC doesn&apos;t have</source>
+        <translation>本机不存在的文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii keeps a copy of your current settings: Tools › Undo Settings Import puts them back.</source>
+        <translation>Lichii 会保留当前设置的副本：使用“工具 › 撤销设置导入”即可恢复。</translation>
+    </message>
+    <message>
+        <source>Folders inside the other install&apos;s Lichii folders use this install&apos;s instead. </source>
+        <translation>另一个安装的 Lichii 文件夹内的子文件夹会改用本安装的。</translation>
+    </message>
+    <message>
+        <source>Settings imported</source>
+        <translation>设置已导入</translation>
+    </message>
+    <message>
+        <source>A few settings, such as the language, apply the next time Lichii starts. To go back, use Tools › Undo Settings Import.</source>
+        <translation>少数设置（例如语言）会在下次启动 Lichii 时生效。要返回，请使用“工具 › 撤销设置导入”。</translation>
+    </message>
+    <message>
+        <source>Lichii now uses the imported settings.</source>
+        <translation>Lichii 现在使用导入的设置。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SettingsTransferDialog</name>
+    <message>
+        <source>Export Settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1)</source>
+        <translation>Lichii 设置 (*.%1)</translation>
+    </message>
+    <message>
+        <source>Export settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Export...</source>
+        <translation>导出…</translation>
+    </message>
+    <message>
+        <source>Save your settings to one file, then import it into a new Lichii install or on another PC.</source>
+        <translation>将你的设置保存为一个文件，然后导入到新的 Lichii 安装或其他电脑。</translation>
+    </message>
+    <message>
+        <source>Settings exported</source>
+        <translation>设置已导出</translation>
+    </message>
+    <message>
+        <source>Your settings are saved in this file:</source>
+        <translation>你的设置已保存到此文件：</translation>
+    </message>
+    <message>
+        <source>To use them, open Tools › Import Settings... in the other Lichii and pick this file.</source>
+        <translation>要使用它们，请在另一个 Lichii 中打开“工具 › 导入设置…”，然后选择此文件。</translation>
+    </message>
+    <message>
+        <source>Folders this PC doesn&apos;t have</source>
+        <translation>本机不存在的文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii keeps a copy of your current settings: Tools › Undo Settings Import puts them back.</source>
+        <translation>Lichii 会保留当前设置的副本：使用“工具 › 撤销设置导入”即可恢复。</translation>
+    </message>
+    <message>
+        <source>Folders inside the other install&apos;s Lichii folders use this install&apos;s instead. </source>
+        <translation>另一个安装的 Lichii 文件夹内的子文件夹会改用本安装的。</translation>
+    </message>
+    <message>
+        <source>Settings imported</source>
+        <translation>设置已导入</translation>
+    </message>
+    <message>
+        <source>A few settings, such as the language, apply the next time Lichii starts. To go back, use Tools › Undo Settings Import.</source>
+        <translation>少数设置（例如语言）会在下次启动 Lichii 时生效。要返回，请使用“工具 › 撤销设置导入”。</translation>
+    </message>
+    <message>
+        <source>Lichii now uses the imported settings.</source>
+        <translation>Lichii 现在使用导入的设置。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::UpdateDialog</name>
+    <message>
+        <source>Lichii · nightly %1</source>
+        <translation>Lichii · nightly %1</translation>
+    </message>
+    <message>
+        <source>Switch to Nightly</source>
+        <translation>切换到 Nightly</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest nightly: an untested build of nx2 that can break games or settings. Use Stable again to go back.</source>
+        <translation>你正在运行 %1。%2 是最新的 nightly：未经测试的 nx2 构建，可能破坏游戏或设置。再次使用 Stable 即可返回。</translation>
+    </message>
+    <message>
+        <source>Install the nightly build?</source>
+        <translation>安装 nightly 构建吗？</translation>
+    </message>
+    <message>
+        <source>Switch to Stable</source>
+        <translation>切换到 Stable</translation>
+    </message>
+    <message>
+        <source>You run %1. %2 is the newest stable release. It can be older than your build, so installing it may remove fixes and features you have now.</source>
+        <translation>你正在运行 %1。%2 是最新的稳定版。它可能比你的构建更旧，因此安装它可能会移除你现有的修复和功能。</translation>
+    </message>
+    <message>
+        <source>Install %1 even if it is older?</source>
+        <translation>仍要安装较旧的 %1 吗？</translation>
+    </message>
+    <message>
+        <source>%1 is available. Nightly builds are untested.</source>
+        <translation>%1 可用。Nightly 构建未经测试。</translation>
+    </message>
+    <message>
+        <source>Could not unpack the update.</source>
+        <translation>无法解压更新。</translation>
+    </message>
+    <message>
+        <source>The download does not hold a Lichii package.</source>
+        <translation>下载内容不包含 Lichii 安装包。</translation>
+    </message>
+    <message>
+        <source>Could not replace the files in %1. Your installation was not changed.</source>
+        <translation>无法替换 %1 中的文件。你的安装未更改。</translation>
+    </message>
+    <message>
+        <source>The new version is installed. Help › Restore Previous Version brings back this one. Restart now?</source>
+        <translation>新版本已安装。使用“帮助 › 恢复上一版本”可回到当前版本。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
+        <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
     </message>
 </context>
 </TS>
