@@ -903,6 +903,9 @@ void ConfigurePerGame::BuildSettings() {
     if (!is_switch_2) {
         graphics_removed.append(QStringLiteral("nx2_frame_rate_limit"));
     }
+#ifndef _WIN32
+    graphics_removed.append(QStringLiteral("frame_gen_flyhigh_gpu_priority"));
+#endif
     struct TitleSection {
         u64 program_id;
         QString name;
@@ -966,7 +969,10 @@ void ConfigurePerGame::BuildSettings() {
           row(">frame_gen_flow_scale_auto", tr("Auto flow scale")),
           row(">frame_gen_flow_scale", tr("Flow scale")),
           row(">frame_gen_queue_target", tr("Queue target")),
-          row(">frame_gen_flyhigh_protect_hud", tr("Keep the HUD still"), tr("FlyHigh only"))},
+          row(">frame_gen_flyhigh_protect_hud", tr("Keep the HUD still"), tr("FlyHigh only")),
+          row(">frame_gen_flyhigh_precise_motion", tr("Precise motion"), tr("FlyHigh only")),
+          row(">frame_gen_flyhigh_gpu_priority", tr("GPU priority"),
+              tr("FlyHigh only. Windows only"))},
          graphics_chip},
         {tr("HDR"),
          {},

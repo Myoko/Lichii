@@ -655,7 +655,7 @@ QString RowIcon(const QString& title, const QString& section, const QString& fal
         {"graphics|gpu|api settings|renderer", "graphics-card"},
         {"cpu|core", "cpu"},
         {"audio|output", "speaker-high"},
-        {"network|nextendo|web|host redirect", "globe"},
+        {"network|web|host redirect", "globe"},
         {"storage directories|filesystem|patch manager|gamecard", "hard-drives"},
         {"caching", "stack"},
         {"applet mode preference|applets", "squares-four"},
@@ -1140,6 +1140,9 @@ QString BuildLabel() {
     const QString tag = QString::fromUtf8(Common::g_build_release_tag);
     if (tag.startsWith(QStringLiteral("build-"))) {
         return QObject::tr("Lichii · build %1").arg(tag.mid(6));
+    }
+    if (tag == QStringLiteral("nightly")) {
+        return QObject::tr("Lichii · nightly %1").arg(QString::fromUtf8(Common::g_scm_rev).left(8));
     }
     return QStringLiteral("Lichii · %1").arg(QString::fromUtf8(Common::g_scm_rev).left(8));
 }
