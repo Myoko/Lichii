@@ -3292,6 +3292,118 @@ Takes effect after restarting the game.</source>
         <source>Nightly</source>
         <translation>Nightly</translation>
     </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -20719,6 +20831,118 @@ Takes effect after restarting the game.</source>
         <source>Nightly</source>
         <translation>Nightly</translation>
     </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -35817,6 +36041,66 @@ Restore defaults</source>
         <source>Select game folder</source>
         <translation>选择游戏文件夹</translation>
     </message>
+    <message>
+        <source>Controller view</source>
+        <translation>手柄视图</translation>
+    </message>
+    <message>
+        <source>Button list</source>
+        <translation>按键列表</translation>
+    </message>
+    <message>
+        <source>Left SL</source>
+        <translation>左 SL</translation>
+    </message>
+    <message>
+        <source>Left SR</source>
+        <translation>左 SR</translation>
+    </message>
+    <message>
+        <source>Right SL</source>
+        <translation>右 SL</translation>
+    </message>
+    <message>
+        <source>Right SR</source>
+        <translation>右 SR</translation>
+    </message>
+    <message>
+        <source>D-pad up</source>
+        <translation>十字键上</translation>
+    </message>
+    <message>
+        <source>D-pad down</source>
+        <translation>十字键下</translation>
+    </message>
+    <message>
+        <source>D-pad left</source>
+        <translation>十字键左</translation>
+    </message>
+    <message>
+        <source>D-pad right</source>
+        <translation>十字键右</translation>
+    </message>
+    <message>
+        <source>%1 up</source>
+        <translation>%1 上</translation>
+    </message>
+    <message>
+        <source>%1 down</source>
+        <translation>%1 下</translation>
+    </message>
+    <message>
+        <source>%1 right</source>
+        <translation>%1 右</translation>
+    </message>
+    <message>
+        <source>Press left stick</source>
+        <translation>按下左摇杆</translation>
+    </message>
+    <message>
+        <source>Press right stick</source>
+        <translation>按下右摇杆</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputAdvanced</name>
@@ -37349,6 +37633,66 @@ To invert the axes, first move your joystick vertically, and then horizontally.<
     <message>
         <source>Right-click a binding for its options. Prefixes: $ turbo, ~ toggle, ! inverted button, - inverted axis.</source>
         <translation>右键点击绑定可查看选项。前缀：$ 连发、~ 切换、! 反向按键、- 反向轴。</translation>
+    </message>
+    <message>
+        <source>Controller view</source>
+        <translation>手柄视图</translation>
+    </message>
+    <message>
+        <source>Button list</source>
+        <translation>按键列表</translation>
+    </message>
+    <message>
+        <source>Left SL</source>
+        <translation>左 SL</translation>
+    </message>
+    <message>
+        <source>Left SR</source>
+        <translation>左 SR</translation>
+    </message>
+    <message>
+        <source>Right SL</source>
+        <translation>右 SL</translation>
+    </message>
+    <message>
+        <source>Right SR</source>
+        <translation>右 SR</translation>
+    </message>
+    <message>
+        <source>D-pad up</source>
+        <translation>十字键上</translation>
+    </message>
+    <message>
+        <source>D-pad down</source>
+        <translation>十字键下</translation>
+    </message>
+    <message>
+        <source>D-pad left</source>
+        <translation>十字键左</translation>
+    </message>
+    <message>
+        <source>D-pad right</source>
+        <translation>十字键右</translation>
+    </message>
+    <message>
+        <source>%1 up</source>
+        <translation>%1 上</translation>
+    </message>
+    <message>
+        <source>%1 down</source>
+        <translation>%1 下</translation>
+    </message>
+    <message>
+        <source>%1 right</source>
+        <translation>%1 右</translation>
+    </message>
+    <message>
+        <source>Press left stick</source>
+        <translation>按下左摇杆</translation>
+    </message>
+    <message>
+        <source>Press right stick</source>
+        <translation>按下右摇杆</translation>
     </message>
 </context>
 <context>
@@ -46740,6 +47084,118 @@ To: %2</source>
     <message>
         <source>Nightly</source>
         <translation>Nightly</translation>
+    </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
     </message>
 </context>
 <context>
@@ -83548,6 +84004,126 @@ Takes effect after restarting the game.</source>
         <source>Nightly</source>
         <translation>Nightly</translation>
     </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Reset settings</source>
+        <translation>重置设置</translation>
+    </message>
+    <message>
+        <source>Clear filters</source>
+        <translation>清除筛选</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -112566,6 +113142,194 @@ Your settings did not change.</source>
         <source>Nightly</source>
         <translation>Nightly</translation>
     </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Controller view</source>
+        <translation>手柄视图</translation>
+    </message>
+    <message>
+        <source>Button list</source>
+        <translation>按键列表</translation>
+    </message>
+    <message>
+        <source>Left SL</source>
+        <translation>左 SL</translation>
+    </message>
+    <message>
+        <source>Left SR</source>
+        <translation>左 SR</translation>
+    </message>
+    <message>
+        <source>Right SL</source>
+        <translation>右 SL</translation>
+    </message>
+    <message>
+        <source>Right SR</source>
+        <translation>右 SR</translation>
+    </message>
+    <message>
+        <source>D-pad up</source>
+        <translation>十字键上</translation>
+    </message>
+    <message>
+        <source>D-pad down</source>
+        <translation>十字键下</translation>
+    </message>
+    <message>
+        <source>D-pad left</source>
+        <translation>十字键左</translation>
+    </message>
+    <message>
+        <source>D-pad right</source>
+        <translation>十字键右</translation>
+    </message>
+    <message>
+        <source>%1 up</source>
+        <translation>%1 上</translation>
+    </message>
+    <message>
+        <source>%1 down</source>
+        <translation>%1 下</translation>
+    </message>
+    <message>
+        <source>%1 right</source>
+        <translation>%1 右</translation>
+    </message>
+    <message>
+        <source>Press left stick</source>
+        <translation>按下左摇杆</translation>
+    </message>
+    <message>
+        <source>Press right stick</source>
+        <translation>按下右摇杆</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Switch user: %1</source>
+        <translation>切换用户：%1</translation>
+    </message>
+    <message>
+        <source>Switch user</source>
+        <translation>切换用户</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Reset settings</source>
+        <translation>重置设置</translation>
+    </message>
+    <message>
+        <source>Clear filters</source>
+        <translation>清除筛选</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -130026,6 +130790,118 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Nightly</source>
         <translation>Nightly</translation>
     </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -139821,6 +140697,194 @@ Your settings did not change.</source>
         <source>Nightly</source>
         <translation>Nightly</translation>
     </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Controller view</source>
+        <translation>手柄视图</translation>
+    </message>
+    <message>
+        <source>Button list</source>
+        <translation>按键列表</translation>
+    </message>
+    <message>
+        <source>Left SL</source>
+        <translation>左 SL</translation>
+    </message>
+    <message>
+        <source>Left SR</source>
+        <translation>左 SR</translation>
+    </message>
+    <message>
+        <source>Right SL</source>
+        <translation>右 SL</translation>
+    </message>
+    <message>
+        <source>Right SR</source>
+        <translation>右 SR</translation>
+    </message>
+    <message>
+        <source>D-pad up</source>
+        <translation>十字键上</translation>
+    </message>
+    <message>
+        <source>D-pad down</source>
+        <translation>十字键下</translation>
+    </message>
+    <message>
+        <source>D-pad left</source>
+        <translation>十字键左</translation>
+    </message>
+    <message>
+        <source>D-pad right</source>
+        <translation>十字键右</translation>
+    </message>
+    <message>
+        <source>%1 up</source>
+        <translation>%1 上</translation>
+    </message>
+    <message>
+        <source>%1 down</source>
+        <translation>%1 下</translation>
+    </message>
+    <message>
+        <source>%1 right</source>
+        <translation>%1 右</translation>
+    </message>
+    <message>
+        <source>Press left stick</source>
+        <translation>按下左摇杆</translation>
+    </message>
+    <message>
+        <source>Press right stick</source>
+        <translation>按下右摇杆</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Switch user: %1</source>
+        <translation>切换用户：%1</translation>
+    </message>
+    <message>
+        <source>Switch user</source>
+        <translation>切换用户</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Reset settings</source>
+        <translation>重置设置</translation>
+    </message>
+    <message>
+        <source>Clear filters</source>
+        <translation>清除筛选</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -140865,6 +141929,118 @@ This software should not be used to play games you have not legally obtained.</s
     <message>
         <source>Nightly</source>
         <translation>Nightly</translation>
+    </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
     </message>
 </context>
 <context>
@@ -143692,6 +144868,14 @@ The original files are untouched; delete them if you no longer need them.</sourc
     <message>
         <source>Advanced</source>
         <translation>高级选项</translation>
+    </message>
+    <message>
+        <source>Reset settings</source>
+        <translation>重置设置</translation>
+    </message>
+    <message>
+        <source>Clear filters</source>
+        <translation>清除筛选</translation>
     </message>
 </context>
 <context>
@@ -272066,6 +273250,194 @@ Your settings did not change.</source>
         <source>Nightly</source>
         <translation>Nightly</translation>
     </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Controller view</source>
+        <translation>手柄视图</translation>
+    </message>
+    <message>
+        <source>Button list</source>
+        <translation>按键列表</translation>
+    </message>
+    <message>
+        <source>Left SL</source>
+        <translation>左 SL</translation>
+    </message>
+    <message>
+        <source>Left SR</source>
+        <translation>左 SR</translation>
+    </message>
+    <message>
+        <source>Right SL</source>
+        <translation>右 SL</translation>
+    </message>
+    <message>
+        <source>Right SR</source>
+        <translation>右 SR</translation>
+    </message>
+    <message>
+        <source>D-pad up</source>
+        <translation>十字键上</translation>
+    </message>
+    <message>
+        <source>D-pad down</source>
+        <translation>十字键下</translation>
+    </message>
+    <message>
+        <source>D-pad left</source>
+        <translation>十字键左</translation>
+    </message>
+    <message>
+        <source>D-pad right</source>
+        <translation>十字键右</translation>
+    </message>
+    <message>
+        <source>%1 up</source>
+        <translation>%1 上</translation>
+    </message>
+    <message>
+        <source>%1 down</source>
+        <translation>%1 下</translation>
+    </message>
+    <message>
+        <source>%1 right</source>
+        <translation>%1 右</translation>
+    </message>
+    <message>
+        <source>Press left stick</source>
+        <translation>按下左摇杆</translation>
+    </message>
+    <message>
+        <source>Press right stick</source>
+        <translation>按下右摇杆</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Switch user: %1</source>
+        <translation>切换用户：%1</translation>
+    </message>
+    <message>
+        <source>Switch user</source>
+        <translation>切换用户</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Reset settings</source>
+        <translation>重置设置</translation>
+    </message>
+    <message>
+        <source>Clear filters</source>
+        <translation>清除筛选</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -293868,6 +295240,118 @@ To: %2</source>
     <message>
         <source>Nightly</source>
         <translation>Nightly</translation>
+    </message>
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认值</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一个游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>OpenGL is for Switch 1 only.</source>
+        <translation>OpenGL 仅适用于 Switch 1。</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>报告给 Switch 2 游戏的刷新率，不是第二个 FPS 上限。</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖主机呈现器。自动则跟随最高 FPS。</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染帧之间插入帧</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅帧生成。0 表示使用倍率。</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但对象可能短暂消失。</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡住。</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>显示与速度</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置档</translation>
+    </message>
+    <message>
+        <source>Reset game settings?</source>
+        <translation>重置游戏设置？</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>移除 %1 的自定义配置并恢复全局设置？其他游戏和存档不受影响。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏</translation>
+    </message>
+    <message>
+        <source>Default input</source>
+        <translation>默认输入</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Quick settings</source>
+        <translation>快捷设置</translation>
+    </message>
+    <message>
+        <source>Show %1 in %2</source>
+        <translation>在 %2 中显示 %1</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>搜索结果</translation>
+    </message>
+    <message>
+        <source>Changed · Global: %1</source>
+        <translation>已更改 · 全局：%1</translation>
     </message>
 </context>
 <context>
@@ -319651,6 +321135,143 @@ Install them anyway?</source>
     <message>
         <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
         <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ConfigureInput</name>
+    <message>
+        <source>Controller view</source>
+        <translation>手柄视图</translation>
+    </message>
+    <message>
+        <source>Button list</source>
+        <translation>按键列表</translation>
+    </message>
+    <message>
+        <source>Left SL</source>
+        <translation>左 SL</translation>
+    </message>
+    <message>
+        <source>Left SR</source>
+        <translation>左 SR</translation>
+    </message>
+    <message>
+        <source>Right SL</source>
+        <translation>右 SL</translation>
+    </message>
+    <message>
+        <source>Right SR</source>
+        <translation>右 SR</translation>
+    </message>
+    <message>
+        <source>D-pad up</source>
+        <translation>十字键上</translation>
+    </message>
+    <message>
+        <source>D-pad down</source>
+        <translation>十字键下</translation>
+    </message>
+    <message>
+        <source>D-pad left</source>
+        <translation>十字键左</translation>
+    </message>
+    <message>
+        <source>D-pad right</source>
+        <translation>十字键右</translation>
+    </message>
+    <message>
+        <source>%1 up</source>
+        <translation>%1 上</translation>
+    </message>
+    <message>
+        <source>%1 down</source>
+        <translation>%1 下</translation>
+    </message>
+    <message>
+        <source>%1 right</source>
+        <translation>%1 右</translation>
+    </message>
+    <message>
+        <source>Press left stick</source>
+        <translation>按下左摇杆</translation>
+    </message>
+    <message>
+        <source>Press right stick</source>
+        <translation>按下右摇杆</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ConfigureInputPlayer</name>
+    <message>
+        <source>Controller view</source>
+        <translation>手柄视图</translation>
+    </message>
+    <message>
+        <source>Button list</source>
+        <translation>按键列表</translation>
+    </message>
+    <message>
+        <source>Left SL</source>
+        <translation>左 SL</translation>
+    </message>
+    <message>
+        <source>Left SR</source>
+        <translation>左 SR</translation>
+    </message>
+    <message>
+        <source>Right SL</source>
+        <translation>右 SL</translation>
+    </message>
+    <message>
+        <source>Right SR</source>
+        <translation>右 SR</translation>
+    </message>
+    <message>
+        <source>D-pad up</source>
+        <translation>十字键上</translation>
+    </message>
+    <message>
+        <source>D-pad down</source>
+        <translation>十字键下</translation>
+    </message>
+    <message>
+        <source>D-pad left</source>
+        <translation>十字键左</translation>
+    </message>
+    <message>
+        <source>D-pad right</source>
+        <translation>十字键右</translation>
+    </message>
+    <message>
+        <source>%1 up</source>
+        <translation>%1 上</translation>
+    </message>
+    <message>
+        <source>%1 down</source>
+        <translation>%1 下</translation>
+    </message>
+    <message>
+        <source>%1 right</source>
+        <translation>%1 右</translation>
+    </message>
+    <message>
+        <source>Press left stick</source>
+        <translation>按下左摇杆</translation>
+    </message>
+    <message>
+        <source>Press right stick</source>
+        <translation>按下右摇杆</translation>
+    </message>
+</context>
+<context>
+    <name>ProfileButton</name>
+    <message>
+        <source>Switch user: %1</source>
+        <translation>切换用户：%1</translation>
+    </message>
+    <message>
+        <source>Switch user</source>
+        <translation>切换用户</translation>
     </message>
 </context>
 </TS>
