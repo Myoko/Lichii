@@ -3404,6 +3404,22 @@ Takes effect after restarting the game.</source>
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
     </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -20942,6 +20958,22 @@ Takes effect after restarting the game.</source>
     <message>
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
+    </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
 </context>
 <context>
@@ -47196,6 +47228,22 @@ To: %2</source>
     <message>
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
+    </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
 </context>
 <context>
@@ -84124,6 +84172,22 @@ Takes effect after restarting the game.</source>
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
     </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -113330,6 +113394,22 @@ Your settings did not change.</source>
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
     </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -130902,6 +130982,22 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
     </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -140885,6 +140981,22 @@ Your settings did not change.</source>
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
     </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -142041,6 +142153,22 @@ This software should not be used to play games you have not legally obtained.</s
     <message>
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
+    </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
 </context>
 <context>
@@ -273438,6 +273566,22 @@ Your settings did not change.</source>
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
     </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -295352,6 +295496,22 @@ To: %2</source>
     <message>
         <source>Changed · Global: %1</source>
         <translation>已更改 · 全局：%1</translation>
+    </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 振动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>RenHDrum drives DualSense haptics over USB or Bluetooth. Use only one wired DualSense. Switch 2 Pro HD rumble, Xbox One S motor translation and Steam Controller (2026) grips are experimental. Other controllers use standard rumble.</source>
+        <translation>RenHDrum 通过 USB 或蓝牙驱动 DualSense 触觉反馈。仅使用一个有线 DualSense。Switch 2 Pro HD 振动、Xbox One S 马达转换和 Steam Controller (2026) 握把均为实验性功能。其他手柄使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>振动模式</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
 </context>
 <context>
