@@ -60,6 +60,27 @@ function Write-Ok([string]$Text) { Write-Host ('  [OK]   ' + $Text) -ForegroundC
 function Write-Warn2([string]$Text) { Write-Host ('  [WARN] ' + $Text) -ForegroundColor Yellow }
 function Write-Err2([string]$Text) { Write-Host ('  [ERR]  ' + $Text) -ForegroundColor Red }
 
+# 运行外部命令，并把它的输出写进 PowerShell 流，这样 Start-Transcript 才会记下来
+# （PowerShell 5.1 的 transcript 不记录子进程直接写到控制台的输出）。
+function Invoke-Logged([string]$File, [string[]]$Arguments, [string]$Label) {
+    Write-Host ('  ' + $File + ' ' + ($Arguments -join ' ')) -ForegroundColor DarkGray
+    # 子进程写到 stderr 的普通警告（例如 CMake 的 deprecated 提示）在
+    # $ErrorActionPreference = 'Stop' 下会被当成终止错误，这里临时放宽。
+    $previous = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    try {
+        & $File @Arguments 2>&1 | ForEach-Object { Write-Host $_ }
+        $code = $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $previous
+    }
+    if ($code -ne 0) {
+        Write-Err2 ('{0} 失败（退出码 {1}）' -f $Label, $code)
+        $script:LastCommandExit = $code
+    }
+    return $code
+}
+
 function Find-Exe([string]$Name, [string[]]$Candidates) {
     foreach ($c in $Candidates) {
         if ($c -and (Test-Path -LiteralPath $c)) { return (Resolve-Path -LiteralPath $c).Path }
@@ -94,7 +115,6 @@ Write-Ok "日志：$LogFile"
 
 # 退出时统一收尾
 function Finish([int]$Code, [string]$Message) {
-    try { Stop-Transcript | Out-Null } catch {}
     if ($Code -eq 0) {
         Write-Host ''
         Write-Host "完成：$Message" -ForegroundColor Green
@@ -105,6 +125,8 @@ function Finish([int]$Code, [string]$Message) {
     }
     $elapsed = (Get-Date) - $StartTime
     Write-Host ('耗时：{0:hh\:mm\:ss}' -f $elapsed)
+    # 先打印结果再结束 transcript，否则失败原因不会写进日志。
+    try { Stop-Transcript | Out-Null } catch {}
     [Environment]::Exit($Code)
 }
 
@@ -229,6 +251,17 @@ if ($vulkanSdk) {
     Finish 3 '缺少 Vulkan SDK'
 }
 
+# Rust 工具链：renhdrum（HD 振动）是 Rust 库，构建时用 cargo
+$cargo = Find-Exe 'cargo' @((Join-Path $env:USERPROFILE '.cargo\bin\cargo.exe'))
+if ($cargo) {
+    $cargoVersion = (& $cargo --version 2>$null | Select-Object -First 1)
+    Write-Ok "Rust：$cargoVersion"
+} else {
+    Write-Err2 '找不到 cargo（renhdrum 的 HD 振动库需要 Rust 工具链）'
+    Write-Host '  安装 https://rustup.rs 的 rustup（默认 MSVC 工具链）后重试。' -ForegroundColor Yellow
+    Finish 3 '缺少 Rust 工具链'
+}
+
 # 编译器缓存（可选）
 $cacheLauncher = $null
 if (-not $NoCache) {
@@ -262,6 +295,15 @@ if ($Clean -and (Test-Path -LiteralPath $BuildDir)) {
     Write-Warn2 "删除旧构建目录：$BuildDir"
     Remove-Item -LiteralPath $BuildDir -Recurse -Force
 }
+
+# MSVC 的 lib.exe/link.exe 会把长命令行写进 %TEMP% 的临时响应文件（lnk{GUID}.tmp）。
+# 受限或被拦截的 TEMP 会让它报 LNK1104，renhdrum 的 Rust 依赖就会建不起来，
+# 所以这里统一改用构建目录下的临时目录。
+$TmpDir = Join-Path $BuildDir 'tmp'
+New-Item -ItemType Directory -Force -Path $TmpDir | Out-Null
+$env:TMP = $TmpDir
+$env:TEMP = $TmpDir
+Write-Ok "临时目录：$TmpDir"
 
 $baseFlags = '-DWIN32 -D_WINDOWS -DNOMINMAX'
 $cFlags = "$baseFlags"
@@ -308,9 +350,7 @@ if ($qtPath) {
     $configureArgs += '-DLICHII_USE_BUNDLED_QT=ON'
 }
 
-Write-Host ('  ' + $cmake + ' ' + ($configureArgs -join ' ')) -ForegroundColor DarkGray
-& $cmake @configureArgs
-if ($LASTEXITCODE -ne 0) { Finish 4 'CMake 配置失败' }
+if ((Invoke-Logged $cmake $configureArgs 'CMake 配置') -ne 0) { Finish 4 'CMake 配置失败' }
 Write-Ok 'CMake 配置完成'
 if ($ConfigureOnly) { Finish 0 "配置完成：$BuildDir（未编译）" }
 
@@ -323,9 +363,7 @@ $targetList = @($Targets.Split(',') | ForEach-Object { $_.Trim() } | Where-Objec
 if ($targetList.Count -gt 0) { $buildArgs += @('--target') + $targetList }
 if ($Jobs -gt 0) { $buildArgs += @('--parallel', "$Jobs") } else { $buildArgs += @('--parallel') }
 
-Write-Host ('  ' + $cmake + ' ' + ($buildArgs -join ' ')) -ForegroundColor DarkGray
-& $cmake @buildArgs
-if ($LASTEXITCODE -ne 0) { Finish 5 '编译失败' }
+if ((Invoke-Logged $cmake $buildArgs '编译') -ne 0) { Finish 5 '编译失败（详情见上方日志）' }
 
 $exe = Join-Path $BinDir 'lichii.exe'
 if (-not (Test-Path -LiteralPath $exe)) { Finish 6 "没有生成 $exe" }
@@ -346,9 +384,9 @@ if (-not $windeployqt -or -not (Test-Path -LiteralPath $windeployqt)) {
     $deployArgs = @('--no-translations')
     if ($Config -eq 'Debug') { $deployArgs = @('--debug') + $deployArgs } else { $deployArgs = @('--release') + $deployArgs }
     $deployArgs += $exe
-    Write-Host ('  ' + $windeployqt + ' ' + ($deployArgs -join ' ')) -ForegroundColor DarkGray
-    & $windeployqt @deployArgs
-    if ($LASTEXITCODE -ne 0) { Write-Warn2 'windeployqt 返回了错误，bin 目录可能不完整' } else { Write-Ok 'Qt 运行时已部署' }
+    if ((Invoke-Logged $windeployqt $deployArgs 'windeployqt') -ne 0) {
+        Write-Warn2 'windeployqt 返回了错误，bin 目录可能不完整'
+    } else { Write-Ok 'Qt 运行时已部署' }
 }
 
 # 符号单独放，不打进 zip
