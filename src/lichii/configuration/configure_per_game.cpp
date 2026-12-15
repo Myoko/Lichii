@@ -1079,7 +1079,9 @@ void ConfigurePerGame::BuildSettings() {
           {},
           {row("cpu_backend", tr("Backend"), tr("Hypervisor requires multicore.")),
            row("cpu_accuracy", tr("Accuracy")),
-           row("cpu_ticks", tr("Custom CPU ticks"), tr("77–65535"))}}},
+           row("cpu_ticks", tr("Custom CPU ticks"), tr("77–65535")),
+           row("yield_backoff", tr("Back off spinning threads"),
+               tr("Gives the host CPU core away when a guest thread spins on empty yields"))}}},
         global_only);
     settings_page->SetAdvancedSections(
         audio,
@@ -1992,7 +1994,8 @@ void ConfigurePerGame::LoadConfiguration() {
 
     file_icon = QPixmap{};
     if (!is_nup_file && control.second != nullptr) {
-        const auto bytes = control.second->ReadAllBytes();
+        // A package's icon entry can claim far more than its NCA holds.
+        const auto bytes = FileSys::ReadDeliveredBytes(*control.second, control.second->GetSize());
         file_icon.loadFromData(bytes.data(), static_cast<u32>(bytes.size()));
     } else if (loader != nullptr) {
         std::vector<u8> bytes;

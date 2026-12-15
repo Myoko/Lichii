@@ -96,6 +96,14 @@ void QtConfig::SaveLastSeenRelease(u32 build) {
     WriteToIni();
 }
 
+void QtConfig::SaveShowFullscreenHint(bool show) {
+    UISettings::values.show_fullscreen_hint = show;
+    BeginGroup(Settings::TranslateCategory(Settings::Category::Ui));
+    WriteSettingGeneric(&UISettings::values.show_fullscreen_hint);
+    EndGroup();
+    WriteToIni();
+}
+
 bool QtConfig::SetAddonEnabled(u64 title_id, const std::string& name, bool enabled) {
     if (!global) {
         return false;

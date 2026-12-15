@@ -67,6 +67,7 @@
 #include "lichii/spotlight/theme.h"
 #include "lichii/spotlight/top_bar.h"
 #include "lichii/spotlight/widgets.h"
+#include "lichii/util/qt_base_translation.h"
 #include "lichii/whats_new_dialog.h"
 #include "loading_screen.h"
 #include "qt_common/util/vk.h"
@@ -1766,6 +1767,8 @@ void MainWindow::InitializeWidgets() {
     } else {
         fullscreen_hint =
             new Spotlight::FullscreenHint(Spotlight::FullscreenHint::Kind::Controls, this);
+        connect(fullscreen_hint, &Spotlight::FullscreenHint::Dismissed, this,
+                [this] { config->SaveShowFullscreenHint(false); });
         fullscreen_shader_toast =
             new Spotlight::FullscreenHint(Spotlight::FullscreenHint::Kind::Shaders, this);
     }
@@ -4992,7 +4995,8 @@ void MainWindow::ShowFullscreen() {
         UISettings::values.renderwindow_geometry = render_window->saveGeometry();
         show_fullscreen(render_window);
     }
-    if (fullscreen_hint && !fullscreen_hint_shown) {
+    if (fullscreen_hint && !fullscreen_hint_shown &&
+        UISettings::values.show_fullscreen_hint.GetValue()) {
         fullscreen_hint_shown = true;
         fullscreen_hint->ShowControls(
             ui->action_Single_Window_Mode->isChecked() ? static_cast<QWidget*>(this)
@@ -5253,7 +5257,8 @@ auto CaptureGameListPresentation() {
     return std::tuple{ui.show_add_ons.GetValue(), ui.show_types.GetValue(), ui.show_size.GetValue(),
                       ui.show_play_time.GetValue(), ui.folder_icon_size.GetValue(),
                       ui.row_1_text_id.GetValue(), ui.row_2_text_id.GetValue(),
-                      ui.steamgriddb_api_key.GetValue(), ui.steamgriddb_auto_art.GetValue()};
+                      ui.steamgriddb_api_key.GetValue(), ui.steamgriddb_auto_art.GetValue(),
+                      ui.show_library_banner.GetValue()};
 }
 } // namespace
 
@@ -5266,6 +5271,7 @@ void MainWindow::OpenGlobalConfiguration(bool profiles) {
     const bool old_discord_presence = UISettings::values.enable_discord_presence.GetValue();
     const auto old_library = CaptureGameListScanSettings();
     const auto old_library_presentation = CaptureGameListPresentation();
+    const bool old_show_library_banner = UISettings::values.show_library_banner.GetValue();
     const bool old_gamemode = UISettings::values.enable_gamemode.GetValue();
 #ifdef __unix__
     const bool old_force_x11 = UISettings::values.gui_force_x11.GetValue();
@@ -5408,6 +5414,9 @@ void MainWindow::OpenGlobalConfiguration(bool profiles) {
     if (CaptureGameListPresentation() != old_library_presentation) {
         game_list->RefreshPresentation();
     }
+    if (UISettings::values.show_library_banner.GetValue() != old_show_library_banner) {
+        launcher->UpdateBannerVisibility();
+    }
 
     UISettings::values.configuration_applied = false;
 
@@ -5448,6 +5457,10 @@ void MainWindow::OpenGlobalConfiguration(bool profiles) {
 
     if (!UISettings::values.has_broken_vulkan) {
         renderer_status_action->setEnabled(!emulation_running);
+    }
+
+    if (fullscreen_hint && !UISettings::values.show_fullscreen_hint.GetValue()) {
+        fullscreen_hint->hide();
     }
 
     UpdateStatusButtons();
@@ -7557,7 +7570,8 @@ void MainWindow::UpdateStatusBar() {
     dlss_evaluations = dlss.evaluations;
     const int left = std::max(shader_notify.ShadersLeft(), 0);
     ingame_bar->Shaders()->SetProgress(shaders_building, left);
-    if (fullscreen_shader_toast && ingame_fullscreen && left > 0) {
+    const bool show_shader_toast = UISettings::values.show_shader_toast.GetValue();
+    if (fullscreen_shader_toast && ingame_fullscreen && left > 0 && show_shader_toast) {
         if (!fullscreen_shader_active) {
             fullscreen_shader_active = true;
             fullscreen_shader_toast->ShowShaders(ui->action_Single_Window_Mode->isChecked()
@@ -7568,6 +7582,9 @@ void MainWindow::UpdateStatusBar() {
             fullscreen_shader_toast->SetShaderCount(shaders_building > 0 ? shaders_building : left);
         }
     } else {
+        if (fullscreen_shader_toast && !show_shader_toast && fullscreen_shader_toast->isVisible()) {
+            fullscreen_shader_toast->hide();
+        }
         fullscreen_shader_active = false;
     }
 
@@ -8337,6 +8354,13 @@ void MainWindow::LoadTranslation() {
 
     if (loaded) {
         qApp->installTranslator(&translator);
+        // Qt's own texts (standard buttons, the macOS application menu), from the qtbase .qm the
+        // build embeds, in the language of the file the app translation actually loaded. With
+        // <System>, walking the system's languages again could land on another one.
+        const QString qt_name = QtBaseTranslation::NameFor(translator.filePath());
+        if (!qt_name.isEmpty() && qt_translator.load(qt_name, QStringLiteral(":/qt_languages/"))) {
+            qApp->installTranslator(&qt_translator);
+        }
     } else if (!language.empty() && language != "en") {
         // A language this build has no translation for shows English, but the setting is kept
         // (the language list marks it as missing), so a build that has the translation shows it
@@ -8351,6 +8375,7 @@ void MainWindow::LoadTranslation() {
 void MainWindow::OnLanguageChanged(const QString& locale) {
     if (UISettings::values.language.GetValue() != std::string("en"))
         qApp->removeTranslator(&translator);
+    qApp->removeTranslator(&qt_translator);
 
     UISettings::values.language = locale.toStdString();
     LoadTranslation();
