@@ -3420,6 +3420,68 @@ Takes effect after restarting the game.</source>
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -20975,6 +21037,72 @@ Takes effect after restarting the game.</source>
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>Show Game Banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -37726,6 +37854,14 @@ To invert the axes, first move your joystick vertically, and then horizontally.<
         <source>Press right stick</source>
         <translation>按下右摇杆</translation>
     </message>
+    <message>
+        <source>Set second binding</source>
+        <translation>设置第二按键绑定</translation>
+    </message>
+    <message>
+        <source>Clear second binding</source>
+        <translation>清除第二按键绑定</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputProfileDialog</name>
@@ -47245,6 +47381,68 @@ To: %2</source>
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -56287,6 +56485,10 @@ Restore defaults</source>
     <message>
         <source>Optional. Without a key, artwork comes through a shared proxy that needs none. With your own key, Lichii asks steamgriddb.com directly.</source>
         <translation>可选。不填密钥时，封面图通过无需密钥的共享代理获取。填入自己的密钥后，Lichii 会直接请求 steamgriddb.com。</translation>
+    </message>
+    <message>
+        <source>Show Game Banner</source>
+        <translation>显示游戏横幅</translation>
     </message>
 </context>
 <context>
@@ -72096,6 +72298,10 @@ Your settings did not change.</source>
         <source>The previous settings could not be put back; the log has the details.</source>
         <translation>无法恢复之前的设置；详情见日志。</translation>
     </message>
+    <message>
+        <source>Multiplayer rooms and public lobby</source>
+        <translation>多人房间和公开大厅</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -84187,6 +84393,68 @@ Takes effect after restarting the game.</source>
     <message>
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
+    </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
     </message>
 </context>
 <context>
@@ -113410,6 +113678,84 @@ Your settings did not change.</source>
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>Set second binding</source>
+        <translation>设置第二按键绑定</translation>
+    </message>
+    <message>
+        <source>Clear second binding</source>
+        <translation>清除第二按键绑定</translation>
+    </message>
+    <message>
+        <source>Show Game Banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Multiplayer rooms and public lobby</source>
+        <translation>多人房间和公开大厅</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -130998,6 +131344,76 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>Show Game Banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Multiplayer rooms and public lobby</source>
+        <translation>多人房间和公开大厅</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -140997,6 +141413,80 @@ Your settings did not change.</source>
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>Set second binding</source>
+        <translation>设置第二按键绑定</translation>
+    </message>
+    <message>
+        <source>Clear second binding</source>
+        <translation>清除第二按键绑定</translation>
+    </message>
+    <message>
+        <source>Show Game Banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -142169,6 +142659,68 @@ This software should not be used to play games you have not legally obtained.</s
     <message>
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
+    </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
     </message>
 </context>
 <context>
@@ -153012,6 +153564,10 @@ NUP 未被更改。</translation>
         <source>None</source>
         <translation>无</translation>
     </message>
+    <message>
+        <source>Multiplayer rooms and public lobby</source>
+        <translation>多人房间和公开大厅</translation>
+    </message>
 </context>
 <context>
     <name>std</name>
@@ -154630,6 +155186,68 @@ You can change this in Settings › Graphics › Advanced › Shaders.</source>
     <message>
         <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
         <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
+    </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
     </message>
 </context>
 <context>
@@ -273582,6 +274200,80 @@ Your settings did not change.</source>
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>Set second binding</source>
+        <translation>设置第二按键绑定</translation>
+    </message>
+    <message>
+        <source>Clear second binding</source>
+        <translation>清除第二按键绑定</translation>
+    </message>
+    <message>
+        <source>Show Game Banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -288705,6 +289397,10 @@ Your settings did not change.</source>
         <source>Close window</source>
         <translation>关闭窗口</translation>
     </message>
+    <message>
+        <source>Multiplayer rooms and public lobby</source>
+        <translation>多人房间和公开大厅</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::WindowButton</name>
@@ -295513,6 +296209,68 @@ To: %2</source>
         <source>All players · Standard fallback per controller</source>
         <translation>所有玩家 · 每个手柄使用标准回退</translation>
     </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>让自旋线程退让</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户机线程在空让出上自旋时，让出宿主机 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>在全屏时显示着色器构建弹窗</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>游戏库上方的横幅和背景图</translation>
+    </message>
+    <message>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续空让出且没有其他可运行内容时，会短暂让出宿主机 CPU 核心而不是空转。
+可节省 CPU 时间和电量，但在会随负载降频的宿主机上可能影响部分帧节奏。</translation>
+    </message>
+    <message>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as &quot;FPS Unlock (built-in)&quot; for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始帧时使用的 Switch 2 VSync 事件频率（默认 60 Hz）。
+超过 60 Hz 时大多数游戏会运行过快；请配合跟随真实时间的游戏补丁使用，例如《塞尔达传说：时之笛》或《王国之泪》的 “FPS Unlock (built-in)”。
+游戏启动时生效。</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译提示</translation>
+    </message>
+    <message>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>着色器构建时在全屏角落显示弹窗。关闭后，退出全屏并展开游戏内状态栏（若已折叠）以查看着色器进度。</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
+    </message>
 </context>
 <context>
     <name>SteamGridDBMatchDialog</name>
@@ -295695,6 +296453,10 @@ To: %2</source>
     <message>
         <source>Optional. Without a key, artwork comes through a shared proxy that needs none. With your own key, Lichii asks steamgriddb.com directly.</source>
         <translation>可选。不填密钥时，封面图通过无需密钥的共享代理获取。填入自己的密钥后，Lichii 会直接请求 steamgriddb.com。</translation>
+    </message>
+    <message>
+        <source>Show Game Banner</source>
+        <translation>显示游戏横幅</translation>
     </message>
 </context>
 <context>
