@@ -21103,6 +21103,10 @@ Takes effect when a game starts.</source>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
     </message>
+    <message>
+        <source>Picture &amp; speed</source>
+        <translation>画面与速度</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -84456,6 +84460,10 @@ Takes effect when a game starts.</source>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
     </message>
+    <message>
+        <source>Name, author or description</source>
+        <translation>名称、作者或描述</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -113756,6 +113764,14 @@ Takes effect when a game starts.</source>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
     </message>
+    <message>
+        <source>Picture &amp; speed</source>
+        <translation>画面与速度</translation>
+    </message>
+    <message>
+        <source>Name, author or description</source>
+        <translation>名称、作者或描述</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -131414,6 +131430,10 @@ Takes effect when a game starts.</source>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
     </message>
+    <message>
+        <source>Picture &amp; speed</source>
+        <translation>画面与速度</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -141486,6 +141506,10 @@ Takes effect when a game starts.</source>
     <message>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
+    </message>
+    <message>
+        <source>Picture &amp; speed</source>
+        <translation>画面与速度</translation>
     </message>
 </context>
 <context>
@@ -153567,6 +153591,10 @@ NUP 未被更改。</translation>
     <message>
         <source>Multiplayer rooms and public lobby</source>
         <translation>多人房间和公开大厅</translation>
+    </message>
+    <message>
+        <source>Multiplayer</source>
+        <translation>多人游戏</translation>
     </message>
 </context>
 <context>
@@ -186682,6 +186710,10 @@ Install them anyway?</source>
     <message>
         <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
         <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
+    </message>
+    <message>
+        <source>Name, author or description</source>
+        <translation>名称、作者或描述</translation>
     </message>
 </context>
 <context>
@@ -274274,6 +274306,10 @@ Takes effect when a game starts.</source>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
     </message>
+    <message>
+        <source>Picture &amp; speed</source>
+        <translation>画面与速度</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -274599,6 +274635,10 @@ Takes effect when a game starts.</source>
     <message>
         <source>Close</source>
         <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Name, author or description</source>
+        <translation>名称、作者或描述</translation>
     </message>
 </context>
 <context>
@@ -289400,6 +289440,10 @@ Takes effect when a game starts.</source>
     <message>
         <source>Multiplayer rooms and public lobby</source>
         <translation>多人房间和公开大厅</translation>
+    </message>
+    <message>
+        <source>Multiplayer</source>
+        <translation>多人游戏</translation>
     </message>
 </context>
 <context>
@@ -321863,6 +321907,10 @@ Install them anyway?</source>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
     </message>
+    <message>
+        <source>Name, author or description</source>
+        <translation>名称、作者或描述</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::ConfigureGraphics</name>
@@ -322194,6 +322242,27 @@ Install them anyway?</source>
     <message>
         <source>Switch user</source>
         <translation>切换用户</translation>
+    </message>
+</context>
+<context>
+    <name>QuickSettings</name>
+    <message>
+        <source>Picture &amp; speed</source>
+        <translation>画面与速度</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::QuickSettings</name>
+    <message>
+        <source>Picture &amp; speed</source>
+        <translation>画面与速度</translation>
+    </message>
+</context>
+<context>
+    <name>ModStore::ModStoreDialog</name>
+    <message>
+        <source>Name, author or description</source>
+        <translation>名称、作者或描述</translation>
     </message>
 </context>
 </TS>
