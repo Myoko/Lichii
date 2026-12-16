@@ -539,7 +539,7 @@ void ConfigureDialog::reject() {
 void ConfigureDialog::OnLanguageChanged(const QString& locale) {
     emit LanguageChanged(locale);
     ApplyConfiguration();
-    reopen_requested = true;
+    follow_up = FollowUp::Reopen;
     accept();
 }
 
@@ -589,11 +589,13 @@ void ConfigureDialog::BuildSettings() {
     const int cpu = settings_page->AddCategory(tr("CPU"), {}, QStringLiteral("cpu"), Tints::Blue());
     const int audio =
         settings_page->AddCategory(tr("Audio"), {}, QStringLiteral("speaker-high"), Tints::Blue());
-    const int controls = settings_page->AddCategory(
+    controls_category = settings_page->AddCategory(
         tr("Controls"), {}, QStringLiteral("game-controller"), Tints::Lavender());
     settings_page->AddDivider();
-    const int general = settings_page->AddCategory(tr("General"), {}, QStringLiteral("gear-six"),
-                                                   Color::TextSoft());
+    general_category = settings_page->AddCategory(tr("General"), {}, QStringLiteral("gear-six"),
+                                                  Color::TextSoft());
+    const int controls = controls_category;
+    const int general = general_category;
     const int hotkeys = settings_page->AddCategory(tr("Hotkeys"), {}, QStringLiteral("keyboard"),
                                                    Color::AccentLight());
     const int diagnostics =
@@ -604,6 +606,25 @@ void ConfigureDialog::BuildSettings() {
             &QAbstractButton::click);
     settings_page->SetProfileWidget(profile_tab->CreateSwitcher([this] { ShowProfiles(); }));
     settings_page->SetBuilder(quick, [this, quick, graphics] {
+        auto* review = new Spotlight::PillButton(tr("Save & review"), {},
+                                                 Spotlight::PillButton::Kind::Accent);
+        review->setProperty("spotlightManageRow", true);
+        review->setEnabled(!system.IsPoweredOn());
+        auto* detail = SettingsPage::AddRow(
+            settings_page->AddSection(quick), tr("Apply recommended settings"),
+            review->isEnabled()
+                ? tr("Saves your edits first. If you apply, all games use these settings instead "
+                     "of their own.")
+                : tr("Stop the game to apply recommended settings."),
+            QStringLiteral("magic-wand"), Tints::Lavender(), review);
+        review->setAccessibleDescription(detail->text());
+        const auto key = QStringLiteral("recommended_settings");
+        SettingsPage::RowOf(detail)->setProperty("settingKey", key);
+        settings_page->SetSearchAliases(key, {tr("best settings")});
+        connect(review, &QAbstractButton::clicked, this, [this] {
+            follow_up = FollowUp::ReviewRecommendedSettings;
+            accept();
+        });
         Spotlight::AddQuickSettings(
             settings_page, quick, graphics_tab.get(), graphics_extensions_tab.get(),
             system_tab.get(), false,
@@ -1661,6 +1682,7 @@ void ConfigureDialog::BuildGeneral(int general, int controls) {
         connect(this, &ConfigureDialog::GraphicsPresetChanged, preset_holder, sync);
         sync();
     }
+    get_started_presets = presets;
     auto* get_started = new Spotlight::PillButton(tr("Open"));
     connect(get_started, &QAbstractButton::clicked, this,
             [this, controls, presets] { OpenGetStarted(controls, presets); });
@@ -2385,10 +2407,16 @@ void ConfigureDialog::AddGameFolder() {
     }
 }
 
-void ConfigureDialog::OpenGetStarted(int controls, const QList<PresetCard*>& presets) {
+bool ConfigureDialog::RunGetStarted(QWidget* wizard_parent) {
+    settings_page->SetCategory(general_category);
+    return OpenGetStarted(controls_category, get_started_presets, wizard_parent);
+}
+
+bool ConfigureDialog::OpenGetStarted(int controls, const QList<PresetCard*>& presets,
+                                     QWidget* wizard_parent) {
     EnsureInput();
     const auto* player = input_tab->Player(0);
-    Spotlight::GetStarted wizard(this, system,
+    Spotlight::GetStarted wizard(wizard_parent ? wizard_parent : this, system,
                                  {
                                      .game_folders =
                                          [this] {
@@ -2413,5 +2441,7 @@ void ConfigureDialog::OpenGetStarted(int controls, const QList<PresetCard*>& pre
         settings_page->SetCategory(controls);
         input_tab->PlayerTabs()->setCurrentIndex(0);
         settings_page->SetCategory(mapping_page);
+        return true;
     }
+    return false;
 }
