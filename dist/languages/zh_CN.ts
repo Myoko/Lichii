@@ -21107,6 +21107,30 @@ Takes effect when a game starts.</source>
         <source>Picture &amp; speed</source>
         <translation>画面与速度</translation>
     </message>
+    <message>
+        <source>Save &amp; review</source>
+        <translation>保存并查看</translation>
+    </message>
+    <message>
+        <source>Apply recommended settings</source>
+        <translation>应用推荐设置</translation>
+    </message>
+    <message>
+        <source>Saves your edits first. If you apply, all games use these settings instead of their own.</source>
+        <translation>先保存你的修改。如果应用，所有游戏将使用这些设置而不是各自的设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to apply recommended settings.</source>
+        <translation>停止游戏后才能应用推荐设置。</translation>
+    </message>
+    <message>
+        <source>best settings</source>
+        <translation>最佳设置</translation>
+    </message>
+    <message>
+        <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
+        <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -56612,6 +56636,10 @@ Restore defaults</source>
         <source>Trigger intensity: 1–100% in steps of 5. Available when Trigger rumble is on.</source>
         <translation>扳机强度：1–100%，步进 5。开启扳机振动时可用。</translation>
     </message>
+    <message>
+        <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
+        <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureWeb</name>
@@ -72306,6 +72334,38 @@ Your settings did not change.</source>
         <source>Multiplayer rooms and public lobby</source>
         <translation>多人房间和公开大厅</translation>
     </message>
+    <message>
+        <source>Tools &amp; help</source>
+        <translation>工具与帮助</translation>
+    </message>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -84463,6 +84523,34 @@ Takes effect when a game starts.</source>
     <message>
         <source>Name, author or description</source>
         <translation>名称、作者或描述</translation>
+    </message>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
     </message>
 </context>
 <context>
@@ -97086,6 +97174,26 @@ NUP 未被更改。</translation>
     <message>
         <source>%1 · %2</source>
         <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Save &amp; review</source>
+        <translation>保存并查看</translation>
+    </message>
+    <message>
+        <source>Apply recommended settings</source>
+        <translation>应用推荐设置</translation>
+    </message>
+    <message>
+        <source>Saves your edits first. If you apply, all games use these settings instead of their own.</source>
+        <translation>先保存你的修改。如果应用，所有游戏将使用这些设置而不是各自的设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to apply recommended settings.</source>
+        <translation>停止游戏后才能应用推荐设置。</translation>
+    </message>
+    <message>
+        <source>best settings</source>
+        <translation>最佳设置</translation>
     </message>
 </context>
 <context>
@@ -113771,6 +113879,62 @@ Takes effect when a game starts.</source>
     <message>
         <source>Name, author or description</source>
         <translation>名称、作者或描述</translation>
+    </message>
+    <message>
+        <source>Save &amp; review</source>
+        <translation>保存并查看</translation>
+    </message>
+    <message>
+        <source>Apply recommended settings</source>
+        <translation>应用推荐设置</translation>
+    </message>
+    <message>
+        <source>Saves your edits first. If you apply, all games use these settings instead of their own.</source>
+        <translation>先保存你的修改。如果应用，所有游戏将使用这些设置而不是各自的设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to apply recommended settings.</source>
+        <translation>停止游戏后才能应用推荐设置。</translation>
+    </message>
+    <message>
+        <source>best settings</source>
+        <translation>最佳设置</translation>
+    </message>
+    <message>
+        <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
+        <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Tools &amp; help</source>
+        <translation>工具与帮助</translation>
+    </message>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
     </message>
 </context>
 <context>
@@ -131434,6 +131598,34 @@ Takes effect when a game starts.</source>
         <source>Picture &amp; speed</source>
         <translation>画面与速度</translation>
     </message>
+    <message>
+        <source>Save &amp; review</source>
+        <translation>保存并查看</translation>
+    </message>
+    <message>
+        <source>Apply recommended settings</source>
+        <translation>应用推荐设置</translation>
+    </message>
+    <message>
+        <source>Saves your edits first. If you apply, all games use these settings instead of their own.</source>
+        <translation>先保存你的修改。如果应用，所有游戏将使用这些设置而不是各自的设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to apply recommended settings.</source>
+        <translation>停止游戏后才能应用推荐设置。</translation>
+    </message>
+    <message>
+        <source>best settings</source>
+        <translation>最佳设置</translation>
+    </message>
+    <message>
+        <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
+        <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Tools &amp; help</source>
+        <translation>工具与帮助</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -141511,6 +141703,30 @@ Takes effect when a game starts.</source>
         <source>Picture &amp; speed</source>
         <translation>画面与速度</translation>
     </message>
+    <message>
+        <source>Save &amp; review</source>
+        <translation>保存并查看</translation>
+    </message>
+    <message>
+        <source>Apply recommended settings</source>
+        <translation>应用推荐设置</translation>
+    </message>
+    <message>
+        <source>Saves your edits first. If you apply, all games use these settings instead of their own.</source>
+        <translation>先保存你的修改。如果应用，所有游戏将使用这些设置而不是各自的设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to apply recommended settings.</source>
+        <translation>停止游戏后才能应用推荐设置。</translation>
+    </message>
+    <message>
+        <source>best settings</source>
+        <translation>最佳设置</translation>
+    </message>
+    <message>
+        <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
+        <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -145040,6 +145256,34 @@ Your settings did not change.</source>
         <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
         <translation>新版本已安装。上一版本保留在 %1 中。现在重启吗？</translation>
     </message>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -145887,6 +146131,34 @@ Most mods are RomFS mods, but patches (.pchtxt) are typically ExeFS mods.</sourc
         <translation>无法自动检测模组类型。请手动说明你下载的模组类型。
 
 大多数模组是 RomFS 模组，但补丁（.pchtxt）通常是 ExeFS 模组。</translation>
+    </message>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
     </message>
 </context>
 <context>
@@ -153596,6 +153868,10 @@ NUP 未被更改。</translation>
         <source>Multiplayer</source>
         <translation>多人游戏</translation>
     </message>
+    <message>
+        <source>Tools &amp; help</source>
+        <translation>工具与帮助</translation>
+    </message>
 </context>
 <context>
     <name>std</name>
@@ -154436,6 +154712,34 @@ OS 报告的错误: %1</translation>
     <message>
         <source>Failed to create or open shader cache for this title, ensure your app data directory has write permissions.</source>
         <translation>无法为此游戏创建或打开着色器缓存,请确保您的 app data 目录具有写入权限。</translation>
+    </message>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
     </message>
 </context>
 <context>
@@ -186714,6 +187018,34 @@ Install them anyway?</source>
     <message>
         <source>Name, author or description</source>
         <translation>名称、作者或描述</translation>
+    </message>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
     </message>
 </context>
 <context>
@@ -274310,6 +274642,30 @@ Takes effect when a game starts.</source>
         <source>Picture &amp; speed</source>
         <translation>画面与速度</translation>
     </message>
+    <message>
+        <source>Save &amp; review</source>
+        <translation>保存并查看</translation>
+    </message>
+    <message>
+        <source>Apply recommended settings</source>
+        <translation>应用推荐设置</translation>
+    </message>
+    <message>
+        <source>Saves your edits first. If you apply, all games use these settings instead of their own.</source>
+        <translation>先保存你的修改。如果应用，所有游戏将使用这些设置而不是各自的设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to apply recommended settings.</source>
+        <translation>停止游戏后才能应用推荐设置。</translation>
+    </message>
+    <message>
+        <source>best settings</source>
+        <translation>最佳设置</translation>
+    </message>
+    <message>
+        <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
+        <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -289444,6 +289800,10 @@ Takes effect when a game starts.</source>
     <message>
         <source>Multiplayer</source>
         <translation>多人游戏</translation>
+    </message>
+    <message>
+        <source>Tools &amp; help</source>
+        <translation>工具与帮助</translation>
     </message>
 </context>
 <context>
@@ -322263,6 +322623,136 @@ Install them anyway?</source>
     <message>
         <source>Name, author or description</source>
         <translation>名称、作者或描述</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::RecommendedSettingsDialog</name>
+    <message>
+        <source>Save &amp; review</source>
+        <translation>保存并查看</translation>
+    </message>
+    <message>
+        <source>Apply recommended settings</source>
+        <translation>应用推荐设置</translation>
+    </message>
+    <message>
+        <source>Saves your edits first. If you apply, all games use these settings instead of their own.</source>
+        <translation>先保存你的修改。如果应用，所有游戏将使用这些设置而不是各自的设置。</translation>
+    </message>
+    <message>
+        <source>Stop the game to apply recommended settings.</source>
+        <translation>停止游戏后才能应用推荐设置。</translation>
+    </message>
+    <message>
+        <source>best settings</source>
+        <translation>最佳设置</translation>
+    </message>
+</context>
+<context>
+    <name>VibrationPage</name>
+    <message>
+        <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
+        <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::VibrationPage</name>
+    <message>
+        <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
+        <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
+    </message>
+</context>
+<context>
+    <name>ContentManager</name>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>Compress</name>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>QtCommon::Frontend</name>
+    <message>
+        <source>Emulation Running</source>
+        <translation>模拟正在运行</translation>
+    </message>
+    <message>
+        <source>Please stop the running game before importing data.</source>
+        <translation>导入数据前请先停止正在运行的游戏。</translation>
+    </message>
+    <message>
+        <source>Imported with Backup Retained</source>
+        <translation>已导入，但保留了备份</translation>
+    </message>
+    <message>
+        <source>Data was imported successfully, but the previous backup could not be removed automatically:
+%1
+
+You may delete it manually.</source>
+        <translation>数据导入成功，但无法自动删除之前的备份：
+%1
+
+你可以手动删除它。</translation>
+    </message>
+    <message>
+        <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
+%1</source>
+        <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
     </message>
 </context>
 </TS>
