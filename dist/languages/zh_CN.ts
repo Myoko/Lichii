@@ -3482,6 +3482,18 @@ Takes effect when a game starts.</source>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
     </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -21130,6 +21142,18 @@ Takes effect when a game starts.</source>
     <message>
         <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
         <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
+    </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
 </context>
 <context>
@@ -47470,6 +47494,18 @@ Takes effect when a game starts.</source>
     <message>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
+    </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
 </context>
 <context>
@@ -84552,6 +84588,18 @@ You may delete it manually.</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
 %1</translation>
     </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -113936,6 +113984,18 @@ You may delete it manually.</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
 %1</translation>
     </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -131626,6 +131686,18 @@ Takes effect when a game starts.</source>
         <source>Tools &amp; help</source>
         <translation>工具与帮助</translation>
     </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -141727,6 +141799,18 @@ Takes effect when a game starts.</source>
         <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
         <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
     </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -142961,6 +143045,18 @@ Takes effect when a game starts.</source>
     <message>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
+    </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
 </context>
 <context>
@@ -274666,6 +274762,18 @@ Takes effect when a game starts.</source>
         <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
         <translation>通过 DualSense 的触觉执行器播放 HD 振动，左右分别驱动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；其他情况使用标准振动。</translation>
     </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -296674,6 +296782,18 @@ Takes effect when a game starts.</source>
     <message>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
+    </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
 </context>
 <context>
