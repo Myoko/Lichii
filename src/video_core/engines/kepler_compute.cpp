@@ -907,7 +907,7 @@ bool KeplerCompute::ProcessGameDlss(u64 program_id, u64 native_key) {
     }
     if (VideoCommon::ScarletUpscale::Matches(program_id, native_key)) {
         dlss_chain.output_pass = VideoCommon::ScarletUpscale::Enabled(
-            Settings::values.nvidia_dlss.GetValue(), Settings::values.game_dlss_network.GetValue(),
+            Settings::values.game_dlss_network.GetValue(),
             std::getenv("EDEN_NX2_DLSS_REPLACEMENT"));
         return false;
     }
@@ -1839,7 +1839,7 @@ bool KeplerCompute::TryScarletUpscale() {
     namespace Scarlet = VideoCommon::ScarletUpscale;
     using VideoCore::Surface::PixelFormat;
     const auto& cb = launch_description.const_buffer_config[0];
-    if (!rasterizer->UsesNvidiaDlss() || !(launch_description.const_buffer_enable_mask & 1) ||
+    if (!(launch_description.const_buffer_enable_mask & 1) ||
         cb.size.Value() < Scarlet::OutputOffset + 4 ||
         !memory_manager.IsFullyMappedRange(cb.Address(), Scarlet::OutputOffset + 4)) {
         return false;

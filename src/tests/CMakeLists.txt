@@ -252,6 +252,7 @@ add_executable(tests
     hid_core/npad_assignment.cpp
     hid_core/second_button_binding.cpp
     hid_core/sensor_info.cpp
+    hid_core/joycon2link_reconnect_replay.cpp
     common/flat_allocator.cpp
     common/paged_scalar.cpp
     common/queue_lifetime.cpp
@@ -436,6 +437,7 @@ add_executable(tests
     video_core/stale_pages.cpp
     input_common/calibration_configuration_job.cpp
     input_common/udp_release.cpp
+    input_common/joycon2link_direct_senders.cpp
 )
 
 create_target_directory_groups(tests)
