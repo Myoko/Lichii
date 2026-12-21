@@ -3494,6 +3494,10 @@ Takes effect when a game starts.</source>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -21155,6 +21159,30 @@ Takes effect when a game starts.</source>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -36313,6 +36341,46 @@ Restore defaults</source>
         <source>Press right stick</source>
         <translation>按下右摇杆</translation>
     </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Player 2 is connected with a controller that is not a JoyCon2Link Direct Joy-Con. Disconnect Player 2 or change its device first.</source>
+        <translation>玩家 2 连接的控制器不是 JoyCon2Link 直连 Joy-Con。请先断开玩家 2 或更改其设备。</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
+    </message>
+    <message>
+        <source>This game does not support the requested Joy-Con layout.</source>
+        <translation>此游戏不支持所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Could not apply the requested Joy-Con layout.</source>
+        <translation>无法应用所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Joy-Cons split across P1 and P2</source>
+        <translation>Joy-Con 已拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Joy-Cons joined on P1</source>
+        <translation>Joy-Con 已在 P1 合并</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputAdvanced</name>
@@ -36561,6 +36629,26 @@ Restore defaults</source>
     <message>
         <source>Use left Joy-Con 2 for mouse mode</source>
         <translation>使用左手 Joy-Con 2 进行鼠标模式</translation>
+    </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
     </message>
 </context>
 <context>
@@ -37913,6 +38001,26 @@ To invert the axes, first move your joystick vertically, and then horizontally.<
     <message>
         <source>Clear second binding</source>
         <translation>清除第二按键绑定</translation>
+    </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
     </message>
 </context>
 <context>
@@ -47506,6 +47614,10 @@ Takes effect when a game starts.</source>
     <message>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
     </message>
 </context>
 <context>
@@ -66706,6 +66818,10 @@ Debug Message: </source>
         <source>In-game Menu</source>
         <translation>游戏内菜单</translation>
     </message>
+    <message>
+        <source>Toggle JoyCon2Link Join/Split</source>
+        <translation>切换 JoyCon2Link 合并/拆分</translation>
+    </message>
 </context>
 <context>
     <name>InstallDialog</name>
@@ -72401,6 +72517,26 @@ You may delete it manually.</source>
 %1</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
 %1</translation>
+    </message>
+    <message>
+        <source>Player 2 is connected with a controller that is not a JoyCon2Link Direct Joy-Con. Disconnect Player 2 or change its device first.</source>
+        <translation>玩家 2 连接的控制器不是 JoyCon2Link 直连 Joy-Con。请先断开玩家 2 或更改其设备。</translation>
+    </message>
+    <message>
+        <source>This game does not support the requested Joy-Con layout.</source>
+        <translation>此游戏不支持所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Could not apply the requested Joy-Con layout.</source>
+        <translation>无法应用所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Joy-Cons split across P1 and P2</source>
+        <translation>Joy-Con 已拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Joy-Cons joined on P1</source>
+        <translation>Joy-Con 已在 P1 合并</translation>
     </message>
 </context>
 <context>
@@ -84599,6 +84735,14 @@ You may delete it manually.</source>
     <message>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>Toggle JoyCon2Link Join/Split</source>
+        <translation>切换 JoyCon2Link 合并/拆分</translation>
     </message>
 </context>
 <context>
@@ -113996,6 +114140,54 @@ You may delete it manually.</source>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Player 2 is connected with a controller that is not a JoyCon2Link Direct Joy-Con. Disconnect Player 2 or change its device first.</source>
+        <translation>玩家 2 连接的控制器不是 JoyCon2Link 直连 Joy-Con。请先断开玩家 2 或更改其设备。</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
+    </message>
+    <message>
+        <source>This game does not support the requested Joy-Con layout.</source>
+        <translation>此游戏不支持所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Could not apply the requested Joy-Con layout.</source>
+        <translation>无法应用所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Joy-Cons split across P1 and P2</source>
+        <translation>Joy-Con 已拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Joy-Cons joined on P1</source>
+        <translation>Joy-Con 已在 P1 合并</translation>
+    </message>
+    <message>
+        <source>Toggle JoyCon2Link Join/Split</source>
+        <translation>切换 JoyCon2Link 合并/拆分</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -131698,6 +131890,10 @@ Takes effect when a game starts.</source>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -141811,6 +142007,34 @@ Takes effect when a game starts.</source>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
+    </message>
+    <message>
+        <source>Toggle JoyCon2Link Join/Split</source>
+        <translation>切换 JoyCon2Link 合并/拆分</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -143057,6 +143281,10 @@ Takes effect when a game starts.</source>
     <message>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
     </message>
 </context>
 <context>
@@ -145379,6 +145607,26 @@ You may delete it manually.</source>
 %1</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
 %1</translation>
+    </message>
+    <message>
+        <source>Player 2 is connected with a controller that is not a JoyCon2Link Direct Joy-Con. Disconnect Player 2 or change its device first.</source>
+        <translation>玩家 2 连接的控制器不是 JoyCon2Link 直连 Joy-Con。请先断开玩家 2 或更改其设备。</translation>
+    </message>
+    <message>
+        <source>This game does not support the requested Joy-Con layout.</source>
+        <translation>此游戏不支持所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Could not apply the requested Joy-Con layout.</source>
+        <translation>无法应用所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Joy-Cons split across P1 and P2</source>
+        <translation>Joy-Con 已拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Joy-Cons joined on P1</source>
+        <translation>Joy-Con 已在 P1 合并</translation>
     </message>
 </context>
 <context>
@@ -212318,6 +212566,10 @@ Restore defaults</source>
         <source>Select game folder</source>
         <translation>选择游戏文件夹</translation>
     </message>
+    <message>
+        <source>Toggle JoyCon2Link Join/Split</source>
+        <translation>切换 JoyCon2Link 合并/拆分</translation>
+    </message>
 </context>
 <context>
     <name>PresetCard</name>
@@ -274774,6 +275026,30 @@ Takes effect when a game starts.</source>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
     </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -296794,6 +297070,10 @@ Takes effect when a game starts.</source>
     <message>
         <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
         <translation>在 64 位游戏运行前编译其部分代码。需要共享多核 Dynarmic 缓存。会增加启动时间和内存占用。</translation>
+    </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
     </message>
 </context>
 <context>
@@ -322649,6 +322929,26 @@ Install them anyway?</source>
         <source>Press right stick</source>
         <translation>按下右摇杆</translation>
     </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::ConfigureInputPlayer</name>
@@ -322711,6 +323011,26 @@ Install them anyway?</source>
     <message>
         <source>Press right stick</source>
         <translation>按下右摇杆</translation>
+    </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
     </message>
 </context>
 <context>
@@ -322873,6 +323193,72 @@ You may delete it manually.</source>
 %1</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
 %1</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ConfigureInputAdvanced</name>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
+    </message>
+</context>
+<context>
+    <name>InputCommon</name>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 合并到 P1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Player 2 is connected with a controller that is not a JoyCon2Link Direct Joy-Con. Disconnect Player 2 or change its device first.</source>
+        <translation>玩家 2 连接的控制器不是 JoyCon2Link 直连 Joy-Con。请先断开玩家 2 或更改其设备。</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
+    </message>
+    <message>
+        <source>This game does not support the requested Joy-Con layout.</source>
+        <translation>此游戏不支持所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Could not apply the requested Joy-Con layout.</source>
+        <translation>无法应用所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Joy-Cons split across P1 and P2</source>
+        <translation>Joy-Con 已拆分到 P1 和 P2</translation>
+    </message>
+    <message>
+        <source>Joy-Cons joined on P1</source>
+        <translation>Joy-Con 已在 P1 合并</translation>
     </message>
 </context>
 </TS>
