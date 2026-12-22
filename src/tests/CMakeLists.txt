@@ -422,6 +422,7 @@ add_executable(tests
     video_core/vertex_input_cache.cpp
     video_core/detached_graphics_environment.cpp
     video_core/graphics_pipeline_library_policy.cpp
+    video_core/push_descriptor_policy.cpp
     video_core/shader_invalidation.cpp
     video_core/descriptor_table.cpp
     video_core/descriptor_payload_growth.cpp
@@ -488,7 +489,9 @@ target_link_libraries(texture_conversion_oom_tests PRIVATE common stb Catch2::Ca
 add_test(NAME texture_conversion_oom_tests COMMAND texture_conversion_oom_tests)
 
 if (TARGET dynarmic::dynarmic)
+    target_sources(tests PRIVATE core/jit_rsqrt_estimate.cpp)
     target_sources(tests PRIVATE core/jit_block_links.cpp core/jit_codegen_options.cpp
+        core/jit_recip_estimate.cpp
         core/jit_fp_to_fixed.cpp
         core/jit_ordered_loads.cpp core/jit_round_int.cpp core/jit_vector_round_int16.cpp
         core/window_trace.cpp)
