@@ -72538,6 +72538,14 @@ You may delete it manually.</source>
         <source>Joy-Cons joined on P1</source>
         <translation>Joy-Con 已在 P1 合并</translation>
     </message>
+    <message>
+        <source>Raw amiibo images (%1);;All Files (*)</source>
+        <translation>原始 amiibo 镜像文件 (%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
+        <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -84743,6 +84751,14 @@ You may delete it manually.</source>
     <message>
         <source>Toggle JoyCon2Link Join/Split</source>
         <translation>切换 JoyCon2Link 合并/拆分</translation>
+    </message>
+    <message>
+        <source>Raw amiibo images (%1);;All Files (*)</source>
+        <translation>原始 amiibo 镜像文件 (%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
+        <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
     </message>
 </context>
 <context>
@@ -114187,6 +114203,14 @@ You may delete it manually.</source>
     <message>
         <source>Toggle JoyCon2Link Join/Split</source>
         <translation>切换 JoyCon2Link 合并/拆分</translation>
+    </message>
+    <message>
+        <source>Raw amiibo images (%1);;All Files (*)</source>
+        <translation>原始 amiibo 镜像文件 (%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
+        <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
     </message>
 </context>
 <context>
@@ -145628,6 +145652,14 @@ You may delete it manually.</source>
         <source>Joy-Cons joined on P1</source>
         <translation>Joy-Con 已在 P1 合并</translation>
     </message>
+    <message>
+        <source>Raw amiibo images (%1);;All Files (*)</source>
+        <translation>原始 amiibo 镜像文件 (%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
+        <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -155130,6 +155162,14 @@ You may delete it manually.</source>
     <message>
         <source>Select Screenshots Path...</source>
         <translation>选择截图保存位置...</translation>
+    </message>
+    <message>
+        <source>Raw amiibo images (%1);;All Files (*)</source>
+        <translation>原始 amiibo 镜像文件 (%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
+        <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
     </message>
 </context>
 <context>
