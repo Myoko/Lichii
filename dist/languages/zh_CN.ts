@@ -21183,6 +21183,310 @@ Takes effect when a game starts.</source>
         <source>GR</source>
         <translation>GR</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -36381,6 +36685,310 @@ Restore defaults</source>
         <source>Joy-Cons joined on P1</source>
         <translation>Joy-Con 已在 P1 合并</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputAdvanced</name>
@@ -38021,6 +38629,310 @@ To invert the axes, first move your joystick vertically, and then horizontally.<
     <message>
         <source>GR</source>
         <translation>GR</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -56666,6 +57578,310 @@ Restore defaults</source>
         <source>Show Game Banner</source>
         <translation>显示游戏横幅</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureVibration</name>
@@ -60178,6 +61394,310 @@ NUP 未被更改。</translation>
         <location filename="../../src/lichii/multiplayer/direct_connect.cpp" line="128"/>
         <source>Connect</source>
         <translation>连接</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -64407,6 +65927,310 @@ Install them anyway?</source>
         <source>Game: %1 FPS (%2 shown)</source>
         <translation>游戏：%1 FPS（显示 %2）</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>GameListItemCompat</name>
@@ -66589,6 +68413,310 @@ Debug Message: </source>
         <source>Unlisted</source>
         <translation>私有</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>Hotkeys</name>
@@ -66821,6 +68949,310 @@ Debug Message: </source>
     <message>
         <source>Toggle JoyCon2Link Join/Split</source>
         <translation>切换 JoyCon2Link 合并/拆分</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -72545,6 +74977,310 @@ You may delete it manually.</source>
     <message>
         <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
         <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -84760,6 +87496,310 @@ You may delete it manually.</source>
         <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
         <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -91430,6 +94470,310 @@ By selecting &quot;From Lichii&quot;, previous save data stored in Ryujinx will 
         <source>Press the new key combination</source>
         <translation>按下新的按键组合</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>SetPlayTimeDialog</name>
@@ -94204,6 +97548,310 @@ or click to browse</source>
     <message>
         <source>Empty: search without a key</source>
         <translation>留空：无密钥搜索</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -114212,6 +117860,310 @@ You may delete it manually.</source>
         <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
         <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -131918,6 +135870,310 @@ Takes effect when a game starts.</source>
         <source>JoyCon2Link Direct</source>
         <translation>JoyCon2Link 直连</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -142059,6 +146315,310 @@ Takes effect when a game starts.</source>
         <source>Toggle JoyCon2Link Join/Split</source>
         <translation>切换 JoyCon2Link 合并/拆分</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -143309,6 +147869,310 @@ Takes effect when a game starts.</source>
     <message>
         <source>JoyCon2Link Direct</source>
         <translation>JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -145660,6 +150524,310 @@ You may delete it manually.</source>
         <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
         <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -145686,6 +150854,310 @@ You may delete it manually.</source>
     <message>
         <source>Use this crop</source>
         <translation>使用此裁剪</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -145765,6 +151237,310 @@ You may delete it manually.</source>
     <message>
         <source>NX archive (*.nx)</source>
         <translation>NX 归档 (*.nx)</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -146006,6 +151782,310 @@ You may delete it manually.</source>
     <message>
         <source>Custom image · %1 × %1</source>
         <translation>自定义图片 · %1 × %1</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -150722,6 +156802,310 @@ NUP 未被更改。</translation>
         <source>Back</source>
         <translation>返回</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>Launcher</name>
@@ -152119,6 +158503,310 @@ NUP 未被更改。</translation>
         <source>None</source>
         <translation>无</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>QPixmapCache</name>
@@ -152141,6 +158829,310 @@ NUP 未被更改。</translation>
     <message>
         <source>Rescan library</source>
         <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -154630,6 +161622,310 @@ Remove and sign out those sign-ins? Keep them if the profiles are in another NAN
         <source>The icon cannot be saved.</source>
         <translation>无法保存图标。</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>QGuiApplication</name>
@@ -155170,6 +162466,310 @@ You may delete it manually.</source>
     <message>
         <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
         <translation>请选择原始 amiibo 镜像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -212610,6 +220210,310 @@ Restore defaults</source>
         <source>Toggle JoyCon2Link Join/Split</source>
         <translation>切换 JoyCon2Link 合并/拆分</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>PresetCard</name>
@@ -267477,6 +275381,310 @@ NUP 未被更改。</translation>
         <source>Back</source>
         <translation>返回</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::StoppingOverlay</name>
@@ -275090,6 +283298,310 @@ Takes effect when a game starts.</source>
         <source>GR</source>
         <translation>GR</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -281545,6 +290057,310 @@ Takes effect when a game starts.</source>
     <message>
         <source>Rescan library</source>
         <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 <context>
@@ -323083,6 +331899,310 @@ Install them anyway?</source>
         <source>Switch user</source>
         <translation>切换用户</translation>
     </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
 </context>
 <context>
     <name>QuickSettings</name>
@@ -323299,6 +332419,3383 @@ You may delete it manually.</source>
     <message>
         <source>Joy-Cons joined on P1</source>
         <translation>Joy-Con 已在 P1 合并</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::BigPictureNav</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>BigPictureNav</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ControllerKeyboard</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>ControllerKeyboard</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::FilePicker</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>FilePicker</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::PromptCard</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>PromptCard</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>Callbacks</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Callbacks</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>CompatibilityReport</name>
+    <message>
+        <source>GPU driver</source>
+        <translation>GPU 驱动</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要正在运行的 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>以 Big Picture 模式启动</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏沙发/手柄游戏库视图（也可从“视图 → Big Picture 模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>Big Picture 启动动画</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入 Big Picture 模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个绑定，然后按手柄按钮</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 阈值</translation>
+    </message>
+    <message>
+        <source>Decrease %1</source>
+        <translation>减少 %1</translation>
+    </message>
+    <message>
+        <source>Increase %1</source>
+        <translation>增加 %1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置档</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机徽章</translation>
+    </message>
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机&amp;徽章</translation>
+    </message>
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>用十字键移动方块。确认可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Prev</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>向左移动</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>向右移动</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Location</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>File name</source>
+        <translation>文件名</translation>
+    </message>
+    <message>
+        <source>Show hidden</source>
+        <translation>显示隐藏项</translation>
+    </message>
+    <message>
+        <source>Select folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>Cannot open this folder.</source>
+        <translation>无法打开此文件夹。</translation>
+    </message>
+    <message>
+        <source>Parent folder</source>
+        <translation>上级文件夹</translation>
+    </message>
+    <message>
+        <source>No subfolders</source>
+        <translation>没有子文件夹</translation>
+    </message>
+    <message>
+        <source>No matching files or folders</source>
+        <translation>没有匹配的文件或文件夹</translation>
+    </message>
+    <message>
+        <source>This item is no longer available.</source>
+        <translation>该项目已不可用。</translation>
+    </message>
+    <message>
+        <source>Open (%1)</source>
+        <translation>打开（%1）</translation>
+    </message>
+    <message>
+        <source>This folder is no longer available.</source>
+        <translation>此文件夹已不可用。</translation>
+    </message>
+    <message>
+        <source>A selected file is no longer available.</source>
+        <translation>所选的文件已不可用。</translation>
+    </message>
+    <message>
+        <source>A folder already has this name.</source>
+        <translation>已存在同名的文件夹。</translation>
+    </message>
+    <message>
+        <source>Replace file?</source>
+        <translation>替换文件？</translation>
+    </message>
+    <message>
+        <source>Replace “%1”?</source>
+        <translation>替换“%1”？</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>In-game menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>In-game menu › More controls</source>
+        <translation>游戏内菜单 › 更多控制</translation>
+    </message>
+    <message>
+        <source>Resolution · Scaling filter</source>
+        <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>Big Picture 菜单</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
+    </message>
+    <message>
+        <source>While playing, open the in-game menu with %1</source>
+        <translation>游玩时按 %1 打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击确定。</translation>
+    </message>
+    <message>
+        <source>%1 · Choose a key and modifiers</source>
+        <translation>%1 · 选择按键和修饰键</translation>
+    </message>
+    <message>
+        <source>Choose a key</source>
+        <translation>选择按键</translation>
+    </message>
+    <message>
+        <source>Toggle Big Picture Mode</source>
+        <translation>切换 Big Picture 模式</translation>
+    </message>
+    <message>
+        <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
+        <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
 </context>
 </TS>
