@@ -21487,6 +21487,322 @@ Takes effect when a game starts.</source>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -75282,6 +75598,322 @@ You may delete it manually.</source>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -87799,6 +88431,322 @@ You may delete it manually.</source>
     <message>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
     </message>
 </context>
 <context>
@@ -100940,6 +101888,322 @@ NUP 未被更改。</translation>
     <message>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
+    </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
     </message>
 </context>
 <context>
@@ -118163,6 +119427,322 @@ You may delete it manually.</source>
     <message>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
     </message>
 </context>
 <context>
@@ -136174,6 +137754,322 @@ Takes effect when a game starts.</source>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -146619,6 +148515,322 @@ Takes effect when a game starts.</source>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -147021,6 +149233,322 @@ This software should not be used to play games you have not legally obtained.</s
     <message>
         <source>Skip</source>
         <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
     </message>
 </context>
 <context>
@@ -148173,6 +150701,322 @@ Takes effect when a game starts.</source>
     <message>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
     </message>
 </context>
 <context>
@@ -150827,6 +153671,322 @@ You may delete it manually.</source>
     <message>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
     </message>
 </context>
 <context>
@@ -195030,6 +198190,322 @@ You may delete it manually.</source>
 %1</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
 %1</translation>
+    </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
     </message>
 </context>
 <context>
@@ -283602,6 +287078,322 @@ Takes effect when a game starts.</source>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -335796,6 +339588,3515 @@ You may delete it manually.</source>
     <message>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+</context>
+<context>
+    <name>AutomaticReportsQuestion</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::AutomaticReportsQuestion</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>AutomaticReportView</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::AutomaticReportView</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::BugReportDialog</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>BugReportCard</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::BugReportCard</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>BugReportPrivacyDialog</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::BugReportPrivacyDialog</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>BugReporter</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::BugReporter</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>自动帮助修复 Lichii 吗？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Lichii is still improving fast, and every game breaks in its own way. When something goes wrong, such as a game that crashes or won’t start, Lichii can send us a small anonymized report. Reports show us what to fix first and help our tools start on a fix sooner.</source>
+        <translation>Lichii 仍在快速改进，而每个游戏的出错方式各不相同。当出现问题（例如游戏崩溃或无法启动）时，Lichii 可以向我们发送一份小型匿名报告。报告能让我们知道优先修复什么，并帮助我们的工具更早开始修复。</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在设置中更改此项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>出了什么问题，以及出在 Lichii 代码的哪个位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>你的处理器、内存大小、显卡、驱动和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、截图、存档或账号。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动内存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1，线程 %2</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从本机和报告服务器删除。</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除该报告。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>出了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>截图、此帧中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍在显示画面，则包含该画面中游戏的图像和着色器、%1</translation>
+    </message>
+    <message>
+        <source>This sends a ZIP with %1. It isn’t anonymous. Only Lichii maintainers can open it.</source>
+        <translation>这将发送一个包含 %1 的 ZIP。它不是匿名的，只有 Lichii 维护者可以打开。</translation>
+    </message>
+    <message>
+        <source>This saves a ZIP on this PC with %1. It isn’t anonymous, so send it only to the Lichii maintainers.</source>
+        <translation>这将在本机保存一个包含 %1 的 ZIP。它不是匿名的，因此请只发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。如果关闭 Lichii，它会在下次启动时继续。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后 Lichii 会发送它。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自行重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如询问此报告，请提及这个 ID。它也可以在“设置 › 诊断”中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>无法发送</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置 › 诊断”中阅读或删除该报告。</translation>
+    </message>
+    <message>
+        <source>Privacy of bug reports</source>
+        <translation>问题报告的隐私</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
+    </message>
+    <message>
+        <source>What a report holds, who sees it and how to delete it</source>
+        <translation>报告包含什么、谁会看到以及如何删除</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>本机保存了一个 %1 MiB 的 ZIP。请只把它发给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为保持体积较小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>已报告崩溃</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>已报告问题</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 仍保存在本机。</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>它超过了服务器可接收的大小。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内都未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了它。</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>询问报告时请提及 ID</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送一份小型匿名报告</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告问题并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告问题并保存日志…</translation>
     </message>
 </context>
 </TS>
