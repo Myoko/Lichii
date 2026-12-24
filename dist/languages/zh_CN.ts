@@ -21839,6 +21839,10 @@ Takes effect when a game starts.</source>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -75986,6 +75990,10 @@ You may delete it manually.</source>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -88855,6 +88863,10 @@ You may delete it manually.</source>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
     </message>
 </context>
 <context>
@@ -102348,6 +102360,10 @@ NUP 未被更改。</translation>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
     </message>
 </context>
 <context>
@@ -119923,6 +119939,10 @@ You may delete it manually.</source>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
     </message>
 </context>
 <context>
@@ -138286,6 +138306,10 @@ Takes effect when a game starts.</source>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -149083,6 +149107,10 @@ Takes effect when a game starts.</source>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -151341,6 +151369,10 @@ Takes effect when a game starts.</source>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
     </message>
 </context>
 <context>
@@ -154347,6 +154379,10 @@ You may delete it manually.</source>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
     </message>
 </context>
 <context>
@@ -287826,6 +287862,10 @@ Takes effect when a game starts.</source>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -340376,6 +340416,10 @@ You may delete it manually.</source>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::AutomaticReportsQuestion</name>
@@ -341049,6 +341093,10 @@ You may delete it manually.</source>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
     </message>
 </context>
 <context>
@@ -341724,6 +341772,10 @@ You may delete it manually.</source>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
+    </message>
 </context>
 <context>
     <name>BugReportCard</name>
@@ -342079,6 +342131,10 @@ You may delete it manually.</source>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::BugReportCard</name>
@@ -342433,6 +342489,10 @@ You may delete it manually.</source>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
     </message>
 </context>
 <context>
@@ -343499,6 +343559,10 @@ You may delete it manually.</source>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::BugReporter</name>
@@ -343853,6 +343917,10 @@ You may delete it manually.</source>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>This build can’t send reports.</source>
+        <translation>此构建无法发送报告。</translation>
     </message>
 </context>
 <context>
