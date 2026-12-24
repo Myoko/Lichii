@@ -21803,6 +21803,42 @@ Takes effect when a game starts.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -75914,6 +75950,42 @@ You may delete it manually.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -88747,6 +88819,42 @@ You may delete it manually.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -102204,6 +102312,42 @@ NUP 未被更改。</translation>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -119743,6 +119887,42 @@ You may delete it manually.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -138070,6 +138250,42 @@ Takes effect when a game starts.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -148831,6 +149047,42 @@ Takes effect when a game starts.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -149549,6 +149801,42 @@ This software should not be used to play games you have not legally obtained.</s
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -151017,6 +151305,42 @@ Takes effect when a game starts.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -153987,6 +154311,42 @@ You may delete it manually.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -198506,6 +198866,42 @@ You may delete it manually.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -287394,6 +287790,42 @@ Takes effect when a game starts.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -339908,6 +340340,42 @@ You may delete it manually.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::AutomaticReportsQuestion</name>
@@ -340545,6 +341013,42 @@ You may delete it manually.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -341184,6 +341688,42 @@ You may delete it manually.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>BugReportCard</name>
@@ -341502,6 +342042,42 @@ You may delete it manually.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -341822,6 +342398,42 @@ You may delete it manually.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>BugReportPrivacyDialog</name>
@@ -342140,6 +342752,42 @@ You may delete it manually.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 <context>
@@ -342460,6 +343108,42 @@ You may delete it manually.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>BugReporter</name>
@@ -342779,6 +343463,42 @@ You may delete it manually.</source>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
     </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::BugReporter</name>
@@ -343097,6 +343817,81 @@ You may delete it manually.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+</context>
+<context>
+    <name>BugReport</name>
+    <message>
+        <source>logs with folder and mod names, the names of your mods’ files, your settings, your PC’s hardware, and what Lichii was doing, with recent crashes</source>
+        <translation>包含文件夹和 Mod 名称的日志、你的 Mod 文件名、你的设置、你电脑的硬件信息、Lichii 当时正在做的事，以及最近的崩溃</translation>
+    </message>
+    <message>
+        <source>Lichii is sending a small anonymized report.</source>
+        <translation>Lichii 正在发送一份小型匿名报告。</translation>
+    </message>
+    <message>
+        <source>The game looks stuck</source>
+        <translation>游戏似乎卡住了</translation>
+    </message>
+    <message>
+        <source>%1 looks stuck</source>
+        <translation>%1 似乎卡住了</translation>
+    </message>
+    <message>
+        <source>It has shown nothing new for %1 seconds. You can keep waiting, close the game or report it.</source>
+        <translation>已经 %1 秒没有新画面了。你可以继续等待、关闭游戏或报告问题。</translation>
+    </message>
+    <message>
+        <source>It’s running again</source>
+        <translation>它又正常运行了</translation>
+    </message>
+    <message>
+        <source>It started after all</source>
+        <translation>它最终还是启动了</translation>
+    </message>
+    <message>
+        <source>Nothing was sent.</source>
+        <translation>未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Some games take long the first time. Nothing was sent.</source>
+        <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
     </message>
 </context>
 </TS>
