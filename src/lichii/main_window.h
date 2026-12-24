@@ -64,7 +64,7 @@ class GImageInfo;
 class GRenderWindow;
 class LoadingScreen;
 class OverlayDialog;
-class BugReportDialog;
+class BugReporter;
 class ControllerDialog;
 class QLabel;
 class MultiplayerState;
@@ -437,6 +437,9 @@ private slots:
     void OnInstallFirmware();
     void OnInstallFirmwareFromZIP();
     void OnInstallDecryptionKeys();
+    void MaybeAskAboutAutomaticReports();
+    /// Waits for the dialogs of the start.
+    void MaybeReportCrashes();
     void MaybeShowStartupGetStarted();
     void MaybeShowStartupWhatsNew();
     void OnWhatsNew();
@@ -674,7 +677,7 @@ private:
     // A forced pull that has to wait for the game to stop or for the running pull.
     bool nextendo_profile_force{};
     Spotlight::StoppingOverlay* shutdown_dialog{};
-    BugReportDialog* bug_report_dialog{};
+    BugReporter* bug_reporter{};
     PerformanceOverlay* perf_overlay = nullptr;
 #ifdef HAS_RESHADE
     ConfigurePostProcessing* post_processing_dialog = nullptr;
@@ -776,6 +779,7 @@ private:
     bool nup_running{};
     QPointer<ShaderWarmDialog> shader_warm_dialog;
     QPointer<WhatsNewDialog> whats_new_dialog;
+    bool startup_automatic_reports_pending{};
     bool startup_get_started_pending{};
     bool startup_whats_new_pending{};
     NxTools* nx_tools = nullptr;

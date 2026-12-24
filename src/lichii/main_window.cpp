@@ -45,7 +45,8 @@
 #include "install_dialog.h"
 
 #include "bootmanager.h"
-#include "lichii/bug_report_dialog.h"
+#include "lichii/automatic_reports_dialog.h"
+#include "lichii/bug_reporter.h"
 #include "lichii/game/game_list.h"
 #include "lichii/game/search_field.h"
 #include "lichii/mod_store/mod_store_dialog.h"
@@ -236,6 +237,7 @@ static void KeepOnScreen(QWidget* window) {
 #include "common/memory_detect.h"
 #include "common/nextendo.h"
 #include "common/nextendo_switch2.h"
+#include "common/nx2_activity.h"
 #include "common/npln_patch_catalog.h"
 #include "common/scm_rev.h"
 #include "common/scope_exit.h"
@@ -936,6 +938,12 @@ MainWindow::MainWindow(bool has_broken_vulkan)
         });
     }
 
+    QTimer::singleShot(0, this, &MainWindow::MaybeReportCrashes);
+    if (BugReports::CanReportAutomatically() && !launching_content && !PcTrial::SettingsLocked() &&
+        !UISettings::values.automatic_reports_asked.GetValue()) {
+        startup_automatic_reports_pending = true;
+        QTimer::singleShot(0, this, &MainWindow::MaybeAskAboutAutomaticReports);
+    }
     if (first_start && !launching_content) {
         startup_get_started_pending = true;
         QTimer::singleShot(0, this, &MainWindow::MaybeShowStartupGetStarted);
@@ -947,6 +955,7 @@ MainWindow::MainWindow(bool has_broken_vulkan)
 }
 
 MainWindow::~MainWindow() {
+    delete bug_reporter;
     if (nup_cancel) {
         nup_cancel->store(true);
     }
@@ -1342,6 +1351,9 @@ QString ControllerKeys(std::string_view action) {
 
 void MainWindow::InitializeWidgets() {
     render_window = new GRenderWindow(this, input_subsystem);
+    bug_reporter = new BugReporter(*QtCommon::system, render_window, this,
+                                   UISettings::values.automatic_reports.GetValue());
+    connect(this, &MainWindow::EmulationStopping, bug_reporter, &BugReporter::StopCapture);
     render_window->hide();
 
     auto* content = new QWidget(ui->centralwidget);
@@ -1937,6 +1949,18 @@ void MainWindow::InitializeWidgets() {
                              {ingame_menu_action, "In-game Menu"},
                              {ui->action_Show_Status_Bar, "Toggle Status Bar"}});
     running_title_bar->AddMenu(tr("View"), view_menu);
+    auto* help_menu = new Spotlight::Menu(this);
+    // Its own entry, so the label can say what happens to the logs without renaming the action in
+    // the menu bar and Big Picture.
+    auto* report_entry = help_menu->addAction(
+        Spotlight::Icon(u"bug", Spotlight::Color::MenuInk, 16),
+        bug_reporter->CanSend() ? tr("Report a Bug and Send Logs...")
+                                : tr("Report a Bug and Save Logs..."),
+        ui->action_Report_Bug, &QAction::trigger);
+    connect(ui->action_Report_Bug, &QAction::enabledChanged, report_entry, &QAction::setEnabled);
+    help_menu->addAction(ui->action_About);
+    show_hotkeys(help_menu, {{report_entry, "Report a Bug"}});
+    running_title_bar->AddMenu(tr("Help"), help_menu);
     show_hotkeys(ui->menu_Emulation, {{ui->action_Pause, "Continue/Pause Emulation"},
                                       {ui->action_Stop, "Stop Emulation"},
                                       {ui->action_Restart, "Restart Emulation"}});
@@ -2784,7 +2808,6 @@ void MainWindow::UpdateMenuState() {
     }
 
     ui->action_Capture_Screenshot->setEnabled(emulation_running && !is_paused);
-    ui->action_Report_Bug->setEnabled(emulation_running && !is_paused);
 
     if (emulation_running && is_paused) {
         ui->action_Pause->setText(tr("&Continue"));
@@ -3095,8 +3118,11 @@ bool MainWindow::LoadROM(const QString& filename, Service::AM::FrontendAppletPar
         // whatever the desktop composes through it.
         render_window->ReleaseRenderTarget();
         QCoreApplication::sendPostedEvents(nullptr, QEvent::DeferredDelete);
+        // What automatic reports call it. Empty for a game file or key that is missing or bad.
+        std::string_view reason;
         switch (result) {
         case Core::SystemResultStatus::ErrorMemoryAllocation:
+            reason = "memory";
             QMessageBox::critical(
                 this, tr("Not enough memory to start the game"),
                 tr("Lichii could not allocate the game's memory. Close other applications and "
@@ -3109,6 +3135,7 @@ bool MainWindow::LoadROM(const QString& filename, Service::AM::FrontendAppletPar
                                   tr("The ROM format is not supported."));
             break;
         case Core::SystemResultStatus::ErrorVideoCore:
+            reason = "video_core";
             QMessageBox::critical(
                 this, tr("An error occurred initializing the video core."),
                 tr("This is usually caused by outdated GPU drivers. "
@@ -3139,11 +3166,17 @@ bool MainWindow::LoadROM(const QString& filename, Service::AM::FrontendAppletPar
 
                 QMessageBox::critical(this, title, description);
             } else {
+                reason = result == Core::SystemResultStatus::ErrorSystemFiles  ? "system_files"
+                         : result == Core::SystemResultStatus::ErrorSharedFont ? "shared_font"
+                                                                               : "unknown";
                 QMessageBox::critical(
                     this, tr("Error while loading ROM!"),
                     tr("An unknown error occurred. Please see the log for more details."));
             }
             break;
+        }
+        if (!reason.empty()) {
+            bug_reporter->ReportLaunchFailure(reason);
         }
         return false;
     }
@@ -3296,7 +3329,9 @@ void MainWindow::BootGame(const QString& filename, Service::AM::FrontendAppletPa
         if (!emulation_running && !close_pending) {
             game_list->SetScanEnabled(true);
             game_list->PopulateAsync(UISettings::values.game_dirs);
-            if (startup_whats_new_pending) {
+            if (startup_automatic_reports_pending) {
+                QTimer::singleShot(0, this, &MainWindow::MaybeAskAboutAutomaticReports);
+            } else if (startup_whats_new_pending) {
                 QTimer::singleShot(0, this, &MainWindow::MaybeShowStartupWhatsNew);
             }
         }
@@ -3440,9 +3475,24 @@ void MainWindow::BootGame(const QString& filename, Service::AM::FrontendAppletPa
         }
     }
 
+    {
+        std::string title = QtCommon::Game::ReadCustomTitle(title_id);
+        std::string version;
+        if (loader) {
+            if (title.empty()) {
+                loader->ReadTitle(title);
+            }
+            version = loader->ReadBootVersion(*QtCommon::system);
+        }
+        const auto device = Settings::values.vulkan_device.GetValue();
+        bug_reporter->SetGame(title_id, std::move(title), std::move(version),
+                              device < vk_device_records.size() ? vk_device_records[device].name
+                                                                : std::string{});
+    }
     QElapsedTimer load_timer;
     load_timer.start();
     if (!LoadROM(filename, params)) {
+        bug_reporter->ClearGame();
         LOG_ERROR(Frontend, "Core load failed: elapsed_ms={}", load_timer.elapsed());
         return;
     }
@@ -3649,6 +3699,7 @@ void MainWindow::BootGame(const QString& filename, Service::AM::FrontendAppletPa
     LOG_INFO(Frontend, "Booting game: {:016X} | {} | {}", title_id, title_name, title_version);
     const auto gpu_vendor = QtCommon::system->GPU().Renderer().GetDeviceVendor();
     current_game_title = display_title;
+    bug_reporter->SetGame(title_id, display_title.toStdString(), title_version);
     UpdateWindowTitle(title_name, title_version, gpu_vendor);
 
     loading_screen->Prepare(QtCommon::system->GetAppLoader(), display_title,
@@ -3871,9 +3922,6 @@ void MainWindow::OnEmulationStopped() {
     if (QtCommon::emu_thread && QtCommon::emu_thread->isRunning()) {
         return;
     }
-    if (bug_report_dialog) {
-        bug_report_dialog->StopCapture();
-    }
     UndoSessionSpeedChanges();
     shutdown_timer.stop();
     emu_terminate_timer.stop();
@@ -3889,6 +3937,7 @@ void MainWindow::OnEmulationStopped() {
     }
 
     emulation_running = false;
+    bug_reporter->ClearGame();
     current_game_version.clear();
     booted_program_id = 0;
     update_input_timer.setInterval(idle_input_update_timeout);
@@ -3983,7 +4032,9 @@ void MainWindow::OnEmulationStopped() {
             }
             QTimer::singleShot(0, big_picture_nav, &Spotlight::BigPictureNav::FocusInitial);
         }
-        if (startup_whats_new_pending) {
+        if (startup_automatic_reports_pending) {
+            QTimer::singleShot(0, this, &MainWindow::MaybeAskAboutAutomaticReports);
+        } else if (startup_whats_new_pending) {
             QTimer::singleShot(0, this, &MainWindow::MaybeShowStartupWhatsNew);
         }
     }
@@ -4002,9 +4053,6 @@ void MainWindow::ShutdownGame(const QString& next) {
         shutdown_game_in_progress = false;
     };
 
-    if (bug_report_dialog) {
-        bug_report_dialog->StopCapture();
-    }
     // TODO(crueter): make this common as well (frontend_common?)
     play_time_manager->Stop();
     OnShutdownBegin();
@@ -6052,6 +6100,7 @@ void MainWindow::OpenGlobalConfiguration(bool profiles, bool get_started) {
         SetDefaultUIGeometry();
         RestoreUIState();
     }
+    bug_reporter->SetAutomatic(UISettings::values.automatic_reports.GetValue());
     InitializeHotkeys();
 
     const bool background_tone_restored = restore_background_tone();
@@ -6700,8 +6749,37 @@ void MainWindow::OnInstallDecryptionKeys() {
     OnCheckFirmwareDecryption();
 }
 
+void MainWindow::MaybeAskAboutAutomaticReports() {
+    if (!startup_automatic_reports_pending || !isVisible() || boot_in_progress ||
+        emulation_running || close_pending) {
+        return;
+    }
+    if (auto* const modal = QApplication::activeModalWidget()) {
+        if (auto* const dialog = qobject_cast<QDialog*>(modal)) {
+            connect(dialog, &QDialog::finished, this, &MainWindow::MaybeAskAboutAutomaticReports,
+                    Qt::ConnectionType(Qt::QueuedConnection | Qt::SingleShotConnection |
+                                       Qt::UniqueConnection));
+        }
+        return;
+    }
+    startup_automatic_reports_pending = false;
+    const bool on = AutomaticReportsQuestion::Ask(this);
+    config->SaveAutomaticReports(on);
+    bug_reporter->SetAutomatic(on);
+    MaybeShowStartupGetStarted();
+    MaybeShowStartupWhatsNew();
+    MaybeReportCrashes();
+}
+
+void MainWindow::MaybeReportCrashes() {
+    if (startup_automatic_reports_pending || startup_get_started_pending || close_pending) {
+        return;
+    }
+    bug_reporter->ReportCrashes();
+}
+
 void MainWindow::MaybeShowStartupGetStarted() {
-    if (!startup_get_started_pending || !isVisible() || boot_in_progress || emulation_running ||
+    if (!startup_get_started_pending || startup_automatic_reports_pending || !isVisible() || boot_in_progress || emulation_running ||
         close_pending) {
         return;
     }
@@ -6718,10 +6796,11 @@ void MainWindow::MaybeShowStartupGetStarted() {
     startup_get_started_pending = false;
     UISettings::values.first_start = false;
     OpenGlobalConfiguration(false, true);
+    MaybeReportCrashes();
 }
 
 void MainWindow::MaybeShowStartupWhatsNew() {
-    if (!startup_whats_new_pending || !isVisible() || UISettings::values.first_start.GetValue() ||
+    if (!startup_whats_new_pending || startup_automatic_reports_pending || !isVisible() || UISettings::values.first_start.GetValue() ||
         boot_in_progress || emulation_running || close_pending) {
         return;
     }
@@ -7865,13 +7944,9 @@ void MainWindow::OnCaptureScreenshot() {
 }
 
 void MainWindow::OnReportBug() {
-    if (bug_report_dialog || QtCommon::emu_thread == nullptr || !QtCommon::emu_thread->IsRunning()) {
-        return;
+    if (!shutdown_game_in_progress) {
+        bug_reporter->Open();
     }
-    BugReportDialog dialog(*QtCommon::system, this);
-    bug_report_dialog = &dialog;
-    dialog.exec();
-    bug_report_dialog = nullptr;
 }
 
 void MainWindow::KeepNextendoSessionAlive() {
@@ -8133,6 +8208,7 @@ void MainWindow::OnApplicationChanged(u64 program_id) {
         title_name = fmt::format("{:016X}", program_id);
     }
     current_game_title = QString::fromStdString(title_name);
+    bug_reporter->SetGame(program_id, title_name, title_version);
 
     if (const auto* process = QtCommon::system->Kernel().ApplicationProcess(); process != nullptr) {
         const auto instruction_set_suffix = process->Is64Bit() ? tr("(64-bit)") : tr("(32-bit)");
@@ -8250,6 +8326,7 @@ void MainWindow::UpdateStatusBar() {
         return;
     }
 
+    Common::Nx2Activity::CheckForSleep();
     UpdateOnlineSpeedLock();
     tas_action->setText(Settings::values.tas_enable.GetValue() ? GetTasStateDescription()
                                                                : QString{});
@@ -9007,6 +9084,7 @@ void MainWindow::closeEvent(QCloseEvent* event) {
     if (QtCommon::emu_thread != nullptr)
         ShutdownGame();
 
+    bug_reporter->Close();
     render_window->close();
     multiplayer_state->Close();
     QtCommon::system->HIDCore().UnloadInputDevices();
