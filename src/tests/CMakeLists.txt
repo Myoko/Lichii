@@ -68,6 +68,7 @@ add_executable(tests
     core/nx2_debug_server.cpp
     core/nx2_zip.cpp
     core/nx2_bug_bundle_order.cpp
+    core/nx2_freeze_watch.cpp
     core/nx2_report_parts.cpp
     core/nx2_report_text.cpp
     core/nx2_frames_ahead.cpp
@@ -729,6 +730,7 @@ add_test(NAME shader_jobs_tests COMMAND shader_jobs_tests)
 # -DCMAKE_C_FLAGS=-fsanitize=thread -DCMAKE_CXX_FLAGS=-fsanitize=thread, then build and run
 # shader_translation_tests.
 add_executable(shader_translation_tests
+    video_core/ampere_outlaws_forms.cpp
     video_core/constant_buffer_binding_bound.cpp
     video_core/maxwell_half_rounding.cpp
     video_core/sparse_gather_operands.cpp
