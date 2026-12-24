@@ -77,6 +77,7 @@ add_executable(tests
     core/nx2_syncpoint_allocator.cpp
     core/nvdrv_syncpoint_complete.cpp
     core/nvmap_device_share.cpp
+    core/nx2_closed_session_mappings.cpp
     core/nx2_fence_action.cpp
     core/nx2_frame_interval.cpp
     core/ldn_lan_protocol.cpp
@@ -244,6 +245,7 @@ add_executable(tests
     video_core/split_fence_wait.cpp
     video_core/nx2_written_pages.cpp
     video_core/command_snapshot_suspensions.cpp
+    video_core/nx2_list_slot_reads.cpp
     video_core/render_follower_sessions.cpp
     video_core/safe_command_reads.cpp
     video_core/pending_maps.cpp
@@ -409,6 +411,7 @@ add_executable(tests
     video_core/vp9_range_encoder.cpp
     video_core/nx2_gpu_mapping.cpp
     video_core/vertex_repack.cpp
+    video_core/vk_texel_buffer_format.cpp
     video_core/vk_texel_buffer_range.cpp
     video_core/ampere_lowering.cpp
     video_core/ampere_register_pressure.cpp
@@ -739,6 +742,7 @@ add_executable(shader_translation_tests
     video_core/stage_translation.cpp
     video_core/tcs_invocation_id.cpp
     video_core/undeclared_resource_access.cpp
+    ../video_core/nx2_refused_shaders.cpp
     ../video_core/shader_jobs.cpp
     video_core/texture_handle_program_depth.cpp
     video_core/storage_atomic_exchange64.cpp
