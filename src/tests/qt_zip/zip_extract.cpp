@@ -555,12 +555,14 @@ void ZipExtractTest::modUpdateReplacesTheInstalledMod() {
                                {"romfs/data/text.txt", version, RegularFile}}));
         const QString extracted = QtCommon::Mod::ExtractMod(zip);
         QVERIFY2(!extracted.isEmpty(), qPrintable(messages.join(QLatin1Char(' '))));
+        QString install_name;
         const QStringList mods =
-            QtCommon::Mod::GetModFolders(extracted, QStringLiteral("mod"));
+            QtCommon::Mod::GetModFolders(extracted, QStringLiteral("mod"), install_name);
         QCOMPARE(mods.size(), 1);
-        QCOMPARE(FrontendCommon::InstallMod(mods.front().toStdString(), 0x0100000000001000),
+        QCOMPARE(FrontendCommon::InstallMod(mods.front().toStdString(), 0x0100000000001000,
+                                            install_name.toStdString()),
                  FrontendCommon::Success);
-        QCOMPARE(ReadFile(installed + QFileInfo{mods.front()}.fileName() +
+        QCOMPARE(ReadFile(installed + install_name +
                           QStringLiteral("/romfs/data/text.txt")),
                  QByteArray(version));
     }

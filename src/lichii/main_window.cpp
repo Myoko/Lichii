@@ -969,6 +969,14 @@ MainWindow::MainWindow(bool has_broken_vulkan)
 }
 
 MainWindow::~MainWindow() {
+    // closeEvent stops the game first, but the event loop can also end without it, such as by an
+    // exception. The game's threads use the render window and the input engines until they stop.
+    if (QtCommon::emu_thread != nullptr) {
+        LOG_WARNING(Frontend, "Closing with a game running, stopping it first");
+        close_pending = true;
+        ShutdownGame();
+    }
+
     // In Big Picture it watches every event, also those that deleting the launcher sends, and asks
     // the launcher about them.
     if (big_picture_nav != nullptr) {
@@ -2521,12 +2529,19 @@ void MainWindow::ConnectWidgetEvents() {
             game_list->PopulateAsync(UISettings::values.game_dirs);
         }
     });
+    connect(nx_tools, &NxTools::InPlaceWriteFinished, this, [this] {
+        nx_metadata_write_in_progress = false;
+        if (!close_pending && !emulation_running) {
+            game_list->SetScanEnabled(true);
+            game_list->PopulateAsync(UISettings::values.game_dirs);
+        }
+    });
     connect(game_list, &GameList::ConvertToNxRequested, this,
             [this](const std::string& path) { OnGameListNxTool(path, &NxTools::ConvertToNx); });
     connect(game_list, &GameList::AddToNxRequested, this,
-            [this](const std::string& path) { OnGameListNxTool(path, &NxTools::AddToNx); });
+            [this](const std::string& path) { OnGameListManageNx(path, &NxTools::AddToNx); });
     connect(game_list, &GameList::RemoveFromNxRequested, this,
-            [this](const std::string& path) { OnGameListNxTool(path, &NxTools::RemoveFromNx); });
+            [this](const std::string& path) { OnGameListManageNx(path, &NxTools::RemoveFromNx); });
     connect(game_list, &GameList::EditNxMetadataRequested, this,
             &MainWindow::OnGameListEditNxMetadata);
 #endif
@@ -2960,8 +2975,7 @@ void MainWindow::OnSigInterruptNotifierActivated() {
     // An external SIGTERM (Steam's "Exit game" in Game Mode, a session or bench ending) is a
     // stop that was already confirmed: close without the "Close Lichii?" card (confirmStop), which
     // nobody may be there to answer and which Steam's later SIGKILL would cut short. Closing from
-    // the UI still asks. When that card is already open, its close() is still running (a second
-    // close() would return at once), so accept the card and let that close go on.
+    // the UI still asks. When that card is already open, accept it: it then closes the window.
     if (close_confirmation) {
         LOG_INFO(Frontend, "SIGTERM: accepting the open close confirmation");
         close_confirmation->accept();
@@ -3405,7 +3419,7 @@ void MainWindow::BootGame(const QString& filename, Service::AM::FrontendAppletPa
 #ifdef LICHII_NX_TOOLS
     if (nx_metadata_write_in_progress) {
         QMessageBox::information(this, tr("NX Archive"),
-                                 tr("Wait for the NX metadata edit to finish before starting a game."));
+                                 tr("Wait for the NX archive edit to finish before starting a game."));
         return;
     }
 #endif
@@ -6554,7 +6568,7 @@ bool MainWindow::OpenModStore(QWidget* parent, u64 initial_title_id, const std::
     }
     if (nx_metadata_write_in_progress) {
         QMessageBox::information(parent, tr("Mod Store"),
-                                 tr("Wait for the NX metadata edit to finish before browsing mods."));
+                                 tr("Wait for the NX archive edit to finish before browsing mods."));
         return false;
     }
     if (game_list->IsPopulating()) {
@@ -7296,14 +7310,34 @@ void MainWindow::OnGameListEditNxMetadata(const std::string& game_path) {
 
 void MainWindow::OnGameListNxTool(const std::string& game_path,
                                   void (NxTools::*tool)(const std::string&)) {
+    (nx_tools->*tool)(game_path);
+}
+
+void MainWindow::OnGameListManageNx(
+    const std::string& game_path,
+    void (NxTools::*tool)(const std::string&, const std::function<bool()>&)) {
     // An archive edited in place must not be read by a running game.
-    if (emulation_running && tool != &NxTools::ConvertToNx &&
-        current_game_path == QString::fromStdString(game_path)) {
+    if (emulation_running && current_game_path == QString::fromStdString(game_path)) {
         ArchiveNotice(this, tr("NX Archive"),
                                  tr("Stop the game before changing its NX archive."));
         return;
     }
-    (nx_tools->*tool)(game_path);
+    (nx_tools->*tool)(game_path, [this] { return PrepareNxToolWrite(); });
+}
+
+bool MainWindow::PrepareNxToolWrite() {
+    // The archive of a running game was refused above; while another game runs, its provider
+    // entries stay and the job proceeds without the scan release (scans are already off).
+    if (emulation_running) {
+        return true;
+    }
+    // Hold boot and other NX writes off and keep the scan readers released for the whole job:
+    // its edit lock waits on the archive's shared lock. InPlaceWriteFinished restores this.
+    nx_metadata_write_in_progress = true;
+    game_list->SetScanEnabled(false);
+    // The manual provider keeps NX sessions alive through registered updates and DLC.
+    QtCommon::provider->ClearAllEntries();
+    return true;
 }
 #endif
 
@@ -9169,15 +9203,23 @@ bool MainWindow::ConfirmClose() {
         UISettings::values.confirm_before_stopping.GetValue() == ConfirmStop::Ask_Based_On_Game)
         return true;
 
-    return ConfirmCard(this, tr("Close Lichii?"),
-                       tr("The game is still running. Any unsaved progress will be lost."),
-                       tr("Close"), QStringLiteral("x"), &close_confirmation);
+    close_question.Start(
+        [this] {
+            // A SIGTERM or the end of the game can come before the card.
+            return close_pending || QtCommon::emu_thread == nullptr ||
+                   ConfirmCard(this, tr("Close Lichii?"),
+                               tr("The game is still running. Any unsaved progress will be lost."),
+                               tr("Close"), QStringLiteral("x"), &close_confirmation);
+        },
+        [this] {
+            close_pending = true;
+            close();
+        });
+    return false;
 }
 
 void MainWindow::closeEvent(QCloseEvent* event) {
     if (!close_pending && !ConfirmClose()) {
-        // A declined close leaves nothing pending: later closes ask again.
-        close_pending = false;
         event->ignore();
         return;
     }

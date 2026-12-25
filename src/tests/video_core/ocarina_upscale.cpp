@@ -4,6 +4,7 @@
 #include <catch2/catch_test_macros.hpp>
 #include "video_core/ocarina_upscale.h"
 #include "video_core/fsr.h"
+#include "video_core/oot_network.h"
 
 TEST_CASE("OoT temporal backend selection is opt-in and vendor neutral", "[video_core][ocarina]") {
     using enum VideoCommon::OcarinaUpscaleBackend;
@@ -27,6 +28,32 @@ TEST_CASE("OoT temporal backend selection is opt-in and vendor neutral", "[video
     CHECK(SelectOcarinaUpscaler(false, true, false, true, "") == Fsr);
     CHECK(SelectOcarinaUpscaler(false, true, true, true, "") == Dlss);
     CHECK(SelectOcarinaUpscaler(false, true, false, true, "native") == Native);
+}
+
+TEST_CASE("OoT keeps No sharpening on every frame at a resolution other than 1x",
+          "[video_core][ocarina]") {
+    using enum VideoCommon::OcarinaUpscaleBackend;
+    using VideoCommon::SelectOcarinaUpscaler;
+    // The upscaler refuses a rescaled scene: four tries, then a pause of 30 frames.
+    const auto bypassed_frames = [](VideoCommon::OcarinaUpscaleBackend backend) {
+        u64 retry_frame = 0;
+        u32 declines = 0;
+        u32 bypassed = 0;
+        for (u64 frame = 1; frame <= 330; ++frame) {
+            if (VideoCommon::OotNetwork::BypassOotNetworkNow(backend != Native, retry_frame,
+                                                             frame)) {
+                ++bypassed;
+            } else if (++declines % 4 == 0) {
+                retry_frame = frame + 30;
+            }
+        }
+        return bypassed;
+    };
+    CHECK(bypassed_frames(SelectOcarinaUpscaler(false, true, true, false, "", true)) == 330);
+    CHECK(bypassed_frames(SelectOcarinaUpscaler(true, false, false, false, "", true)) == 330);
+    CHECK(bypassed_frames(SelectOcarinaUpscaler(false, true, true, true, "dlss", true)) == 330);
+    // Off, it is bypassed on every frame at any resolution.
+    CHECK(bypassed_frames(SelectOcarinaUpscaler(false, false, true, false, "", true)) == 330);
 }
 
 TEST_CASE("OoT FSR texture LOD bias follows the upscaler, the console mode and failure",

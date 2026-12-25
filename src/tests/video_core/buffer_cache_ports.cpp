@@ -3594,6 +3594,55 @@ TEST_CASE("A command list page is copied again after a DMA clear", "[buffer_port
     REQUIRE(f.CopyHolds(ListPageFixture::Page, 9));
 }
 
+TEST_CASE("A command list page is copied again when a later run of a DMA clear joins its buffer",
+          "[buffer_ports]") {
+    ListPageFixture f;
+    constexpr GPUVAddr gpu_begin = 0x200000;
+    constexpr u64 page_size = 0x10000;
+    constexpr DAddr list_page = 0x28000;
+    f.memory->Map(gpu_begin, 0x20000, page_size, Tegra::PTEKind::PITCH, true);
+    f.memory->Map(gpu_begin + page_size, 0x40000, page_size, Tegra::PTEKind::PITCH, true);
+    Tegra::Nx2MarkCommandListPage(list_page);
+    // Holds the first run and only half of the second, whose lookup replaces it.
+    (void)Access::Add(*f.cache, 0x20000, 0x28000);
+
+    f.Work([&] {
+        REQUIRE(f.cache->DMAClear(gpu_begin, 2 * page_size / sizeof(u32), 0x09090909));
+        // A write into the joined buffer reaches the copy only when it is taken from there.
+        const auto [joined, offset] = f.cache->ObtainCPUBuffer(
+            list_page, 0x20, VideoCommon::ObtainBufferSynchronize::NoSynchronize,
+            VideoCommon::ObtainBufferOperation::DoNothing);
+        REQUIRE(joined->SizeBytes() == 0x30000);
+        std::fill_n(joined->bytes.begin() + offset, 0x20, u8{5});
+    });
+    REQUIRE(f.CopyHolds(list_page, 5));
+}
+
+TEST_CASE("A DMA clear survives a later run of it that deletes the buffer", "[buffer_ports]") {
+    ListPageFixture f;
+    constexpr GPUVAddr gpu_begin = 0x200000;
+    constexpr u64 page_size = 0x10000;
+    constexpr DAddr list_page = 0x28000;
+    // Too large to be joined by a range that shares a page with its end: it is deleted instead.
+    constexpr u32 large_size = 0x8000000;
+    constexpr DAddr second_run = 0x20000 + large_size - page_size;
+    f.device.Map(second_run, 0x30000, 2 * page_size, f.asid);
+    SCOPE_EXIT { f.device.Unmap(second_run, 2 * page_size); };
+    f.memory->Map(gpu_begin, 0x20000, page_size, Tegra::PTEKind::PITCH, true);
+    f.memory->Map(gpu_begin + page_size, second_run, 2 * page_size, Tegra::PTEKind::PITCH, true);
+    Tegra::Nx2MarkCommandListPage(list_page);
+    (void)Access::Add(*f.cache, 0x20000, large_size);
+
+    f.Work([&] { REQUIRE(f.cache->DMAClear(gpu_begin, 3 * page_size / sizeof(u32), 0x09090909)); });
+    const auto [buffer, offset] = f.cache->ObtainCPUBuffer(
+        0x20000, page_size, VideoCommon::ObtainBufferSynchronize::NoSynchronize,
+        VideoCommon::ObtainBufferOperation::DoNothing);
+    REQUIRE(buffer->SizeBytes() < large_size);
+    REQUIRE(std::ranges::all_of(std::span{buffer->bytes}.subspan(offset, page_size),
+                                [](u8 byte) { return byte == 0x09; }));
+    REQUIRE(f.CopyHolds(list_page, 9));
+}
+
 TEST_CASE("A command list page's copy holds the CPU's bytes the buffer had not taken yet",
           "[buffer_ports]") {
     ListPageFixture f;
@@ -3659,4 +3708,50 @@ TEST_CASE("A DMA copy names the destination ranges whose GPU-written bytes guest
     REQUIRE(invalidated);
     REQUIRE(gpu_written.empty());
     REQUIRE(std::all_of(f.bytes + 0x7000, f.bytes + 0x7020, [](u8 b) { return b == 7; }));
+}
+
+TEST_CASE("A DMA clear reaches a tracked buffer in a discontiguous device run",
+          "[buffer_ports]") {
+    KeepFixture f{nullptr};
+    f.Draw(nullptr); // Bind a channel for FindBuffer and possible overlap cleanup.
+    constexpr GPUVAddr gpu_begin = 0x200000;
+    constexpr u64 page_size = 0x10000;
+    // Two adjacent GPU pages, backed by nonadjacent physical allocations.
+    f.memory->Map(gpu_begin, 0x20000, page_size, Tegra::PTEKind::PITCH, true);
+    f.memory->Map(gpu_begin + page_size, 0x40000, page_size, Tegra::PTEKind::PITCH, true);
+    const auto second = Access::Add(*f.cache, 0x40000, page_size);
+    auto& bytes = Access::Get(*f.cache, second).bytes;
+    std::ranges::fill(bytes, u8{0x42});
+
+    // The previous one-translation implementation checked 0x20000..0x40000 for
+    // registered buffers, missing the tracked page at 0x40000 altogether.
+    REQUIRE(f.cache->DMAClear(gpu_begin, 2 * page_size / sizeof(u32), 0x09090909));
+    REQUIRE(std::ranges::all_of(bytes, [](u8 byte) { return byte == 0x09; }));
+}
+
+TEST_CASE("A DMA clear leaves the device memory between its runs alone", "[buffer_ports]") {
+    KeepFixture f{nullptr};
+    f.Draw(nullptr); // Binds the channel DMAClear uses.
+    constexpr GPUVAddr gpu_begin = 0x200000;
+    constexpr u64 page_size = 0x10000;
+    f.memory->Map(gpu_begin, 0x20000, page_size, Tegra::PTEKind::PITCH, true);
+    f.memory->Map(gpu_begin + page_size, 0x40000, page_size, Tegra::PTEKind::PITCH, true);
+    const auto first = Access::Add(*f.cache, 0x20000, page_size);
+    // Not part of the clear: it follows the first page in device memory only.
+    const auto other = Access::Add(*f.cache, 0x30000, page_size);
+    for (const auto id : {first, other}) {
+        std::ranges::fill(Access::Get(*f.cache, id).bytes, u8{0x42});
+    }
+
+    REQUIRE(f.cache->DMAClear(gpu_begin, 2 * page_size / sizeof(u32), 0x09090909));
+    constexpr auto no_sync = VideoCommon::ObtainBufferSynchronize::NoSynchronize;
+    constexpr auto no_operation = VideoCommon::ObtainBufferOperation::DoNothing;
+    const auto [cleared, cleared_offset] =
+        f.cache->ObtainCPUBuffer(0x20000, page_size, no_sync, no_operation);
+    REQUIRE(std::ranges::all_of(std::span{cleared->bytes}.subspan(cleared_offset, page_size),
+                                [](u8 byte) { return byte == 0x09; }));
+    const auto [kept, kept_offset] =
+        f.cache->ObtainCPUBuffer(0x30000, page_size, no_sync, no_operation);
+    REQUIRE(std::ranges::all_of(std::span{kept->bytes}.subspan(kept_offset, page_size),
+                                [](u8 byte) { return byte == 0x42; }));
 }

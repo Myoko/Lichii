@@ -63,6 +63,7 @@
 #include "video_core/vulkan_common/streamline.h"
 #endif
 #include "video_core/memory_manager.h"
+#include "video_core/gpu_split.h"
 #include "video_core/nx2.h"
 #include "video_core/nx2_backx.h"
 #include "video_core/nx2_debug_control.h"
@@ -1976,7 +1977,7 @@ bool RasterizerVulkan::PostRenderOp(VideoCommon::GpuSplit::PostedOp kind, Op&& o
     return true;
 }
 
-bool RasterizerVulkan::FencePostable(VideoCommon::GpuSplit::PostedOp kind) {
+bool RasterizerVulkan::FencePostable(VideoCommon::GpuSplit::PostedOp kind, bool forced) {
     using VideoCommon::GpuSplit;
     auto& split = GpuSplit::Get();
     if (!split.Posts(kind)) {
@@ -1984,11 +1985,14 @@ bool RasterizerVulkan::FencePostable(VideoCommon::GpuSplit::PostedOp kind) {
     }
     // Fritchii 440c984e7: GPURender's fence must not enter the back's buffer cache: nothing to
     // commit there, no query sync owed, and the closing gather runs here.
+    // A delayed fence runs its operations on the fencing thread wherever it is made: only a
+    // forced release, whose caller goes on once they ran, is lent. At High that includes the
+    // releases acquires passed on, whatever the fences (GpuSplit::LandAcquiredReleases).
     const bool delayed =
         Settings::IsGPUFenceBehaviorDefault()
             ? Settings::IsGPULevelHigh()
             : Settings::IsGPUFenceBehaviorBalanced() || Settings::IsGPUFenceBehaviorAccurate();
-    if (delayed) {
+    if (forced && (delayed || Settings::IsGPULevelHigh())) {
         split.NoteFenceLent(GpuSplit::FenceLent::Delayed);
         return false;
     }
@@ -2058,6 +2062,12 @@ void RasterizerVulkan::CollectQuerySync(QuerySyncPacket& packet) {
     samples_slots.clear();
 }
 
+bool RasterizerVulkan::OverlapsSamplesSlot(DAddr addr) const {
+    return std::ranges::any_of(samples_slots, [addr](DAddr slot) {
+        return addr < slot + 16 && slot < addr + 16;
+    });
+}
+
 bool RasterizerVulkan::QuerySyncOwed() const {
     using VideoCommon::GpuSplit;
     if (!GpuSplit::QuerySyncOnBack()) {
@@ -2103,8 +2113,8 @@ void RasterizerVulkan::PostCheckedFence(VideoCommon::GpuSplit::PostedOp kind, Op
 }
 
 template <typename Op>
-bool RasterizerVulkan::PostFence(Op&& op) {
-    if (!FencePostable(VideoCommon::GpuSplit::PostedOp::Fence)) {
+bool RasterizerVulkan::PostFence(Op&& op, bool forced) {
+    if (!FencePostable(VideoCommon::GpuSplit::PostedOp::Fence, forced)) {
         return false;
     }
     PostCheckedFence(VideoCommon::GpuSplit::PostedOp::Fence, std::forward<Op>(op));
@@ -3429,6 +3439,22 @@ void RasterizerVulkan::ClearImpl(Maxwell& regs, u32 layer_count) {
     if (frame_dump.Capturing()) {
         FrameDumpPass(framebuffer);
     }
+    if (framebuffer->LeavesOutDepth() && (use_depth || use_stencil)) {
+        // The depth buffer has another sample count than the color targets, so no render pass
+        // holds both: clear it in one of its own.
+        if (use_color) {
+            ClearFramebuffer(regs, layer_count, framebuffer, true, false, false);
+        }
+        ClearFramebuffer(regs, layer_count, texture_cache.GetFramebuffer(0), false, use_depth,
+                         use_stencil);
+        return;
+    }
+    ClearFramebuffer(regs, layer_count, framebuffer, use_color, use_depth, use_stencil);
+}
+
+void RasterizerVulkan::ClearFramebuffer(Maxwell& regs, u32 layer_count,
+                                        const Framebuffer* framebuffer, bool use_color,
+                                        bool use_depth, bool use_stencil) {
     const VkExtent2D render_area = framebuffer->RenderArea();
     const u32 base_array_layer = regs.clear_surface.layer;
     const auto clear_layers =
@@ -3533,10 +3559,15 @@ void RasterizerVulkan::ClearImpl(Maxwell& regs, u32 layer_count) {
         clear_rect.rect.offset.x == 0 && clear_rect.rect.offset.y == 0 &&
         clear_rect.rect.extent.width >= render_area.width &&
         clear_rect.rect.extent.height >= render_area.height;
-    const bool can_defer_clear = ENABLE_DEFERRED_CLEAR && (!regs.clear_control.use_scissor || clear_covers_render_area) &&
-                                 clear_layers.covers_all_layers &&
-                                 !scheduler.IsRenderPassActive() &&
-                                 (!use_color || color_full_channels) && ds_deferrable;
+    const bool can_defer_clear =
+        ENABLE_DEFERRED_CLEAR &&
+        VideoCommon::CanDeferClear({
+            .covers_render_area = !regs.clear_control.use_scissor || clear_covers_render_area,
+            .covers_all_layers = clear_layers.covers_all_layers,
+            .writes_all = (!use_color || color_full_channels) && ds_deferrable,
+            .in_render_pass = scheduler.IsRenderPassActive(),
+            .conditional = query_cache_runtime.IsHostConditionalRenderingSet(),
+        });
     if (!can_defer_clear) {
         scheduler.RequestRenderpass(framebuffer);
     }
@@ -4416,7 +4447,8 @@ bool RasterizerVulkan::PostFenceReport(GPUVAddr gpu_addr, VideoCommon::QueryProp
         return false;
     }
     const auto cpu_addr = gpu_memory->GpuToCpuAddress(gpu_addr);
-    if (!cpu_addr || !FencePostable(GpuSplit::PostedOp::FenceReport)) {
+    if (!cpu_addr || OverlapsSamplesSlot(*cpu_addr) ||
+        !FencePostable(GpuSplit::PostedOp::FenceReport)) {
         return false;
     }
     // As the posted Z-pass reports: the buffer note, page mark and pending count at the report's
@@ -4469,6 +4501,10 @@ void RasterizerVulkan::Query(GPUVAddr gpu_addr, VideoCommon::QueryType type,
             last_payload_mem = gpu_memory;
             last_payload_map_serial = map_serial;
         }
+    }
+    if (cpu_addr && (is_fence || Settings::IsGPULevelHigh())) {
+        const bool wide = True(flags & VideoCommon::QueryPropertiesFlags::HasTimeout);
+        GpuSplit::Get().NoteFencedWrite(*cpu_addr, wide ? 16 : 4);
     }
     if (lends && !cpu_addr) {
         static const bool trace =
@@ -5661,7 +5697,7 @@ void RasterizerVulkan::ReleaseFences(bool force) {
         return;
     }
     // With immediate fences the forced release's wait ends inside SignalFence (Fritchii 440c984e7).
-    if (force && PostFence([this] { fence_manager.WaitPendingFences(true); })) {
+    if (force && PostFence([this] { fence_manager.WaitPendingFences(true); }, true)) {
         return;
     }
     if (VideoCommon::GpuSplit::LendsToRender() && force) {
@@ -5990,6 +6026,10 @@ bool RasterizerVulkan::OcarinaTemporalEnabled() const {
     if (*oot_backend == VideoCommon::OcarinaUpscaleBackend::Native &&
         Settings::values.ocarina_fsr.GetValue() && !Fsr3Upscaler::IsSupported(device)) {
         LOG_WARNING(Render_Vulkan, "Ocarina FSR 3.1 unsupported on this device; using native upscale");
+    }
+    if (Settings::values.resolution_info.active &&
+        (Settings::values.nvidia_dlss.GetValue() || Settings::values.ocarina_fsr.GetValue())) {
+        LOG_INFO(Render_Vulkan, "Ocarina temporal: off, the resolution setting is not 1x");
     }
     const bool enabled = *oot_backend != VideoCommon::OcarinaUpscaleBackend::Native;
     oot_temporal_state.store(enabled ? 1 : 0, std::memory_order_release);
@@ -6549,6 +6589,7 @@ void RasterizerVulkan::FrameDumpPass(const Framebuffer* framebuffer) {
 }
 
 void RasterizerVulkan::TickFrameRender() {
+    VideoCommon::GpuSplit::Get().NoteLendStatsFrame();
     buffer_cache_runtime.TickFrameRender();
     frame_dump.TickFrame();
     ++render_trace_frame;
@@ -6924,6 +6965,7 @@ bool RasterizerVulkan::PostInlineToMemory(GPUVAddr address, size_t copy_size,
 
 void RasterizerVulkan::AccelerateInlineToMemory(GPUVAddr address, size_t copy_size,
                                                 std::span<const u8> memory) {
+    VideoCommon::GpuSplit::Get().LandAcquiredReleases(*this, *gpu_memory, address, copy_size);
     // Each device-contiguous piece, and each unmapped gap, on its own: InlineToMemoryPiece
     // translates the start only.
     if (VideoCommon::SplitInlineWrite(*gpu_memory, address, copy_size, memory.data(),

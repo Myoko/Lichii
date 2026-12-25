@@ -191,12 +191,13 @@ void ConfigurePerGameAddons::ReloadAfterModStore(const QSet<QString>& store_togg
     }
 }
 
-void ConfigurePerGameAddons::InstallMods(const QStringList& mods) {
+void ConfigurePerGameAddons::InstallMods(const QStringList& mods, const QString& name) {
     QStringList failed;
     for (const auto& mod : mods) {
-        if (FrontendCommon::InstallMod(mod.toStdString(), title_id) ==
+        if (FrontendCommon::InstallMod(std::filesystem::path{mod.toStdU16String()}, title_id,
+                                       name.toStdString()) ==
             FrontendCommon::Failed) {
-            failed << QFileInfo(mod).baseName();
+            failed << (name.isEmpty() ? QFileInfo(mod).baseName() : name);
         }
     }
 
@@ -218,14 +219,16 @@ void ConfigurePerGameAddons::InstallMods(const QStringList& mods) {
 }
 
 void ConfigurePerGameAddons::InstallModPath(const QString& path, const QString& fallbackName) {
-    const auto mods = QtCommon::Mod::GetModFolders(path, fallbackName);
+    QString name;
+    const auto mods = QtCommon::Mod::GetModFolders(path, fallbackName, name);
 
     if (mods.size() > 1) {
         ModSelectDialog* dialog = new ModSelectDialog(mods, this);
-        connect(dialog, &ModSelectDialog::modsSelected, this, &ConfigurePerGameAddons::InstallMods);
+        connect(dialog, &ModSelectDialog::modsSelected, this,
+                [this](const QStringList& selected) { InstallMods(selected); });
         dialog->ShowWithControllerFocus();
     } else if (!mods.empty()) {
-        InstallMods(mods);
+        InstallMods(mods, name);
     }
 }
 

@@ -74,10 +74,13 @@ constexpr bool OcarinaUpscaleSizesMatch(OcarinaUpscalePass pass, bool full_size_
 
 /// render_scaled: a DLSS render-scale patch shrank the scene to a size FSR 3.1 takes, so FSR 3.1
 /// reconstructs it when DLSS can't run.
+/// resolution_scaled: the resolution setting is not 1x. The upscaler refuses the rescaled scene on
+/// every frame, and its retries would switch No sharpening off and on.
 constexpr OcarinaUpscaleBackend SelectOcarinaUpscaler(bool fsr_enabled, bool dlss_enabled,
                                                     bool dlss_available, bool render_scaled,
-                                                    std::string_view override) {
-    if (override == "native") {
+                                                    std::string_view override,
+                                                    bool resolution_scaled = false) {
+    if (resolution_scaled || override == "native") {
         return OcarinaUpscaleBackend::Native;
     }
     if (override == "fsr") {

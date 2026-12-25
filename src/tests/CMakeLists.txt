@@ -6,6 +6,7 @@
 add_executable(tests
     common/addon_config.cpp
     common/atomic_ref.cpp
+    common/cpu_features.cpp
     common/thread_worker.cpp
     lichii/vibration_strengths.cpp
     lichii/vulkan_device_selection.cpp
@@ -23,6 +24,7 @@ add_executable(tests
     video_core/unswizzle_workers.cpp
     video_core/block_linear_swizzle.cpp
     video_core/download_landing_sources.cpp
+    video_core/astc_decompress_bounds.cpp
     video_core/aftermath_dump.cpp
     video_core/image_pool.cpp
     video_core/cdma_pusher_teardown.cpp
@@ -51,8 +53,10 @@ add_executable(tests
     video_core/wait_stall.cpp
     video_core/present_recovery.cpp
     core/mii_model.cpp
+    core/mii_ver3_tables.cpp
     core/address_space.cpp
     core/nx2_streamplay.cpp
+    core/steady_clock_base_time.cpp
     core/nx2_gpu_only_regions.cpp
     core/nx2_decoder_image_pool.cpp
     core/nx2_hdr_notifications.cpp
@@ -77,6 +81,7 @@ add_executable(tests
     core/nx2_present_queue.cpp
     core/nx2_syncpoint_allocator.cpp
     core/nvdrv_syncpoint_complete.cpp
+    core/nvhost_ctrl_escalated_wait.cpp
     core/nvmap_device_share.cpp
     core/nx2_closed_session_mappings.cpp
     core/nx2_fence_action.cpp
@@ -97,7 +102,9 @@ add_executable(tests
     audio_core/nx2_sysmix.cpp
     audio_core/nx2_input_service.cpp
     audio_core/audio_in.cpp
+    audio_core/mix_buffer_index.cpp
     audio_core/sysmix_sink.cpp
+    audio_core/renderer_stalled_stream.cpp
     audio_core/sysmix_test_context.h
     video_core/ampere_starfox_test10.cpp
     video_core/ampere_yoshi_title.cpp
@@ -108,12 +115,18 @@ add_executable(tests
     video_core/compute_handle_banks.cpp
     video_core/join_whole_copy.cpp
     video_core/padded_square.cpp
+    audio_core/command_generator_bounds.cpp
     audio_core/batch_decoder.cpp
+    audio_core/memory_pool_contains.cpp
     audio_core/adpcm_decode.cpp
     audio_core/renderer_revision.cpp
+    audio_core/edge_matrix.cpp
+    audio_core/mix_update_bounds.cpp
     audio_core/resample.cpp
+    audio_core/sound_renderer_bounds.cpp
     audio_core/microphone.cpp
     audio_core/hardware_audio_codec.cpp
+    audio_core/sink_input_count.cpp
     core/gpu_dirty_memory.cpp
     core/nso_loader.cpp
     core/nro_layout.cpp
@@ -160,6 +173,7 @@ add_executable(tests
     video_core/native_route_cbuf_declared.cpp
     core/nup_validation.cpp
     core/fs_read_throttle.cpp
+    core/fs_storage_read_bounds.cpp
     core/npdm_kac.cpp
     core/nx_archive.cpp
     frontend_common/mod_manager.cpp
@@ -171,6 +185,7 @@ add_executable(tests
     core/multi_wait_bounds.cpp
     core/vfs_file_flush.cpp
     core/kip_ini.cpp
+    core/sf_path_terminated.cpp
     core/add_on_application_id.cpp
     core/ncz_cache.cpp
     core/kip_truncated.cpp
@@ -247,8 +262,10 @@ add_executable(tests
     video_core/mesh_vertex_input.cpp
     video_core/multi_range_refresh.cpp
     video_core/command_fetch_order.cpp
+    video_core/gpu_busy_sample.cpp
     video_core/gpu_trace.cpp
     video_core/nx2_render_follower.cpp
+    video_core/nx2_lend_stats.cpp
     video_core/buffer_arena.cpp
     video_core/nx2_render_view.cpp
     video_core/gpu_written_pages.cpp
@@ -265,6 +282,7 @@ add_executable(tests
     video_core/maxwell_fast_method.cpp
     video_core/dma_line_tail.cpp
     video_core/minecraft_visual_fixes.cpp
+    video_core/maxwell_dma_const_a.cpp
     video_core/nx2_fast_draw_landing.cpp
     hid_core/emulated_controller_config.cpp
     hid_core/emulated_controller_devices.cpp
@@ -306,6 +324,7 @@ add_executable(tests
     video_core/vulkan_physical_device_enumeration.cpp
     video_core/vulkan_pipeline_binaries.cpp
     video_core/vulkan_push_descriptor_limit.cpp
+    video_core/vulkan_queue_families.cpp
     video_core/vulkan_buffer_oom.cpp
     video_core/vulkan_instance_extensions.cpp
     video_core/vk_opaque_astc_usage.cpp
@@ -314,6 +333,7 @@ add_executable(tests
     video_core/vk_msaa_storage_usage.cpp
     video_core/vk_typeless_storage_view.cpp
     video_core/vk_framebuffer_clear.cpp
+    video_core/vk_depth_reinterpret.cpp
     video_core/line_rasterization.cpp
     video_core/vk_upload_staging_memory.cpp
     video_core/pipeline_layout_cache.cpp
@@ -326,6 +346,7 @@ add_executable(tests
     video_core/inline_upload_state.cpp
     video_core/gpu_command_safety.cpp
     video_core/syncpoint_actions.cpp
+    video_core/syncpoint_invalid_ids.cpp
     video_core/due_composites.cpp
     video_core/nx2_video_av1.cpp
     video_core/nx2_video_render.cpp
@@ -477,6 +498,7 @@ add_executable(tests
     input_common/calibration_configuration_job.cpp
     input_common/keyboard_bound_key.cpp
     input_common/udp_release.cpp
+    input_common/udp_rumble.cpp
     input_common/joycon2link_direct_senders.cpp
 )
 
@@ -539,6 +561,13 @@ target_link_libraries(texture_conversion_oom_tests PRIVATE common stb Catch2::Ca
     ${PLATFORM_LIBRARIES} Threads::Threads)
 add_test(NAME texture_conversion_oom_tests COMMAND texture_conversion_oom_tests)
 
+add_executable(web_service_tests web_service/room_list_parse.cpp
+    ../web_service/announce_room_json.cpp ../web_service/web_backend.cpp
+    ../web_service/verify_login.cpp)
+target_link_libraries(web_service_tests PRIVATE common OpenSSL::SSL nlohmann_json::nlohmann_json
+    httplib::httplib Catch2::Catch2WithMain ${PLATFORM_LIBRARIES} Threads::Threads)
+add_test(NAME web_service_tests COMMAND web_service_tests)
+
 if (TARGET dynarmic::dynarmic)
     target_sources(tests PRIVATE core/jit_rsqrt_estimate.cpp)
     target_sources(tests PRIVATE core/host_cpu_features.cpp core/jit_block_links.cpp
@@ -549,12 +578,14 @@ if (TARGET dynarmic::dynarmic)
         core/jit_ordered_loads.cpp core/jit_round_int.cpp core/jit_scalar_ops.cpp
         core/jit_vector_round_int16.cpp
         core/window_trace.cpp)
+    target_sources(tests PRIVATE core/jit_vector_insert.cpp)
     target_link_libraries(tests PRIVATE dynarmic::dynarmic)
     target_sources(tests PRIVATE core/jit_fp_branch.cpp)
 
+    target_sources(tests PRIVATE core/jit_and_masks.cpp)
     # The shared code cache is x64 only.
     if (ARCHITECTURE_x86_64)
-        target_sources(tests PRIVATE core/jit_vector_min_max.cpp)
+        target_sources(tests PRIVATE common/x64_call_reach.cpp core/jit_vector_min_max.cpp)
 
         set(a64_cache_tests
             core/jit_shared_cache.cpp
@@ -562,11 +593,14 @@ if (TARGET dynarmic::dynarmic)
             core/static_guest.cpp
             core/static_invalidation.cpp
             core/static_plan.cpp)
+        target_sources(tests PRIVATE core/jit_quad_addresses.cpp)
         target_sources(tests PRIVATE ${a64_cache_tests})
+        target_sources(tests PRIVATE core/jit_vector_bench.cpp)
         if (DYNARMIC_ENABLE_NO_EXECUTE_SUPPORT)
             set_property(SOURCE core/jit_shared_cache.cpp APPEND PROPERTY
                 COMPILE_DEFINITIONS DYNARMIC_ENABLE_NO_EXECUTE_SUPPORT)
         endif()
+        target_sources(tests PRIVATE core/jit_fdiv_2s.cpp)
 
         # The shared code cache test on its own for ThreadSanitizer: configure a separate build with
         # -DCMAKE_C_FLAGS=-fsanitize=thread -DCMAKE_CXX_FLAGS=-fsanitize=thread (dynarmic must be
