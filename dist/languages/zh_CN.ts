@@ -21843,6 +21843,360 @@ Takes effect when a game starts.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -39290,6 +39644,360 @@ To invert the axes, first move your joystick vertically, and then horizontally.<
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputProfileDialog</name>
@@ -49735,6 +50443,360 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
         <source>The game name could not be saved. Game Settings remains open so you can try again.</source>
         <translation>无法保存游戏名称。游戏设置保持打开，你可以重试。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePostProcessing</name>
@@ -53085,6 +54147,360 @@ Restore defaults</source>
     <message>
         <source>Select game folder</source>
         <translation>选择游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 <context>
@@ -75994,6 +77410,360 @@ You may delete it manually.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -88867,6 +90637,360 @@ You may delete it manually.</source>
     <message>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 <context>
@@ -102364,6 +104488,360 @@ NUP 未被更改。</translation>
     <message>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 <context>
@@ -119943,6 +122421,360 @@ You may delete it manually.</source>
     <message>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 <context>
@@ -138310,6 +141142,360 @@ Takes effect when a game starts.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -149111,6 +152297,360 @@ Takes effect when a game starts.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -149865,6 +153405,360 @@ This software should not be used to play games you have not legally obtained.</s
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 <context>
@@ -151374,6 +155268,360 @@ Takes effect when a game starts.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>Core</name>
@@ -151529,6 +155777,360 @@ Error code: %2.</source>
     <message>
         <source>· leave fullscreen</source>
         <translation>· 离开全屏</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 <context>
@@ -154384,6 +158986,360 @@ You may delete it manually.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -156170,6 +161126,360 @@ You may delete it manually.</source>
         <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
 %1</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
 </context>
@@ -164887,6 +170197,360 @@ Remove and sign out those sign-ins? Keep them if the profiles are in another NAN
         <source>Select the Ryujinx save you want to link.</source>
         <translation>选择你想要链接的 Ryujinx 存档。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>QJsonDocument</name>
@@ -165967,6 +171631,360 @@ You may delete it manually.</source>
         <source>The import failed and the previous data could not be restored automatically. Your previous data is preserved at:
 %1</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
+%1</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
 </context>
@@ -167185,6 +173203,360 @@ Takes effect when a game starts.</source>
     <message>
         <source>OK</source>
         <translation>确定</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 <context>
@@ -287866,6 +294238,360 @@ Takes effect when a game starts.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -336556,6 +343282,360 @@ You may delete it manually.</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
 %1</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>Compress</name>
@@ -336683,6 +343763,360 @@ You may delete it manually.</source>
     <message>
         <source>Joy-Cons joined on P1</source>
         <translation>Joy-Con 已在 P1 合并</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 <context>
@@ -341776,6 +349210,360 @@ You may delete it manually.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>BugReportCard</name>
@@ -342135,6 +349923,360 @@ You may delete it manually.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::BugReportCard</name>
@@ -342493,6 +350635,360 @@ You may delete it manually.</source>
     <message>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
+    </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 <context>
@@ -343563,6 +352059,360 @@ You may delete it manually.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::BugReporter</name>
@@ -343922,6 +352772,360 @@ You may delete it manually.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
 </context>
 <context>
     <name>BugReport</name>
@@ -343960,6 +353164,2862 @@ You may delete it manually.</source>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+</context>
+<context>
+    <name>SentReportsList</name>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SentReportsList</name>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>ReportNews</name>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ReportNews</name>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>ReportText</name>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::ReportText</name>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>SentReports</name>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>ModManager</name>
+    <message>
+        <source>Still happens</source>
+        <translation>仍然出现</translation>
+    </message>
+    <message>
+        <source>See report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Thanks for telling us</source>
+        <translation>感谢告知</translation>
+    </message>
+    <message>
+        <source>We can see that it still happens in this version.</source>
+        <translation>我们可以看到此版本中问题仍然存在。</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online.</source>
+        <translation>恢复联网后 Lichii 会告诉我们。</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now.</source>
+        <translation>Lichii 正在告知我们。</translation>
+    </message>
+    <message>
+        <source>Set to Escape</source>
+        <translation>设为 Escape</translation>
+    </message>
+    <message>
+        <source>Some add-ons could not be deleted</source>
+        <translation>部分附加内容无法删除</translation>
+    </message>
+    <message>
+        <source>Failed to delete the following add-ons:
+%1
+
+Check that no other program is using them and try again.</source>
+        <translation>无法删除以下附加内容：
+%1
+
+请确认没有其他程序正在使用它们，然后重试。</translation>
+    </message>
+    <message>
+        <source>Your users could not be read</source>
+        <translation>无法读取你的用户</translation>
+    </message>
+    <message>
+        <source>Your saves are still on disk, but games won&apos;t find them in this session: Lichii is using a temporary user. Close other programs that may be using Lichii&apos;s files, then restart Lichii before you play.</source>
+        <translation>你的存档仍在磁盘上，但游戏在本次会话中找不到它们：Lichii 正在使用临时用户。请关闭其他可能占用 Lichii 文件的程序，然后重启 Lichii 再游玩。</translation>
+    </message>
+    <message>
+        <source>Delete this report?</source>
+        <translation>删除此报告？</translation>
+    </message>
+    <message>
+        <source>It goes away on this PC and on our server. You won’t see what happens to the problem anymore.</source>
+        <translation>它会从本机和我们的服务器上删除。你将无法再看到该问题的后续进展。</translation>
+    </message>
+    <message>
+        <source>Not deleted yet</source>
+        <translation>尚未删除</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server, so the report is still there. Try again when you’re online.</source>
+        <translation>无法连接到报告服务器，因此报告仍然保留。恢复联网后请重试。</translation>
+    </message>
+    <message>
+        <source>No news yet</source>
+        <translation>暂无消息</translation>
+    </message>
+    <message>
+        <source>Nobody has looked at it yet</source>
+        <translation>还没有人查看</translation>
+    </message>
+    <message>
+        <source>Received</source>
+        <translation>已收到</translation>
+    </message>
+    <message>
+        <source>In progress</source>
+        <translation>处理中</translation>
+    </message>
+    <message>
+        <source>Someone is working on it</source>
+        <translation>有人正在处理</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next nightly</source>
+        <translation>应在下一个 nightly 中修复</translation>
+    </message>
+    <message>
+        <source>Should be fixed in the next release</source>
+        <translation>应在下一个正式版中修复</translation>
+    </message>
+    <message>
+        <source>Not out yet</source>
+        <translation>尚未发布</translation>
+    </message>
+    <message>
+        <source>Should be fixed in %1</source>
+        <translation>应在 %1 中修复</translation>
+    </message>
+    <message>
+        <source>You have a test build</source>
+        <translation>你使用的是测试构建</translation>
+    </message>
+    <message>
+        <source>You have %1</source>
+        <translation>你使用的是 %1</translation>
+    </message>
+    <message>
+        <source>Should be fixed in your version</source>
+        <translation>你的版本中应已修复</translation>
+    </message>
+    <message>
+        <source>The fix came with %1</source>
+        <translation>该修复随 %1 提供</translation>
+    </message>
+    <message>
+        <source>You said it still happens</source>
+        <translation>你反馈问题仍然存在</translation>
+    </message>
+    <message>
+        <source>In %1. We can see that now</source>
+        <translation>在 %1 中。我们现在知道了</translation>
+    </message>
+    <message>
+        <source>Lichii tells us when you’re back online</source>
+        <translation>恢复联网后 Lichii 会告诉我们</translation>
+    </message>
+    <message>
+        <source>Lichii is telling us now</source>
+        <translation>Lichii 正在告知我们</translation>
+    </message>
+    <message>
+        <source>Not fixed yet</source>
+        <translation>尚未修复</translation>
+    </message>
+    <message>
+        <source>It came back in a newer version</source>
+        <translation>它在更新的版本中再次出现</translation>
+    </message>
+    <message>
+        <source>It came back in %1</source>
+        <translation>它在 %1 中再次出现</translation>
+    </message>
+    <message>
+        <source>Answered</source>
+        <translation>已回答</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>已关闭</translation>
+    </message>
+    <message>
+        <source>We looked at it and don’t plan a change</source>
+        <translation>我们已查看，暂无更改计划</translation>
+    </message>
+    <message>
+        <source>No longer on our server</source>
+        <translation>已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>We delete every report after 90 days</source>
+        <translation>所有报告我们会在 90 天后删除</translation>
+    </message>
+    <message>
+        <source>It was deleted there</source>
+        <translation>它已在服务器上删除</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>正在检查…</translation>
+    </message>
+    <message>
+        <source>Checked just now</source>
+        <translation>刚刚检查过</translation>
+    </message>
+    <message>
+        <source>Checked %1 min ago</source>
+        <translation>%1 分钟前检查过</translation>
+    </message>
+    <message>
+        <source>Checked at %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Checked on %1</source>
+        <translation>检查于 %1</translation>
+    </message>
+    <message>
+        <source>Lichii asks what happened to your reports when you’re back online.</source>
+        <translation>恢复联网后，Lichii 会查询你的报告的进展。</translation>
+    </message>
+    <message>
+        <source>This is what we knew at %1.</source>
+        <translation>这是我们在 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew yesterday at %1.</source>
+        <translation>这是我们在昨天 %1 时掌握的信息。</translation>
+    </message>
+    <message>
+        <source>This is what we knew on %1.</source>
+        <translation>这是我们在 %1 掌握的信息。</translation>
+    </message>
+    <message>
+        <source>No connection to the report server</source>
+        <translation>无法连接到报告服务器</translation>
+    </message>
+    <message>
+        <source>Your reports</source>
+        <translation>你的报告</translation>
+    </message>
+    <message>
+        <source>New for you</source>
+        <translation>有新消息</translation>
+    </message>
+    <message>
+        <source>Should be fixed</source>
+        <translation>应已修复</translation>
+    </message>
+    <message>
+        <source>Earlier</source>
+        <translation>更早</translation>
+    </message>
+    <message>
+        <source>Nothing here</source>
+        <translation>这里没有内容</translation>
+    </message>
+    <message>
+        <source>Show %1 more</source>
+        <translation>再显示 %1 条</translation>
+    </message>
+    <message>
+        <source>No reports yet</source>
+        <translation>还没有报告</translation>
+    </message>
+    <message>
+        <source>When you send one, you can see here what happens to it.</source>
+        <translation>发送报告后，你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Lichii sends one by itself when a game crashes, or you can send one. Then you can see here what happens to it.</source>
+        <translation>游戏崩溃时 Lichii 会自动发送一份，你也可以自行发送。之后你可以在这里看到它的后续进展。</translation>
+    </message>
+    <message>
+        <source>Crashes aren’t sent while automatic reports are off. You can still send a report yourself.</source>
+        <translation>关闭自动报告时不会发送崩溃报告。你仍然可以自行发送报告。</translation>
+    </message>
+    <message>
+        <source>%1, %2</source>
+        <translation>%1，%2</translation>
+    </message>
+    <message>
+        <source>Sent automatically on %1</source>
+        <translation>自动发送于 %1</translation>
+    </message>
+    <message>
+        <source>You sent this on %1</source>
+        <translation>你发送于 %1</translation>
+    </message>
+    <message>
+        <source>%1, from %2</source>
+        <translation>%1，来自 %2</translation>
+    </message>
+    <message>
+        <source>We deleted this after 90 days</source>
+        <translation>我们已在 90 天后删除此报告</translation>
+    </message>
+    <message>
+        <source>If it still happens, please send a new report.</source>
+        <translation>如果问题仍然存在，请发送新的报告。</translation>
+    </message>
+    <message>
+        <source>The last we told you: %1.</source>
+        <translation>我们上次告知你的信息：%1。</translation>
+    </message>
+    <message>
+        <source>This is no longer on our server</source>
+        <translation>此报告已不在我们的服务器上</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>立即更新</translation>
+    </message>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>What happened</source>
+        <translation>发生了什么</translation>
+    </message>
+    <message>
+        <source>The game crashed</source>
+        <translation>游戏崩溃了</translation>
+    </message>
+    <message>
+        <source>What you wrote</source>
+        <translation>你填写的内容</translation>
+    </message>
+    <message>
+        <source>Answer from Lichii</source>
+        <translation>Lichii 的答复</translation>
+    </message>
+    <message>
+        <source>Want to help more?</source>
+        <translation>想提供更多帮助吗？</translation>
+    </message>
+    <message>
+        <source>Start the game and use Report a Bug under Tools &amp; help when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时使用“工具与帮助”中的“报告问题”。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Start the game and press %1 when it goes wrong. That sends a new report with a log.</source>
+        <translation>启动游戏，在出错时按 %1。这会发送一份带日志的新报告。</translation>
+    </message>
+    <message>
+        <source>Remove from list</source>
+        <translation>从列表中移除</translation>
+    </message>
+    <message>
+        <source>Thanks</source>
+        <translation>谢谢</translation>
+    </message>
+    <message>
+        <source>and %1 more</source>
+        <translation>以及另外 %1 条</translation>
+    </message>
+    <message>
+        <source>Firmware install failed</source>
+        <translation>固件安装失败</translation>
+    </message>
+    <message>
+        <source>The firmware ZIP could not be extracted. Check that it is not damaged and that the system temp directory can be written to.</source>
+        <translation>无法解压固件 ZIP。请检查文件是否损坏，以及系统临时目录是否可写。</translation>
+    </message>
+    <message>
+        <source>Could not read the mod folder.
+%1</source>
+        <translation>无法读取 Mod 文件夹。
+%1</translation>
+    </message>
+    <message>
+        <source>Could not unpack the mod archive.
+%1</source>
+        <translation>无法解压 Mod 压缩包。
+%1</translation>
     </message>
 </context>
 </TS>
