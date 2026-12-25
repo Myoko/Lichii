@@ -194,7 +194,7 @@ void ConfigurePerGameAddons::ReloadAfterModStore(const QSet<QString>& store_togg
 void ConfigurePerGameAddons::InstallMods(const QStringList& mods) {
     QStringList failed;
     for (const auto& mod : mods) {
-        if (FrontendCommon::InstallMod(mod.toStdString(), title_id, true) ==
+        if (FrontendCommon::InstallMod(mod.toStdString(), title_id) ==
             FrontendCommon::Failed) {
             failed << QFileInfo(mod).baseName();
         }
