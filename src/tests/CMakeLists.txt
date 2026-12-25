@@ -21,6 +21,7 @@ add_executable(tests
     video_core/buffer_cache_ports.cpp
     video_core/astc_decompress.cpp
     video_core/bcn_compress.cpp
+    video_core/decode_etc.cpp
     video_core/unswizzle_workers.cpp
     video_core/block_linear_swizzle.cpp
     video_core/download_landing_sources.cpp
@@ -53,6 +54,7 @@ add_executable(tests
     video_core/wait_stall.cpp
     video_core/present_recovery.cpp
     core/mii_model.cpp
+    core/news_msgpack.cpp
     core/mii_ver3_tables.cpp
     core/address_space.cpp
     core/nx2_streamplay.cpp
@@ -68,6 +70,7 @@ add_executable(tests
     core/native_home_bootstrap.cpp
     core/kernel_core_threads.cpp
     core/kernel_finish_termination.cpp
+    core/kernel_starved_worker.cpp
     core/ldn_ssid.cpp
     core/nx2_thread_stats.cpp
     core/nx2_debug_server.cpp
@@ -84,11 +87,14 @@ add_executable(tests
     core/nvhost_ctrl_escalated_wait.cpp
     core/nvmap_device_share.cpp
     core/nx2_closed_session_mappings.cpp
+    core/nx2_queued_release_teardown.cpp
     core/nx2_fence_action.cpp
     core/nx2_frame_interval.cpp
     core/ldn_lan_protocol.cpp
+    core/ldn_scan_cap.cpp
     core/perf_stats.cpp
     core/service_auto_stub.cpp
+    core/ipc_latency.cpp
     core/key_derivation.cpp
     core/profile_manager_reset.cpp
     core/eticket_title_key.cpp
@@ -100,6 +106,7 @@ add_executable(tests
     common/dkb_cpu_trace.cpp
     common/dkb_frame_trace.cpp
     audio_core/nx2_sysmix.cpp
+    audio_core/drop_voices_bounds.cpp
     audio_core/nx2_input_service.cpp
     audio_core/audio_in.cpp
     audio_core/mix_buffer_index.cpp
@@ -126,6 +133,7 @@ add_executable(tests
     audio_core/sound_renderer_bounds.cpp
     audio_core/microphone.cpp
     audio_core/hardware_audio_codec.cpp
+    audio_core/hardware_audio_codec_client.cpp
     audio_core/sink_input_count.cpp
     core/gpu_dirty_memory.cpp
     core/nso_loader.cpp
@@ -183,6 +191,8 @@ add_executable(tests
     core/compressed_storage_read_count.cpp
     core/vfs_real.cpp
     core/multi_wait_bounds.cpp
+    core/lm_log_reader.cpp
+    core/placeholder_cache_write.cpp
     core/vfs_file_flush.cpp
     core/kip_ini.cpp
     core/sf_path_terminated.cpp
@@ -250,6 +260,7 @@ add_executable(tests
     video_core/oot_network.cpp
     video_core/page_filter.cpp
     video_core/query_flush_race.cpp
+    video_core/quad_index_table.cpp
     video_core/query_prefix_scan.cpp
     video_core/query_stream.cpp
     video_core/pipeline_optimization.cpp
@@ -277,6 +288,8 @@ add_executable(tests
     video_core/command_snapshot_suspensions.cpp
     video_core/nx2_list_slot_reads.cpp
     video_core/render_follower_sessions.cpp
+    video_core/buffer_write_waits.cpp
+    video_core/rasterizer_lend_hooks.cpp
     video_core/safe_command_reads.cpp
     video_core/pending_maps.cpp
     video_core/maxwell_fast_method.cpp
@@ -330,9 +343,12 @@ add_executable(tests
     video_core/vk_opaque_astc_usage.cpp
     video_core/vk_staging_buffer_entries.cpp
     video_core/vk_staging_buffer_pool.cpp
+    video_core/vk_mesh_buffers.cpp
     video_core/vk_msaa_storage_usage.cpp
     video_core/vk_typeless_storage_view.cpp
+    video_core/vk_depth_stencil_transfer.cpp
     video_core/vk_framebuffer_clear.cpp
+    video_core/window_filters.cpp
     video_core/vk_depth_reinterpret.cpp
     video_core/line_rasterization.cpp
     video_core/vk_upload_staging_memory.cpp
@@ -368,6 +384,7 @@ add_executable(tests
     video_core/fsr4_support.cpp
     common/bit_field.cpp
     common/bit_util.cpp
+    common/fixed_point.cpp
     common/ca_store.cpp
     common/cityhash.cpp
     common/container_hash.cpp
@@ -854,6 +871,20 @@ if (NOT ANDROID)
         add_test(NAME renhdrum_tests COMMAND renhdrum_tests)
     endif()
 
+    # Its own program, because it starts and stops SDL's joysticks.
+    add_executable(two_controllers_tests
+        input_common/two_controllers.cpp
+        ../lichii/util/controller_auto_assign.cpp)
+    target_link_libraries(two_controllers_tests PRIVATE common core frontend_common hid_core
+        input_common video_core
+        SDL3::SDL3 Catch2::Catch2WithMain ${PLATFORM_LIBRARIES})
+    # needed for vma
+    if (NOT MSVC)
+        target_compile_options(two_controllers_tests PRIVATE -Wno-conversion -Wno-unused-variable
+            -Wno-unused-parameter -Wno-missing-field-initializers)
+    endif()
+    add_test(NAME two_controllers_tests COMMAND two_controllers_tests)
+
     add_executable(config_tests
         common/first_run_config.cpp
         common/online_speed.cpp
@@ -879,6 +910,23 @@ if (NOT ANDROID)
     target_link_libraries(profile_import_tests PRIVATE common SimpleIni::SimpleIni
         Catch2::Catch2WithMain ${PLATFORM_LIBRARIES})
     add_test(NAME profile_import_tests COMMAND profile_import_tests)
+
+    # Its own program, because it stands in for SDL's hidapi.
+    add_executable(joycon_driver_tests
+        input_common/joycon_driver.cpp
+        ../input_common/helpers/joycon_driver.cpp
+        ../input_common/helpers/joycon_protocol/calibration.cpp
+        ../input_common/helpers/joycon_protocol/common_protocol.cpp
+        ../input_common/helpers/joycon_protocol/generic_functions.cpp
+        ../input_common/helpers/joycon_protocol/irs.cpp
+        ../input_common/helpers/joycon_protocol/nfc.cpp
+        ../input_common/helpers/joycon_protocol/poller.cpp
+        ../input_common/helpers/joycon_protocol/ringcon.cpp
+        ../input_common/helpers/joycon_protocol/rumble.cpp)
+    target_include_directories(joycon_driver_tests PRIVATE
+        $<TARGET_PROPERTY:SDL3::SDL3,INTERFACE_INCLUDE_DIRECTORIES>)
+    target_link_libraries(joycon_driver_tests PRIVATE common Catch2::Catch2WithMain)
+    add_test(NAME joycon_driver_tests COMMAND joycon_driver_tests)
 endif()
 
 target_sources(shader_translation_tests PRIVATE video_core/isberd_register_index.cpp)

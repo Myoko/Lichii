@@ -32,6 +32,7 @@
 #include "video_core/renderer_vulkan/vk_descriptor_pool.h"
 #include "video_core/renderer_vulkan/vk_fence_manager.h"
 #include "video_core/renderer_vulkan/vk_frame_dump.h"
+#include "video_core/renderer_vulkan/vk_mesh_buffers.h"
 #include "video_core/renderer_vulkan/vk_pipeline_cache.h"
 #include "video_core/renderer_vulkan/vk_query_cache.h"
 #include "video_core/renderer_vulkan/vk_render_pass_cache.h"
@@ -601,28 +602,9 @@ private:
         bool pending{};
     } mesh_probe;
     void ReadMeshEmulationProbe();
-    /// Mesh emulation with a task program: the output arena every task draw of a submission
-    /// allocates its mesh workgroups from, and its host-visible counter of allocated words.
-    struct MeshArena {
-        vk::Buffer buffer;
-        vk::Buffer counter;
-        u64 size{};
-        u64 tick{};
-        bool counted{}; ///< the counter of its last submission was read
-    };
-    std::vector<MeshArena> mesh_arenas;
-    size_t mesh_arena_current{~size_t{}};
-    u64 mesh_arena_size{64ULL << 20};
-    /// The current submission's arena, after its counter is reset.
-    const MeshArena& AcquireMeshArena();
-    /// Mesh emulation: the draw's staging buffers, held until its commands are recorded.
-    /// Configure can submit (an ASTC decode, a full descriptor buffer ring), so the tick when
-    /// they were requested may be older than the submission that writes them.
-    boost::container::small_vector<StagingBufferRef, 4> mesh_draw_buffers;
-    bool mesh_arena_used{};
+    MeshBuffers mesh_buffers;
     bool mesh_chunking_logged{};
     bool PrepareMeshEmulation(GraphicsPipeline& pipeline, bool is_indexed);
-    void ReleaseMeshEmulationBuffers();
 
     /// Fast draw (nx2_fast_draw.h): what the last recorded draw left bound.
     struct ReusableDraw {

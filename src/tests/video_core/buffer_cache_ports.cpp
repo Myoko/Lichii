@@ -182,7 +182,13 @@ struct Runtime {
         }
         completed_tick = (std::max)(completed_tick, tick);
     }
-    void Wait(u64 tick) {
+    u64 WriteStamp() const {
+        return CurrentTick();
+    }
+    void WaitForWrite(u64 tick) {
+        if (IsFree(tick)) {
+            return;
+        }
         if (before_completion) {
             before_completion();
         }
@@ -429,6 +435,13 @@ struct BufferCacheTestAccess {
         const auto id = cache.slot_buffers.insert(cache.runtime, address, size, false);
         cache.Register(id);
         return id;
+    }
+    /// A dispatch's write, and a later lookup of its range.
+    static void ShaderWrite(Cache& cache, BufferId id, DAddr address, u32 size) {
+        cache.MarkWrittenBuffer(id, address, size, true);
+    }
+    static BufferId Find(Cache& cache, DAddr address, u32 size) {
+        return cache.FindBuffer(address, size, false);
     }
     static void Dirty(Cache& cache, DAddr address, u64 size) {
         cache.memory_tracker.MarkRegionAsGpuModified(address, size);
@@ -3708,6 +3721,36 @@ TEST_CASE("A DMA copy names the destination ranges whose GPU-written bytes guest
     REQUIRE(invalidated);
     REQUIRE(gpu_written.empty());
     REQUIRE(std::all_of(f.bytes + 0x7000, f.bytes + 0x7020, [](u8 b) { return b == 7; }));
+}
+
+TEST_CASE("Only accurate fences wait for a buffer's last shader write in a lookup",
+          "[video_core][buffer_cache]") {
+    const auto fences = Settings::values.gpu_fence_behavior.GetValue();
+    SCOPE_EXIT {
+        Settings::values.gpu_fence_behavior.SetValue(fences);
+    };
+    Fixture f;
+    const auto id = Access::Add(*f.cache, 0x10000, 0x10000);
+    Settings::values.gpu_fence_behavior.SetValue(Settings::GpuFenceBehavior::Accurate);
+    REQUIRE(Access::Find(*f.cache, 0x10000, 0x100) == id);
+    CHECK(f.runtime.waits == 0);
+    Access::ShaderWrite(*f.cache, id, 0x10000, 0x100);
+    const u64 stamp = f.runtime.WriteStamp();
+    f.runtime.submitted_tick = 5;
+    for (const auto behavior :
+         {Settings::GpuFenceBehavior::Default, Settings::GpuFenceBehavior::Immediate,
+          Settings::GpuFenceBehavior::Balanced}) {
+        Settings::values.gpu_fence_behavior.SetValue(behavior);
+        REQUIRE(Access::Find(*f.cache, 0x10000, 0x100) == id);
+    }
+    CHECK(f.runtime.waits == 0);
+    Settings::values.gpu_fence_behavior.SetValue(Settings::GpuFenceBehavior::Accurate);
+    REQUIRE(Access::Find(*f.cache, 0x10000, 0x100) == id);
+    CHECK(f.runtime.waits == 1);
+    CHECK(f.runtime.waited_tick == stamp);
+    f.runtime.Complete(stamp);
+    REQUIRE(Access::Find(*f.cache, 0x10000, 0x100) == id);
+    CHECK(f.runtime.waits == 1);
 }
 
 TEST_CASE("A DMA clear reaches a tracked buffer in a discontiguous device run",

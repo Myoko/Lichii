@@ -2086,9 +2086,11 @@ bool BufferCache<P>::DMAClear(GPUVAddr dst_address, u64 amount, u32 value) {
     // GPU pages that follow each other can be apart in device memory: each run is cleared on its
     // own, as the guest memory write is.
     auto device_runs = gpu_memory->GetSubmappedDeviceRange(dst_address, size);
-    boost::container::erase_if(device_runs, [this](const auto& run) {
-        return !IsRegionRegistered(run.first, run.second);
-    });
+    device_runs.erase(std::remove_if(device_runs.begin(), device_runs.end(),
+                                     [this](const auto& run) {
+                                         return !IsRegionRegistered(run.first, run.second);
+                                     }),
+                      device_runs.end());
     for (const auto& [device_address, run_size] : device_runs) {
         ClearDownload(device_address, run_size);
         gpu_modified_ranges.Subtract(device_address, run_size);
@@ -4794,6 +4796,7 @@ void BufferCache<P>::MarkWrittenBuffer(BufferId buffer_id, DAddr device_addr, u3
     if (needs_sync) {
         Buffer& buffer = slot_buffers[buffer_id];
         buffer.setWriteTick(runtime.CurrentTick());
+        buffer.setWriteStamp(runtime.WriteStamp());
     }
     Nx2WidenOverOwed(slot_buffers[buffer_id], device_addr, size);
     Nx2ForgetOwed(device_addr, size);
@@ -5280,10 +5283,7 @@ BufferId BufferCache<P>::FindBuffer(DAddr device_addr, u32 size, bool sparse_com
 
 template <class P>
 void BufferCache<P>::SynchronizeBufferWrites(Buffer& buffer) {
-    const u64 buffer_tick = buffer.getWriteTick();
-    if (!runtime.IsFree(buffer_tick)) {
-        runtime.Wait(buffer_tick);
-    }
+    runtime.WaitForWrite(buffer.getWriteStamp());
 }
 
 template <class P>

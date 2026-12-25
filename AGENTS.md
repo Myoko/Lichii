@@ -60,6 +60,7 @@ Users report game bugs with Lichii logs (`eden_log.txt`, `eden_log.txt.old`). Ea
 | 01002DA013484000 | The Legend of Zelda: Skyward Sword HD (Switch 1) |
 | 01003EC027CC8000 | Deep Rock Galactic: Survivor (Switch 1) |
 | 01006F8002326000 | Animal Crossing: New Horizons (Switch 1) |
+| 04006F8002326000 | Animal Crossing: New Horizons - Nintendo Switch 2 Edition |
 | 01001F5010DFA000 | Pokémon Legends: Arceus (Switch 1) |
 | 01006A800016E000 | Super Smash Bros. Ultimate (Switch 1) |
 | 01003BC0000A0000 | Splatoon 2 (US) |
@@ -87,8 +88,12 @@ Users report game bugs with Lichii logs (`eden_log.txt`, `eden_log.txt.old`). Ea
 | 0100C3601518C000 | Sid Meier's Civilization VII (Switch 1) |
 | 0100DCA0064A6000 | Luigi's Mansion 3 (Switch 1) |
 | 04009B802881A000 | Mewgenics |
+| 040012F028BC2000 | The Witcher 3: Wild Hunt - Remastered |
 | 0100B3F000BE2000 | Pokkén Tournament DX (Switch 1) |
 | 0100B76027538000 | Unicorn Academy: Island of Magic (Switch 1) |
+| 0100DC70174E0000 | Paradigm Paradox (Switch 1) |
+| 0100F5E0177AC000 | Doraemon Story of Seasons: Friends of the Great Kingdom (Switch 1) |
+| 04008BE0262BC000 | Final Fantasy VII Rebirth |
 | 0400F5802371E000 | ELDEN RING Tarnished Edition |
 | 0400CA902660C000 | Devil May Cry 5 |
 | 0400A58024718000 | Resident Evil Requiem |
