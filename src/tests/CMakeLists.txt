@@ -151,11 +151,13 @@ add_executable(tests
     video_core/storage_buffer_pointer_tracking.cpp
     video_core/storage_write_extent.cpp
     video_core/storage_buffer_control_flow.cpp
+    video_core/cfg_program_bound.cpp
     video_core/conditional_barrier.cpp
     video_core/warp_shared_order.cpp
     video_core/shared_memory_bounds.cpp
     video_core/far_plane_position.cpp
     video_core/storage_buffer_shared_tracking.cpp
+    video_core/native_route_cbuf_declared.cpp
     core/nup_validation.cpp
     core/fs_read_throttle.cpp
     core/npdm_kac.cpp
@@ -193,6 +195,7 @@ add_executable(tests
     video_core/ampere_selevet_spills.cpp
     video_core/blit_dither.cpp
     video_core/maxwell_numeric.cpp
+    video_core/maxwell_shf.cpp
     video_core/maxwell_r2p.cpp
     video_core/maxwell_atom_inc.cpp
     video_core/maxwell_bitfield.cpp
@@ -284,6 +287,7 @@ add_executable(tests
     video_core/vulkan_depth_stencil_download.cpp
     video_core/ampere_ported_half_compare.cpp
     video_core/ampere_geometry_capture.cpp
+    video_core/ampere_duskbloods_forms.cpp
     video_core/ampere_geometry_exit.cpp
     video_core/ampere_geometry_lowering.cpp
     video_core/ampere_ported_conversions.cpp
@@ -303,8 +307,10 @@ add_executable(tests
     video_core/vulkan_push_descriptor_limit.cpp
     video_core/vulkan_buffer_oom.cpp
     video_core/vulkan_instance_extensions.cpp
+    video_core/vk_opaque_astc_usage.cpp
     video_core/vk_staging_buffer_entries.cpp
     video_core/vk_staging_buffer_pool.cpp
+    video_core/vk_msaa_storage_usage.cpp
     video_core/vk_typeless_storage_view.cpp
     video_core/vk_framebuffer_clear.cpp
     video_core/line_rasterization.cpp
@@ -767,6 +773,7 @@ add_test(NAME shader_jobs_tests COMMAND shader_jobs_tests)
 add_executable(shader_translation_tests
     video_core/ampere_outlaws_forms.cpp
     video_core/constant_buffer_binding_bound.cpp
+    video_core/header_system_inputs.cpp
     video_core/maxwell_half_rounding.cpp
     video_core/sparse_gather_operands.cpp
     video_core/texture_gradient_1d.cpp
@@ -775,6 +782,7 @@ add_executable(shader_translation_tests
     video_core/tcs_invocation_id.cpp
     video_core/undeclared_resource_access.cpp
     ../video_core/nx2_refused_shaders.cpp
+    video_core/tcs_builtin_outputs.cpp
     ../video_core/shader_jobs.cpp
     video_core/texture_handle_program_depth.cpp
     video_core/storage_atomic_exchange64.cpp
@@ -858,3 +866,4 @@ endif()
 # MEMBAR.CTA scope per stage.
 target_sources(shader_translation_tests PRIVATE video_core/membar_cta_scope.cpp)
 target_sources(shader_translation_tests PRIVATE video_core/texture_track_loop.cpp)
+target_sources(shader_translation_tests PRIVATE video_core/texture_track_failure_cache.cpp)

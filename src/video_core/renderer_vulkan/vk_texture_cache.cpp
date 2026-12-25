@@ -520,6 +520,12 @@ constexpr u64 MaxFreeTranscodeBytes = u64{64} << 20;
                                            static_cast<u32>(info.resources.layers)};
 }
 
+/// Whether an image may have storage usage: single-sampled, or the device has
+/// shaderStorageImageMultisample (VUID-VkImageCreateInfo-usage-00968).
+[[nodiscard]] bool AllowsStorageUsage(const Device& device, const ImageInfo& info) {
+    return info.num_samples == 1 || device.IsStorageImageMultisampleSupported();
+}
+
 [[nodiscard]] VkImageCreateInfo MakeImageCreateInfo(const Device& device, const ImageInfo& info,
                                                     std::optional<VkFormat> format_override = {}) {
     auto format_info =
@@ -527,7 +533,10 @@ constexpr u64 MaxFreeTranscodeBytes = u64{64} << 20;
     if (format_override) {
         format_info.format = *format_override;
         format_info.attachable = false;
-        format_info.storage = true;
+        // The GPU decoder writes RGBA8 as storage. BC1 is only copied to: nothing writes it as
+        // storage, and drivers do not support that for block-compressed formats.
+        format_info.storage = *format_override == VK_FORMAT_A8B8G8R8_UNORM_PACK32 ||
+                              *format_override == VK_FORMAT_A8B8G8R8_SRGB_PACK32;
     }
     VkImageCreateFlags flags{};
     if (IsCubeCompatible(device, info)) {
@@ -537,8 +546,6 @@ constexpr u64 MaxFreeTranscodeBytes = u64{64} << 20;
         flags |= VK_IMAGE_CREATE_2D_ARRAY_COMPATIBLE_BIT;
     }
     const auto [samples_x, samples_y] = VideoCommon::SamplesLog2(info.num_samples);
-    const bool allow_storage =
-        info.num_samples == 1 || device.IsStorageImageMultisampleSupported();
     if (HostMipCount(info) < static_cast<u32>(info.resources.levels)) {
         static std::atomic<u32> reported{};
         if (reported.fetch_add(1, std::memory_order_relaxed) < 8) {
@@ -563,7 +570,7 @@ constexpr u64 MaxFreeTranscodeBytes = u64{64} << 20;
         .arrayLayers = static_cast<u32>(info.resources.layers),
         .samples = ConvertSampleCount(info.num_samples),
         .tiling = VK_IMAGE_TILING_OPTIMAL,
-        .usage = ImageUsageFlags(format_info, info.format, allow_storage),
+        .usage = ImageUsageFlags(format_info, info.format, AllowsStorageUsage(device, info)),
         .sharingMode = VK_SHARING_MODE_EXCLUSIVE,
         .queueFamilyIndexCount = 0,
         .pQueueFamilyIndices = nullptr,
@@ -604,7 +611,7 @@ constexpr u64 MaxFreeTranscodeBytes = u64{64} << 20;
                 return device.IsFormatSupported(view_format, VK_FORMAT_FEATURE_STORAGE_IMAGE_BIT,
                                                 FormatType::Optimal);
             });
-        if (has_storage_compatible_view) {
+        if (has_storage_compatible_view && AllowsStorageUsage(device, info)) {
             image_ci.usage |= VK_IMAGE_USAGE_STORAGE_BIT;
         }
         view_formats_hash = 14695981039346656037ULL ^ static_cast<u64>(view_formats.size());
@@ -695,7 +702,7 @@ using ImagePool = VideoCommon::ImagePool<vk::Image, ImagePoolKey>;
                 return device.IsFormatSupported(view_format, VK_FORMAT_FEATURE_STORAGE_IMAGE_BIT,
                                                 FormatType::Optimal);
             });
-        if (has_storage_compatible_view) {
+        if (has_storage_compatible_view && AllowsStorageUsage(device, info)) {
             image_ci.usage |= VK_IMAGE_USAGE_STORAGE_BIT;
         }
 

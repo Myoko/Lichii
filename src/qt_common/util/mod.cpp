@@ -3,9 +3,9 @@
 
 #include <filesystem>
 #include <system_error>
-#include <JlCompress.h>
 #include <QCoreApplication>
 #include "frontend_common/mod_manager.h"
+#include "compress.h"
 #include "mod.h"
 #include "qt_common/abstract/frontend.h"
 
@@ -154,13 +154,14 @@ static const QString ExtractModImpl(const QString& path) {
 
     QString qCacheDir = QString::fromStdString(tmp.string());
 
-    QFile zip{path};
-
-    // TODO(crueter): use QtCompress
-    QStringList result = JlCompress::extractDir(&zip, qCacheDir);
+    // The in-tree extractor refuses symlinks and writes that leave the target folder.
+    QStringList result = Compress::extractDir(
+        path, qCacheDir, [](std::size_t, std::size_t) { return true; });
     if (result.isEmpty()) {
         QtCommon::Frontend::Critical(tr("Mod Extract Failed"),
-                                     tr("Zip file %1 is empty").arg(path));
+                                     tr("Could not unpack %1.\nIt may be empty or damaged, or "
+                                        "contain links that lead outside its folder.")
+                                         .arg(path));
         return QString();
     }
 
