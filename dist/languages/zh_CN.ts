@@ -77764,6 +77764,16 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -90992,6 +91002,16 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -102788,6 +102808,16 @@ The original %1 profile is unchanged. Keep it until you have checked your saves.
     <message>
         <source>No committed account or device save for title %1 is available in Ryujinx.</source>
         <translation>Ryujinx 中没有该游戏（%1）已提交的账号存档或设备存档。</translation>
+    </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
 </context>
 <context>
@@ -122776,6 +122806,16 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -141496,6 +141536,16 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -159340,6 +159390,16 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -171986,6 +172046,16 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
 </context>
 <context>
@@ -193565,6 +193635,16 @@ NUP 未被更改。</translation>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
     </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
 </context>
 <context>
     <name>BarChip</name>
@@ -205310,6 +205390,16 @@ You may delete it manually.</source>
     <message>
         <source>Some games take long the first time. Nothing was sent.</source>
         <translation>有些游戏首次启动较慢。未发送任何内容。</translation>
+    </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
 </context>
 <context>
@@ -343636,6 +343726,16 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
 </context>
 <context>
     <name>Compress</name>
@@ -343697,6 +343797,16 @@ You may delete it manually.</source>
 %1</source>
         <translation>导入失败，且无法自动恢复之前的数据。你之前的数据保存在：
 %1</translation>
+    </message>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
 </context>
 <context>
@@ -356020,6 +356130,19 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+</context>
+<context>
+    <name>FileSys</name>
+    <message>
+        <source>Firmware Extract Failed</source>
+        <translation>固件解压失败</translation>
+    </message>
+    <message>
+        <source>Could not unpack %1.
+It may be empty or damaged, or contain links that lead outside its folder.</source>
+        <translation>无法解压 %1。
+它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
 </context>
 </TS>
