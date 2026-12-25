@@ -22197,6 +22197,14 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -49594,6 +49602,18 @@ Takes effect when a game starts.</source>
     <message>
         <source>JoyCon2Link Direct</source>
         <translation>JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
     </message>
 </context>
 <context>
@@ -77774,6 +77794,18 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <translation>无法解压 %1。
 它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -91011,6 +91043,18 @@ Check that no other program is using them and try again.</source>
 It may be empty or damaged, or contain links that lead outside its folder.</source>
         <translation>无法解压 %1。
 它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
     </message>
 </context>
 <context>
@@ -122816,6 +122860,18 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <translation>无法解压 %1。
 它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -141546,6 +141602,18 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <translation>无法解压 %1。
 它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -152701,6 +152769,14 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -159400,6 +159476,18 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <translation>无法解压 %1。
 它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -161541,6 +161629,10 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
     </message>
 </context>
 <context>
@@ -172056,6 +172148,10 @@ Check that no other program is using them and try again.</source>
 It may be empty or damaged, or contain links that lead outside its folder.</source>
         <translation>无法解压 %1。
 它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
     </message>
 </context>
 <context>
@@ -294682,6 +294778,14 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -317010,6 +317114,18 @@ Takes effect when a game starts.</source>
     <message>
         <source>JoyCon2Link Direct</source>
         <translation>JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before starting a game.</source>
+        <translation>请等待 NX 归档编辑完成后再启动游戏。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX archive edit to finish before browsing mods.</source>
+        <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
     </message>
 </context>
 <context>
@@ -343736,6 +343852,10 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <translation>无法解压 %1。
 它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
     </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
 </context>
 <context>
     <name>Compress</name>
@@ -356130,6 +356250,10 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
+        <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
     </message>
 </context>
 <context>
