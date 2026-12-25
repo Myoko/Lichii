@@ -306,7 +306,9 @@ public:
     /// Logs a device loss and what the driver knows about it, then ends the process. Nothing can
     /// run on a lost device, and the vk::Exception a caller would throw ends it anyway, as an
     /// unhandled exception on whichever thread saw the loss (#1934).
-    [[noreturn]] void ReportLoss(std::source_location location = std::source_location::current()) const;
+    /// code: what an automatic report says when no driver call returned the loss.
+    [[noreturn]] void ReportLoss(std::source_location location = std::source_location::current(),
+                                 const char* code = "") const;
 
     /// Ends the process when submitted GPU work stopped making progress without the driver
     /// reporting a loss (EDEN_NX2_GPU_WATCHDOG). Makes no Vulkan calls.
@@ -1097,6 +1099,15 @@ FN_MAX_LIMIT_LIST
 
     bool SupportsStippledRectangularLines() const {
         return features.line_rasterization.stippledRectangularLines != VK_FALSE;
+    }
+
+    bool SupportsStippledSmoothLines() const {
+        return features.line_rasterization.stippledSmoothLines != VK_FALSE;
+    }
+
+    /// Returns true if lines are rasterized as the specification's strict lines.
+    bool IsStrictLines() const {
+        return properties.properties.limits.strictLines != VK_FALSE;
     }
 
     bool SupportsAlphaToOne() const {

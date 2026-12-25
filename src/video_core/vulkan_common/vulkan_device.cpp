@@ -33,6 +33,7 @@
 #include "common/settings.h"
 #include "common/settings_enums.h"
 #include "video_core/nx2_stutter_trace.h"
+#include "video_core/renderer_vulkan/line_rasterization.h"
 #include "video_core/vulkan_common/graphics_pipeline_library_policy.h"
 #include "video_core/vulkan_common/integrated_vram_cap.h"
 #include "video_core/vulkan_common/nsight_aftermath_tracker.h"
@@ -1326,12 +1327,12 @@ void Device::ReportUnresponsive() const {
     std::_Exit(EXIT_FAILURE);
 }
 
-void Device::ReportLoss(std::source_location location) const {
+void Device::ReportLoss(std::source_location location, const char* code) const {
     ClaimDeviceReport();
     LOG_CRITICAL(Render_Vulkan, "Device loss occurred! First seen at {}:{} ({}) on thread {}",
                  location.file_name(), location.line(), location.function_name(),
                  std::hash<std::thread::id>{}(std::this_thread::get_id()));
-    Common::CrashRecord::WriteHere(Common::CrashRecord::Kind::DeviceLost, location);
+    Common::CrashRecord::WriteHere(Common::CrashRecord::Kind::DeviceLost, location, code);
     ReportDeviceFault();
     if (nsight_aftermath_tracker) {
         // Give Nsight Aftermath time to write its dump.
@@ -2128,7 +2129,14 @@ void Device::RemoveUnsuitableExtensions() {
         extensions.conservative_rasterization;
     const bool supports_line_stipple_enable =
         features.extended_dynamic_state3.extendedDynamicState3LineStippleEnable &&
-        extensions.line_rasterization && features.line_rasterization.stippledRectangularLines;
+        extensions.line_rasterization &&
+        AllowsDynamicLineStipple({
+            .rectangular = SupportsRectangularLines(),
+            .smooth = SupportsSmoothLines(),
+            .stippled_rectangular = SupportsStippledRectangularLines(),
+            .stippled_smooth = SupportsStippledSmoothLines(),
+            .strict_lines = IsStrictLines(),
+        });
     const bool supports_alpha_to_coverage =
         features.extended_dynamic_state3.extendedDynamicState3AlphaToCoverageEnable;
     const bool supports_alpha_to_one =
