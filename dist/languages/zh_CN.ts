@@ -3498,6 +3498,14 @@ Takes effect when a game starts.</source>
         <source>JoyCon2Link Direct</source>
         <translation>JoyCon2Link 直连</translation>
     </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -22240,6 +22248,14 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
 </context>
 <context>
@@ -49650,6 +49666,14 @@ Takes effect when a game starts.</source>
     <message>
         <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
         <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
 </context>
 <context>
@@ -77878,6 +77902,14 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -91163,6 +91195,14 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
 </context>
 <context>
@@ -123052,6 +123092,14 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -141830,6 +141878,14 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -153029,6 +153085,14 @@ Check that no other program is using them and try again.</source>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -156035,6 +156099,14 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
 </context>
 <context>
@@ -161957,6 +162029,14 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
         <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
 </context>
 <context>
@@ -295218,6 +295298,14 @@ Check that no other program is using them and try again.</source>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -317558,6 +317646,14 @@ Takes effect when a game starts.</source>
     <message>
         <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
         <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
+    <message>
+        <source>Allow connections from the network</source>
+        <translation>允许来自网络的连接</translation>
+    </message>
+    <message>
+        <source>Anyone on your network can then read and change the game&apos;s memory</source>
+        <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
 </context>
 <context>
