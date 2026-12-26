@@ -113,7 +113,7 @@ constexpr auto ThreadNames = std::to_array<std::string_view>({
     "EmuControlThread", "FreezeWatch", "GPU", "GPUBack", "GPUFencingThread", "GPURender", "GPUSnapshot",
     "HostTiming", "JoyconInput", "JoyconScanThread", "LogFlush", "NullSinkStream",
     "PlayTimeReport", "ShaderCacheWriter", "ShaderJobsCpu", "ShaderJobsDriver", "ShaderWarmBuild",
-    "TextureDecoder", "TimeWorker", "VSyncThread", "VkFragmentBuilder", "VkPipelineSerialization",
+    "StallWatch", "TextureDecoder", "TimeWorker", "VSyncThread", "VkFragmentBuilder", "VkPipelineSerialization",
     "VulkanPresent", "VulkanPresentWait", "VulkanPresentWatch", "VulkanWorker", "ZeroTrim",
     "am:EventObserver", "nx2:ColdHint", "nx2:vdec",
 });

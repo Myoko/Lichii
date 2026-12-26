@@ -206,6 +206,10 @@ TEST_CASE("The fault handler commits a section's pages while other sections come
             churned.fetch_add(1, std::memory_order_relaxed);
         }
     }};
+    // On a busy machine the rounds below could otherwise end before the thread starts.
+    while (churned.load(std::memory_order_relaxed) == 0) {
+        std::this_thread::yield();
+    }
     for (size_t round = 0; round < 64; ++round) {
         Common::HostMemory section{Backing, Virtual};
         u8* const base = section.BackingBasePointer();

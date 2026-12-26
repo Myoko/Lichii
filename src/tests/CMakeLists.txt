@@ -3,6 +3,12 @@
 
 # SPDX-License-Identifier: GPL-2.0-or-later
 
+# Optimizing the tests' own files takes longer than running them faster saves. The code they test
+# keeps its flags, apart from what sits in headers and the sources a test program compiles itself.
+if (NOT MSVC)
+    add_compile_options($<$<AND:$<COMPILE_LANGUAGE:CXX>,$<CONFIG:Release,RelWithDebInfo>>:-O1>)
+endif()
+
 add_executable(tests
     common/addon_config.cpp
     common/atomic_ref.cpp
@@ -71,6 +77,7 @@ add_executable(tests
     core/guest_memory_commit.cpp
     core/kernel_core_threads.cpp
     core/kernel_finish_termination.cpp
+    core/debugger_connection.cpp
     core/kernel_starved_worker.cpp
     core/ldn_ssid.cpp
     core/nx2_thread_stats.cpp
@@ -88,6 +95,7 @@ add_executable(tests
     core/nvhost_ctrl_escalated_wait.cpp
     core/nvmap_device_share.cpp
     core/nx2_closed_session_mappings.cpp
+    core/nx2_copyright_picture.cpp
     core/nx2_queued_release_teardown.cpp
     core/nx2_fence_action.cpp
     core/nx2_frame_interval.cpp
@@ -160,6 +168,7 @@ add_executable(tests
     core/guest_service_stop.cpp
     core/nx2_web_applet.cpp
     core/swkbd_config_140010.cpp
+    core/scoped_system_test_context.cpp
     core/system_test_context.cpp
     core/kernel_start_commits.h
     core/system_test_context.h
@@ -169,6 +178,7 @@ add_executable(tests
     video_core/fast_fusion_surface_store.cpp
     video_core/native_local_memory.cpp
     video_core/fast_fusion_byte_store.cpp
+    video_core/transform_feedback.cpp
     video_core/typeless_read_format.cpp
     video_core/vk_byte_addressed_shadow.cpp
     video_core/global_memory_coherence.cpp
@@ -285,6 +295,7 @@ add_executable(tests
     video_core/nx2_render_view.cpp
     video_core/gpu_written_pages.cpp
     video_core/nx2_semaphore_mirror.cpp
+    video_core/bad_commands_report.cpp
     video_core/command_writer.cpp
     video_core/kepler_memory_methods.cpp
     video_core/split_fence_wait.cpp
@@ -310,6 +321,7 @@ add_executable(tests
     hid_core/jcms.cpp
     hid_core/nmouse.cpp
     hid_core/npad_assignment.cpp
+    hid_core/npad_system_ext_style.cpp
     hid_core/second_button_binding.cpp
     hid_core/sensor_info.cpp
     hid_core/joycon2link_reconnect_replay.cpp
@@ -349,6 +361,7 @@ add_executable(tests
     video_core/vk_staging_buffer_entries.cpp
     video_core/vk_staging_buffer_pool.cpp
     video_core/vk_mesh_buffers.cpp
+    video_core/vk_msaa_alias_copy.cpp
     video_core/vk_msaa_storage_usage.cpp
     video_core/vk_typeless_storage_view.cpp
     video_core/vk_depth_stencil_transfer.cpp
@@ -457,6 +470,7 @@ add_executable(tests
     core/bsd_ipv6_ipc.cpp
     core/bsd_airplane_loopback_ipc.cpp
     core/bsd_nosf_nomem_ipc.cpp
+    core/bsd_sockets_stop.cpp
     core/ipv6_sockets.cpp
     core/numeric_name_info.cpp
     core/numeric_name_info_ipc.cpp
@@ -640,11 +654,11 @@ target_compile_definitions(tests PRIVATE
     LICHII_NEXTENDO_FIXTURE_DIR="${CMAKE_CURRENT_SOURCE_DIR}/common/nextendo_fixtures"
     LICHII_TESTS_LOG_DIR="${CMAKE_CURRENT_BINARY_DIR}/test-log")
 
-# Shard the Catch2 test binary across 4 CTest jobs so `ctest --parallel` uses all runner cores
-# instead of running the full suite serially in one process. All shards share a fixed RNG seed
-# so every process partitions the exact same shuffled test order without skipping or duplicating
-# cases while keeping slow suites spread evenly across shards.
-set(LICHII_TEST_SHARDS 4 CACHE STRING "Number of parallel Catch2 shards for the tests target")
+# Shard the Catch2 test binary across 16 CTest jobs instead of running the full suite serially in one
+# process. Many tests wait rather than work, so CI runs twice as many jobs as it has CPUs. All shards
+# share a fixed RNG seed so every process partitions the exact same shuffled test order without
+# skipping or duplicating cases while keeping slow suites spread evenly across shards.
+set(LICHII_TEST_SHARDS 16 CACHE STRING "Number of parallel Catch2 shards for the tests target")
 if (LICHII_TEST_SHARDS GREATER 1)
     math(EXPR _last_shard "${LICHII_TEST_SHARDS} - 1")
     foreach(_shard RANGE 0 ${_last_shard})
@@ -871,6 +885,11 @@ if (NOT ANDROID)
                                  input_common/switch2_protocol.cpp)
     target_link_libraries(tests PRIVATE SDL3::SDL3)
 
+    if (ENABLE_CUBEB AND CMAKE_SYSTEM_NAME STREQUAL "Linux")
+        target_sources(tests PRIVATE audio_core/cubeb_alsa.cpp)
+        target_link_libraries(tests PRIVATE cubeb::cubeb)
+    endif()
+
     if (ENABLE_RENHDRUM)
         add_executable(renhdrum_tests input_common/renhdrum.cpp)
         target_link_libraries(renhdrum_tests PRIVATE input_common common renhdrum SDL3::SDL3
@@ -880,6 +899,7 @@ if (NOT ANDROID)
 
     # Its own program, because it starts and stops SDL's joysticks.
     add_executable(two_controllers_tests
+        core/scoped_system_test_context.cpp
         input_common/two_controllers.cpp
         ../lichii/util/controller_auto_assign.cpp)
     target_link_libraries(two_controllers_tests PRIVATE common core frontend_common hid_core
