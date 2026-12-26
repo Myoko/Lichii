@@ -22205,6 +22205,42 @@ Check that no other program is using them and try again.</source>
         <source>Wait for the NX archive edit to finish before browsing mods.</source>
         <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -77806,6 +77842,42 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
         <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -91055,6 +91127,42 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
         <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -104916,6 +105024,42 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -122871,6 +123015,42 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
         <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -141614,6 +141794,42 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
         <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -152777,6 +152993,42 @@ Check that no other program is using them and try again.</source>
         <source>Wait for the NX archive edit to finish before browsing mods.</source>
         <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -155747,6 +155999,42 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -159487,6 +159775,42 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>A mod&apos;s name becomes the name of its folder, so it cannot be . or .., contain / or \, or, on Windows, contain : or end with a period.</source>
         <translation>Mod 的名称会成为其文件夹名，因此不能是 . 或 ..，不能包含 / 或 \，在 Windows 上也不能包含 : 或以句点结尾。</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -173723,6 +174047,42 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -205496,6 +205856,42 @@ You may delete it manually.</source>
 It may be empty or damaged, or contain links that lead outside its folder.</source>
         <translation>无法解压 %1。
 它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -294786,6 +295182,42 @@ Check that no other program is using them and try again.</source>
         <source>Wait for the NX archive edit to finish before browsing mods.</source>
         <translation>请等待 NX 归档编辑完成后再浏览 Mod。</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -348084,6 +348516,42 @@ Check that no other program is using them and try again.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::AutomaticReportsQuestion</name>
@@ -348402,6 +348870,42 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -348762,6 +349266,42 @@ Check that no other program is using them and try again.</source>
         <source>This build can’t send reports.</source>
         <translation>此构建无法发送报告。</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::AutomaticReportView</name>
@@ -349080,6 +349620,42 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>Report a Bug and Save Logs...</source>
         <translation>报告问题并保存日志…</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -349794,6 +350370,42 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>BugReportCard</name>
@@ -350507,6 +351119,42 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::BugReportCard</name>
@@ -351219,6 +351867,42 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -352643,6 +353327,42 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::BugReporter</name>
@@ -353355,6 +354075,42 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 <context>
@@ -356267,6 +357023,84 @@ Check that no other program is using them and try again.</source>
 It may be empty or damaged, or contain links that lead outside its folder.</source>
         <translation>无法解压 %1。
 它可能为空或已损坏，或包含指向文件夹外部的链接。</translation>
+    </message>
+</context>
+<context>
+    <name>AutomaticReportsNotice</name>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::AutomaticReportsNotice</name>
+    <message>
+        <source>How much PC and graphics memory was used and left, and how much more was refused</source>
+        <translation>用了多少电脑内存和显卡内存、还剩多少，以及被拒绝的额外申请有多大</translation>
+    </message>
+    <message>
+        <source>If graphics can’t start: the error’s name and the number of graphics cards</source>
+        <translation>如果图形无法启动：错误名称和显卡数量</translation>
+    </message>
+    <message>
+        <source>Automatic reports now say more</source>
+        <translation>自动报告现在会包含更多信息</translation>
+    </message>
+    <message>
+        <source>When something goes wrong, they now also say how much memory was used and left, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>出现问题时，它们现在还会包含用了多少内存、还剩多少，以及被拒绝的额外内存请求的大小。如果图形无法启动，还会包含错误名称和显卡数量。它们仍然是匿名的。</translation>
+    </message>
+    <message>
+        <source>Change in Settings</source>
+        <translation>在设置中更改</translation>
+    </message>
+    <message>
+        <source>Restart Lichii to start a game</source>
+        <translation>请重启 Lichii 后再启动游戏</translation>
+    </message>
+    <message>
+        <source>The last game didn&apos;t close completely. Restart Lichii, then start the game again.</source>
+        <translation>上一个游戏没有完全关闭。请重启 Lichii，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Windows is out of memory</source>
+        <translation>Windows 内存不足</translation>
+    </message>
+    <message>
+        <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
+        <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
 </context>
 </TS>
