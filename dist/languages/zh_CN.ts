@@ -3506,6 +3506,122 @@ Takes effect when a game starts.</source>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -22256,6 +22372,122 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -49675,6 +49907,122 @@ Takes effect when a game starts.</source>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -59734,6 +60082,122 @@ Restore defaults</source>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureVibration</name>
@@ -64998,6 +65462,122 @@ NUP 未被更改。</translation>
     <message>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -77909,6 +78489,122 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -91203,6 +91899,122 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -123100,6 +123912,122 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -141886,6 +142814,122 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -153093,6 +154137,122 @@ Check that no other program is using them and try again.</source>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -154304,6 +155464,122 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>Unverified</source>
         <translation>未验证</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -156107,6 +157383,122 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -159884,6 +161276,122 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -162038,6 +163546,122 @@ Check that no other program is using them and try again.</source>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>FullscreenHint</name>
@@ -163350,6 +164974,122 @@ NUP 未被更改。</translation>
     <message>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -173708,6 +175448,122 @@ Takes effect when a game starts.</source>
     <message>
         <source>Force 32:9</source>
         <translation>强制 32:9</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -205972,6 +207828,122 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -295306,6 +297278,122 @@ Check that no other program is using them and try again.</source>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -295822,6 +297910,122 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>· leave fullscreen</source>
         <translation>· 离开全屏</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -317655,6 +319859,122 @@ Takes effect when a game starts.</source>
         <source>Anyone on your network can then read and change the game&apos;s memory</source>
         <translation>你网络中的任何人都可以读取和更改游戏内存</translation>
     </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
 </context>
 <context>
     <name>SteamGridDBMatchDialog</name>
@@ -317841,6 +320161,122 @@ Takes effect when a game starts.</source>
     <message>
         <source>Show Game Banner</source>
         <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 <context>
@@ -357197,6 +359633,244 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
+</context>
+<context>
+    <name>Layout</name>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
+    </message>
+</context>
+<context>
+    <name>Screenshot</name>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法截取此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法抓取画面。请尝试较小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一个截图正在进行中。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非你在房间中，否则告诉游戏你处于离线状态</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在本机保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标存储在 Lichii 的封面图文件夹中，而不是重写归档文件。不会额外占用游戏文件的磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>此游戏在你的游戏库中的外观。图标可以写入游戏文件，也可以仅保留在本机。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>你选择的图标仅保存在本机：不会更改 NX 归档文件。</translation>
+    </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门声</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Could not create the screenshot folder.</source>
+        <translation>无法创建截图文件夹。</translation>
+    </message>
+    <message>
+        <source>The disk is full.</source>
+        <translation>磁盘已满。</translation>
+    </message>
+    <message>
+        <source>Could not write the PNG file.</source>
+        <translation>无法写入 PNG 文件。</translation>
+    </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
+    <message>
+        <source>VTX-HLE is experimental and currently often slower than Emulated GPU. It requires a Switch 2 game and a Vulkan GPU with buffer device addresses and 64-bit shader integers. It skips the game&apos;s DLSS network, HDR, frame generation and post-processing. Restart the game to switch paths.</source>
+        <translation>VTX-HLE 为实验性功能，目前通常比模拟 GPU 更慢。它需要 Switch 2 游戏，以及支持缓冲区设备地址和 64 位着色器整数的 Vulkan GPU。它会跳过游戏的 DLSS 网络、HDR、帧生成和后处理。切换路径需要重启游戏。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=0 disables VTX-HLE.</source>
+        <translation>EDEN_NX2_NVN_HLE=0 可禁用 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>This build of Lichii does not include VTX-HLE.</source>
+        <translation>此构建的 Lichii 未包含 VTX-HLE。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE only supports Switch 2 games.</source>
+        <translation>VTX-HLE 仅支持 Switch 2 游戏。</translation>
+    </message>
+    <message>
+        <source>VTX-HLE requires Vulkan.</source>
+        <translation>VTX-HLE 需要 Vulkan。</translation>
+    </message>
+    <message>
+        <source>Graphics path:</source>
+        <translation>图形路径：</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏网络访问</translation>
+    </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次游戏启动时阻止互联网、局域网和本地无线访问。你仍可以在 Lichii 中进入房间，但游戏无法使用它们。</translation>
+    </message>
+    <message>
+        <source>Emulated GPU</source>
+        <translation>模拟 GPU</translation>
+    </message>
+    <message>
+        <source>NVN (VTX-HLE)</source>
+        <translation>NVN (VTX-HLE)</translation>
     </message>
 </context>
 </TS>
