@@ -3622,6 +3622,248 @@ Takes effect when a game starts.</source>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -22489,6 +22731,248 @@ Check that no other program is using them and try again.</source>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -28866,6 +29350,248 @@ Restore defaults</source>
     <message>
         <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
         <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 <context>
@@ -50023,6 +50749,248 @@ Takes effect when a game starts.</source>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -60197,6 +61165,248 @@ Restore defaults</source>
     <message>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 <context>
@@ -78606,6 +79816,248 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -82981,6 +84433,248 @@ NUP 未被更改。</translation>
     <message>
         <source>Exit anyway</source>
         <translation>仍要退出</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 <context>
@@ -92015,6 +93709,248 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 <context>
@@ -124028,6 +125964,248 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -142930,6 +145108,248 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -154253,6 +156673,248 @@ Check that no other program is using them and try again.</source>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -157499,6 +160161,248 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 <context>
@@ -161391,6 +164295,248 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 <context>
@@ -174655,6 +177801,248 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>ShaderWarm</name>
@@ -175564,6 +178952,248 @@ Takes effect when a game starts.</source>
     <message>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 <context>
@@ -207944,6 +211574,248 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 <context>
@@ -297394,6 +301266,248 @@ Check that no other program is using them and try again.</source>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -319974,6 +324088,248 @@ Takes effect when a game starts.</source>
     <message>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 <context>
@@ -345698,6 +350054,248 @@ Install them anyway?</source>
         <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
         <translation>覆盖主机呈现器的最高 FPS；自动则跟随最高 FPS</translation>
     </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
 </context>
 <context>
     <name>GraphicsPage</name>
@@ -359871,6 +364469,741 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
+    </message>
+</context>
+<context>
+    <name>Lsfg4Panel</name>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::Lsfg4Panel</name>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::PerformanceOverlay</name>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作可能感觉有延迟</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll，即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR。与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定的 2×、3× 或 4× 倍率。目标帧率模式最多使用 2×。如果不可用，Lichii 会使用 Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>导入一次 Lossless.dll。所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更改模型前请停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>关闭 HDR 才能使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能启用 HDR 输出。要确保使用 SDR，请关闭 HDR。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入正在进行中。此面板会自动刷新。如果它一直处于锁定状态，请仅在确认没有任何电脑正在导入后，再从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>检测到 LSFG 3.1。此文件需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>检测到 LSFG 3.1 和 4.0。无需再导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件中的 LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到 LSFG 3.1 和 4.0。导入一次即可使用任一模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>已在 Steam 中找到所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超过导入大小限制。请参阅图形指南以手动设置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>仅安装了 LSFG 3.1。请选择 3.1，或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>仅安装了 LSFG 4.0。请选择 4.0，或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll。请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling，或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或浏览选择你的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件没有受支持的 LSFG 模型。请选择最新 Steam 版本中的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件。请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件。请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接。请在用户文件夹中手动替换它。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件。备份将保存在同一文件夹中。此更改立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，供其他游戏和旧构建使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将移除 LSFG 3.1 支持。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 恢复备份即可在旧构建或不含 LSFG 4.0 的构建中使用 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的 GPU。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将移除 LSFG 4.0 支持。</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll。已保留现有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll。请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 最多每个游戏帧增加一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>此 GPU 缺少 LSFG 所需的 Vulkan 特性。请尝试 Lichii Optical Flow 帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中勾选 LSFG 3.1。从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查图形设置中的 Lossless Scaling、SDR 输出和日志。现已改用 Lichii Optical Flow。</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏 FPS · 1% 低帧 %1</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
+    <message>
+        <source>Adds frames for smoother motion. This does not speed up the game and can delay your inputs. Requires Vulkan.
+Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphics. If there is no import button, put the file in the user directory&apos;s lossless folder.</source>
+        <translation>增加帧数让画面更流畅。这不会加快游戏速度，并且可能延迟你的输入。需要 Vulkan。
+内置 Optical Flow 插帧。要使用 LSFG，请在“图形”中导入 Lossless.dll。如果没有导入按钮，请把文件放入用户目录的 lossless 文件夹。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 4.0)</source>
+        <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
 </context>
 </TS>
