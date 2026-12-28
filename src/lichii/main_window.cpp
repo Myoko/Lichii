@@ -24,6 +24,7 @@
 #include "common/shutdown_progress.h"
 #include "frontend_common/settings_generator.h"
 #include "render/performance_overlay.h"
+#include "render/screenshot.h"
 #ifdef HAS_RESHADE
 #include "configuration/configure_post_processing.h"
 #include "video_core/post_processing/fx_preset.h"
@@ -246,6 +247,7 @@ static void KeepOnScreen(QWidget* window) {
 #include "common/nextendo_switch2.h"
 #include "common/nx2_activity.h"
 #include "common/npln_patch_catalog.h"
+#include "core/internal_network/local_redirect.h"
 #include "common/scm_rev.h"
 #include "common/scope_exit.h"
 #include "common/string_util.h"
@@ -1034,19 +1036,23 @@ void MainWindow::AmiiboSettingsRequestExit() {
 }
 
 void MainWindow::ControllerSelectorReconfigureControllers(
-    const Core::Frontend::ControllerParameters& parameters) {
-    controller_applet =
+    const Core::Frontend::ControllerParameters& parameters,
+    const std::function<void(bool)>& callback) {
+    // A game that replaces the applet can open the next dialog from this one's event loop.
+    auto* const dialog =
         new QtControllerSelectorDialog(this, parameters, input_subsystem.get(), *QtCommon::system);
+    controller_applet = dialog;
     SCOPE_EXIT {
-        controller_applet->deleteLater();
-        controller_applet = nullptr;
+        dialog->deleteLater();
+        if (controller_applet == dialog) {
+            controller_applet = nullptr;
+        }
     };
 
-    controller_applet->setWindowFlags(Qt::Dialog | Qt::CustomizeWindowHint |
-                                      Qt::WindowStaysOnTopHint | Qt::WindowTitleHint |
-                                      Qt::WindowSystemMenuHint);
-    controller_applet->setWindowModality(Qt::WindowModal);
-    bool is_success = controller_applet->exec() != QDialog::Rejected;
+    dialog->setWindowFlags(Qt::Dialog | Qt::CustomizeWindowHint | Qt::WindowStaysOnTopHint |
+                           Qt::WindowTitleHint | Qt::WindowSystemMenuHint);
+    dialog->setWindowModality(Qt::WindowModal);
+    const bool is_success = dialog->exec() != QDialog::Rejected;
 
     // Don't forget to apply settings.
     QtCommon::system->HIDCore().DisableAllControllerConfiguration();
@@ -1055,7 +1061,7 @@ void MainWindow::ControllerSelectorReconfigureControllers(
 
     UpdateStatusButtons();
 
-    emit ControllerSelectorReconfigureFinished(is_success);
+    callback(is_success);
 }
 
 void MainWindow::ControllerSelectorRequestExit() {
@@ -1387,6 +1393,11 @@ static BugReporter::Answer AutomaticReportsAnswer() {
 
 void MainWindow::InitializeWidgets() {
     render_window = new GRenderWindow(this, input_subsystem);
+    using Hint = Spotlight::FullscreenHint;
+    screenshot_notice = new Hint(RunningUnderGamescope() ? Hint::Kind::EmbeddedScreenshot
+                                                         : Hint::Kind::Screenshot,
+                                 this);
+    connect(this, &MainWindow::EmulationStopping, screenshot_notice, &QWidget::hide);
     bug_reporter = new BugReporter(
         *QtCommon::system, render_window, this, AutomaticReportsAnswer(),
         UISettings::values.update_channel.GetValue() == Settings::UpdateChannel::Nightly);
@@ -3539,6 +3550,8 @@ void MainWindow::BootGame(const QString& filename, Service::AM::FrontendAppletPa
         per_game_auto_preset = per_game_config.IsAutoGraphicsPreset();
         QtCommon::system->HIDCore().ReloadInputDevices();
         QtCommon::system->ApplySettings();
+    } else if (loader && type == StartGameType::Normal) {
+        Config::LoadGameNetworkBlock(0, filename.toStdString());
     }
 
     if (!PcTrial::Check(PcTrial::Stage::PerGame, filename.toStdString(), title_id)) {
@@ -3606,7 +3619,8 @@ void MainWindow::BootGame(const QString& filename, Service::AM::FrontendAppletPa
         }
     }
 
-    if (loader && Common::Nextendo::OnlinePlayActive()) {
+    if (loader && !Settings::values.block_game_network.GetValue() &&
+        Common::Nextendo::OnlinePlayActive()) {
         QProgressDialog progress(tr("Checking online patches..."), QString{}, 0, 0, this);
         progress.setWindowModality(Qt::ApplicationModal);
         progress.setWindowFlag(Qt::WindowCloseButtonHint, false);
@@ -3650,6 +3664,11 @@ void MainWindow::BootGame(const QString& filename, Service::AM::FrontendAppletPa
         return;
     }
     LOG_INFO(Frontend, "Core load completed: elapsed_ms={}", load_timer.elapsed());
+
+    if (const auto reason = ConfigurationShared::NvnFallbackMessage(); !reason.isEmpty()) {
+        Spotlight::StartupPrompt::Notify(this, Spotlight::StartupPrompt::Tone::Warning,
+                                         tr("Using Emulated GPU instead"), reason);
+    }
 
     const auto report_program_id = QtCommon::system->GetApplicationProcessProgramID();
     booted_program_id = report_program_id != 0 ? report_program_id : title_id;
@@ -4101,7 +4120,7 @@ void MainWindow::OnEmulationStopped() {
     nextendo_version_check.reset();
 
     nextendo_social_timer.stop();
-    if (Common::Nextendo::OnlinePlayActive()) {
+    if (Network::LocalRedirect::OnlinePlayAllowed()) {
         const auto post_offline =
             [client_id = Settings::values.nextendo_client_id.GetValue(),
              profile = Service::Account::Nextendo::CurrentProfile(*QtCommon::system)] {
@@ -4732,7 +4751,7 @@ void MainWindow::OnGameListDumpRomFS(u64 program_id, const std::string& game_pat
         }
     } else if (loader->GetFileType() == Loader::FileType::NUP) {
         // A NUP is never installed either: its loader gives the RomFS with the newest update
-        // already merged over the base.
+        // left on in Add-Ons already merged over the base.
         title_id = program_id;
         if (loader->ReadRomFS(romfs) != Loader::ResultStatus::Success || romfs == nullptr) {
             failed();
@@ -6767,8 +6786,9 @@ void MainWindow::OpenPerGameConfiguration(u64 title_id, const std::string& file_
 
     if (result != QDialog::Accepted && !UISettings::values.configuration_applied) {
         // Artwork saved before a failed save of the rest stays saved after Cancel: show it.
-        Settings::RestoreGlobalState(QtCommon::system->IsPoweredOn());
-        if (UISettings::values.is_game_list_reload_pending.exchange(false)) {
+        const bool is_powered_on = QtCommon::system->IsPoweredOn();
+        Settings::RestoreGlobalState(is_powered_on);
+        if (!is_powered_on && UISettings::values.is_game_list_reload_pending.exchange(false)) {
             game_list->PopulateAsync(UISettings::values.game_dirs);
         }
         return;
@@ -6785,7 +6805,7 @@ void MainWindow::OpenPerGameConfiguration(u64 title_id, const std::string& file_
     const bool is_powered_on = QtCommon::system->IsPoweredOn();
     Settings::RestoreGlobalState(is_powered_on);
     QtCommon::system->HIDCore().ReloadInputDevices();
-    if (UISettings::values.is_game_list_reload_pending.exchange(false)) {
+    if (!is_powered_on && UISettings::values.is_game_list_reload_pending.exchange(false)) {
         game_list->PopulateAsync(UISettings::values.game_dirs);
     }
 
@@ -8098,9 +8118,6 @@ void MainWindow::OnCaptureScreenshot() {
                            .arg(title_id, 16, 16, QLatin1Char{'0'})
                            .arg(date);
 
-    if (!Common::FS::CreateDir(screenshot_path.toStdString()))
-        return;
-
 #ifdef _WIN32
     if (UISettings::values.enable_screenshot_save_as) {
         OnPauseGame();
@@ -8112,7 +8129,30 @@ void MainWindow::OnCaptureScreenshot() {
         }
     }
 #endif
-    render_window->CaptureScreenshot(filename);
+    auto* save = new QFutureWatcher<QString>(QtCommon::emu_thread.get());
+    connect(save, &QFutureWatcher<QString>::finished, this, [this, save, filename] {
+        save->deleteLater();
+        if (save->isCanceled() || !emulation_running || shutdown_game_in_progress ||
+            QtCommon::system->IsShuttingDown()) {
+            return;
+        }
+        const QString error = save->result();
+        QWidget* area = render_window->isVisible() ? render_window : centralWidget();
+        if (error.isEmpty()) {
+            LOG_INFO(Frontend, "Screenshot saved to \"{}\"", filename.toStdString());
+            if (UISettings::values.screenshot_flash && !RunningUnderGamescope()) {
+                Screenshot::Flash(area);
+            }
+            if (UISettings::values.screenshot_sound) {
+                Screenshot::PlayShutter();
+            }
+        } else {
+            LOG_ERROR(Frontend, "Failed to save screenshot to \"{}\": {}", filename.toStdString(),
+                      error.toStdString());
+        }
+        screenshot_notice->ShowScreenshot(area, error);
+    });
+    save->setFuture(render_window->CaptureScreenshot(filename));
 }
 
 void MainWindow::OnReportBug() {
@@ -8135,7 +8175,7 @@ void MainWindow::KeepNextendoSessionAlive() {
 }
 
 void MainWindow::UpdateNextendoSocial() {
-    if (!Common::Nextendo::OnlinePlayActive() || nextendo_social_watcher.isRunning()) {
+    if (!Network::LocalRedirect::OnlinePlayAllowed() || nextendo_social_watcher.isRunning()) {
         return;
     }
     nextendo_social_watcher.setFuture(
@@ -8181,7 +8221,7 @@ void MainWindow::CheckNextendoOnlineStatus() {
 
 void MainWindow::CheckNextendoGameVersion(u64 title_id,
                                          std::optional<std::string> foreground_version) {
-    if (title_id == 0 || !Common::Nextendo::OnlinePlayActive()) {
+    if (title_id == 0 || !Network::LocalRedirect::OnlinePlayAllowed()) {
         nextendo_version_check.reset();
         return;
     }
@@ -9130,6 +9170,11 @@ bool MainWindow::ConfirmClose() {
 }
 
 void MainWindow::closeEvent(QCloseEvent* event) {
+    // A spontaneous close comes from the window system (on SteamOS game mode, gamescope);
+    // a non-spontaneous one from the app itself (the Exit hotkey, the menu). Reports of the
+    // exit prompt appearing on its own (#2211) need that origin to go anywhere.
+    LOG_INFO(Frontend, "Close requested: spontaneous={}, exit locked={}", event->spontaneous(),
+             QtCommon::system ? QtCommon::system->GetExitLocked() : false);
     if (!close_pending && !ConfirmClose()) {
         event->ignore();
         return;

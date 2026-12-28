@@ -39,6 +39,10 @@
 #include "common/logging.h"
 #include "common/scope_exit.h"
 #include "common/settings.h"
+#ifdef LICHII_ENABLE_VTX_HLE
+#include "core/hle/nvn/hle_running.h"
+#include "video_core/gpu.h"
+#endif
 #include "video_core/buffer_cache/buffer_cache.h"
 #include "video_core/gpu_logging/gpu_logging.h"
 #include "video_core/inline_write_pieces.h"
@@ -7043,6 +7047,11 @@ std::optional<FramebufferTextureInfo> RasterizerVulkan::AccelerateDisplay(
 
 void RasterizerVulkan::LoadDiskResources(u64 title_id, std::stop_token stop_loading,
                                          const VideoCore::DiskResourceLoadCallback& callback) {
+#ifdef LICHII_ENABLE_VTX_HLE
+    if (gpu.Renderer().NvnSink() && Core::NvnHle::HleRunning()) {
+        return;
+    }
+#endif
     pipeline_cache.LoadDiskResources(title_id, stop_loading, callback);
 }
 
@@ -7327,6 +7336,17 @@ void RasterizerVulkan::UpdateDynamicStates(const GraphicsPipeline* pipeline) {
         far_plane_draw = far_plane;
         flags[Dirty::DepthBiasEnable] = true;
         flags[Dirty::DepthClampEnable] = true;
+    }
+
+    // A pipeline change alone raises no flag, but alpha-to-coverage and alpha-to-one depend on it:
+    // compare the value this draw would record before the early return can skip them.
+    if (pipeline != nullptr) {
+        const auto& alpha = regs.anti_alias_alpha_control;
+        state_tracker.MarkChangedAlphaStates(
+            device.SupportsDynamicState3AlphaToCoverageEnable(),
+            pipeline->SupportsAlphaToCoverage() && alpha.alpha_to_coverage != 0,
+            device.SupportsDynamicState3AlphaToOneEnable(),
+            pipeline->SupportsAlphaToOne() && alpha.alpha_to_one != 0);
     }
 
     const bool blending_clean =
@@ -7956,16 +7976,20 @@ void RasterizerVulkan::UpdateDepthClampEnable(Tegra::Engines::Maxwell3D::Regs& r
 
 void RasterizerVulkan::UpdateAlphaToCoverageEnable(Tegra::Engines::Maxwell3D::Regs& regs,
                                                    const GraphicsPipeline* pipeline) {
-    if (!state_tracker.TouchAlphaToCoverageEnable()) {
-        return;
-    }
-    if (!device.SupportsDynamicState3AlphaToCoverageEnable()) {
+    // The value depends on the draw's pipeline as well as on the register, and is recorded only
+    // when it differs from the value last recorded. DrawTexture passes no pipeline: it only
+    // follows a register write, as before.
+    const bool written = state_tracker.TouchAlphaToCoverageEnable();
+    if (!device.SupportsDynamicState3AlphaToCoverageEnable() || (pipeline == nullptr && !written)) {
         return;
     }
     const GraphicsPipeline* const gp =
         pipeline != nullptr ? pipeline : pipeline_cache.CurrentGraphicsPipeline();
     const bool enable = gp != nullptr && gp->SupportsAlphaToCoverage() &&
                         regs.anti_alias_alpha_control.alpha_to_coverage != 0;
+    if (!state_tracker.ChangeAlphaToCoverage(enable)) {
+        return;
+    }
     RecordDynamic([enable](vk::CommandBuffer cmdbuf) {
         cmdbuf.SetAlphaToCoverageEnableEXT(enable ? VK_TRUE : VK_FALSE);
     });
@@ -7973,7 +7997,9 @@ void RasterizerVulkan::UpdateAlphaToCoverageEnable(Tegra::Engines::Maxwell3D::Re
 
 void RasterizerVulkan::UpdateAlphaToOneEnable(Tegra::Engines::Maxwell3D::Regs& regs,
                                               const GraphicsPipeline* pipeline) {
-    if (!state_tracker.TouchAlphaToOneEnable()) {
+    // As for alpha-to-coverage: compared with the value last recorded.
+    const bool written = state_tracker.TouchAlphaToOneEnable();
+    if (pipeline == nullptr && !written) {
         return;
     }
     if (!device.SupportsDynamicState3AlphaToOneEnable()) {
@@ -7988,6 +8014,9 @@ void RasterizerVulkan::UpdateAlphaToOneEnable(Tegra::Engines::Maxwell3D::Regs& r
         pipeline != nullptr ? pipeline : pipeline_cache.CurrentGraphicsPipeline();
     const bool enable = gp != nullptr && gp->SupportsAlphaToOne() &&
                         regs.anti_alias_alpha_control.alpha_to_one != 0;
+    if (!state_tracker.ChangeAlphaToOne(enable)) {
+        return;
+    }
     RecordDynamic([enable](vk::CommandBuffer cmdbuf) {
         cmdbuf.SetAlphaToOneEnableEXT(enable ? VK_TRUE : VK_FALSE);
     });

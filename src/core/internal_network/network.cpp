@@ -6,6 +6,7 @@
 #include <algorithm>
 #include <array>
 #include <atomic>
+#include <charconv>
 #include <cstring>
 #include <limits>
 #include <string>
@@ -850,6 +851,31 @@ std::string SockAddrToString(const SockAddrIn& addr) {
 std::variant<std::vector<AddrInfo>, GetAddrInfoError> GetAddressInfo(
     const std::string& host, const std::optional<std::string>& service, Domain family) {
     const bool ipv6 = family == Domain::INET6;
+    if (LocalRedirect::Isolated()) {
+        SockAddrIn address{.family = ipv6 ? Domain::INET6 : Domain::INET};
+        auto name = Common::ToLower(host);
+        if (name == "localhost" || name == "localhost.") {
+            name = ipv6 ? "::1" : "127.0.0.1";
+        }
+        void* const ip = ipv6 ? address.ip6.data() : address.ip.data();
+        if (inet_pton(ipv6 ? AF_INET6 : AF_INET, name.c_str(), ip) != 1 ||
+            !LocalRedirect::IsLoopback(address)) {
+            return GetAddrInfoError::AGAIN;
+        }
+        if (service && !service->empty()) {
+            if (*service == "https" || *service == "http") {
+                address.portno = *service == "https" ? 443 : 80;
+            } else {
+                const char* const end = service->data() + service->size();
+                const auto [last, ec] = std::from_chars(service->data(), end, address.portno);
+                if (ec != std::errc{} || last != end) {
+                    return GetAddrInfoError::SERVICE;
+                }
+            }
+        }
+        return std::vector<AddrInfo>{{address.family, Type::STREAM, Protocol::TCP, address, host},
+                                     {address.family, Type::DGRAM, Protocol::UDP, address, host}};
+    }
     if (auto redirected = LocalRedirect::Resolve(host, service)) {
         // Redirected names resolve to 127.0.0.1 alone; an AAAA query finds nothing, as for a name
         // without IPv6 addresses, so the guest falls back to IPv4.
@@ -1417,7 +1443,7 @@ std::pair<s32, Errno> Socket::Send(std::span<const u8> message, int flags) {
     TrackDatagram(nullptr, true);
 
     int native_flags = 0;
-#ifdef __unix__
+#ifdef MSG_NOSIGNAL
     native_flags |= MSG_NOSIGNAL; // do not send us SIGPIPE
 #endif
     return Transfer(flags, [&](int host_flags) -> std::pair<s32, Errno> {
@@ -1448,11 +1474,16 @@ std::pair<s32, Errno> Socket::SendTo(u32 flags, std::span<const u8> message,
         to = host_addr_in.Get();
     }
     const int to_len = static_cast<int>(host_addr_in.len);
+    int native_flags = 0;
+#ifdef MSG_NOSIGNAL
+    native_flags |= MSG_NOSIGNAL; // as in Send
+#endif
     TrackDatagram(addr, true);
 
     return Transfer(static_cast<int>(flags), [&](int host_flags) -> std::pair<s32, Errno> {
-        const auto result = sendto(fd, reinterpret_cast<const char*>(message.data()),
-                                   static_cast<int>(message.size()), host_flags, to, to_len);
+        const auto result =
+            sendto(fd, reinterpret_cast<const char*>(message.data()),
+                   static_cast<int>(message.size()), native_flags | host_flags, to, to_len);
         if (result != SOCKET_ERROR) {
             return {static_cast<s32>(result), Errno::SUCCESS};
         }

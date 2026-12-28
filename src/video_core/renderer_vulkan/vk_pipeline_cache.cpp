@@ -958,6 +958,7 @@ PipelineCache::PipelineCache(Tegra::MaxwellDeviceMemoryManager& device_memory_,
         // The arrays are indexed per invocation, which needs nonuniform indexing to be defined.
         .support_handle_table_arrays = device.IsSampledImageArrayNonUniformIndexingSupported(),
         .needs_lrz_disable = driver_id == VK_DRIVER_ID_QUALCOMM_PROPRIETARY,
+        .needs_merge_leftover_removal = driver_id == VK_DRIVER_ID_NVIDIA_PROPRIETARY,
         .needs_typeless_read_formats = !formatless_reads,
         .support_storage_image_extended_formats = device.IsStorageImageExtendedFormatsSupported(),
         .index_storage_buffer_array = profile.select_global_memory_buffer &&
@@ -1818,8 +1819,8 @@ void PipelineCache::StopBackgroundJobs() {
 }
 
 // Set while this thread translates a cached graphics record: CreateGraphicsPipeline drops one
-// that binds a pointer word its capture saw unmapped (Shader::Info::binds_unmapped_pointer_word)
-// before it constructs the pipeline, and sets the flag
+// that reads a texture or image handle through a pointer its capture saw unmapped
+// (Shader::Info::binds_unmapped_pointer_word) before it constructs the pipeline, and sets the flag
 static thread_local bool* t_dropped_unmapped_pointer_word{};
 
 std::unique_ptr<GraphicsPipeline> PipelineCache::TranslateCachedGraphics(
@@ -1856,7 +1857,8 @@ std::unique_ptr<GraphicsPipeline> PipelineCache::TranslateCachedGraphics(
         // The record froze a storage pointer the capture saw null (graphics translations aren't
         // rebuilt when it fills, compute ones are): captured again when the game draws it.
         LOG_INFO(Render_Vulkan,
-                 "Pipeline record {:016x} binds a pointer as a texture handle; capturing it again",
+                 "Pipeline record {:016x} reads a texture or image handle through a pointer it saw "
+                 "unmapped; capturing it again",
                  key.Hash());
         incomplete = true;
         return nullptr;
