@@ -59,6 +59,7 @@
 #include "video_core/nx2_perf.h"
 #include "video_core/nx2_profile.h"
 #include "video_core/nx2_refused_shaders.h"
+#include "video_core/nx2_render_progress.h"
 #include "video_core/nx2_stutter_trace.h"
 #include "video_core/oot_network.h"
 #include "video_core/pipeline_cache_files.h"
@@ -1466,6 +1467,7 @@ ComputePipeline* PipelineCache::CurrentComputePipeline(u64& native_key) {
                 it = FindComputePipeline(compute_cache, lookup);
             }
         } else {
+            const VideoCommon::Nx2PipelineHold hold;
             std::optional<std::chrono::steady_clock::duration> waited;
             if (auto prebuilt = scheduled_compute_prebuild->Take(key, &waited)) {
                 if (waited) {
@@ -3257,6 +3259,7 @@ GraphicsPipeline* PipelineCache::CurrentGraphicsPipelineSlowPath() {
     }
     ReportNewPipelineKey(graphics_key);
     if (scheduled_prebuild && !skip_mesh) {
+        const VideoCommon::Nx2PipelineHold hold;
         std::optional<std::chrono::steady_clock::duration> waited;
         built = scheduled_prebuild->Take(graphics_key, &waited);
         if (waited) {
@@ -3665,7 +3668,8 @@ GraphicsPipeline* PipelineCache::BuiltPipeline(GraphicsPipeline* pipeline) noexc
 }
 
 bool PipelineCache::SkipUnbuiltDispatch(ComputePipeline& pipeline, bool outputs_hold_gpu_data) {
-    if (!use_asynchronous_shaders) {
+    if (!use_asynchronous_shaders ||
+        DispatchMustRun(Settings::GetCurrentProgramID(), pipeline.ShaderHash())) {
         return false;
     }
     const NativePendingMode mode = NativeMode();
@@ -5053,6 +5057,7 @@ std::unique_ptr<GraphicsPipeline> PipelineCache::CreateGraphicsPipeline(
     const VideoCommon::EvictedPointerSlots::Slots* keep_pointers, bool evicted) {
     const VideoCommon::Nx2Profile::Scope profile_scope{
         VideoCommon::Nx2Profile::Zone::GraphicsPipelineMiss};
+    const VideoCommon::Nx2PipelineHold hold;
     const auto begin = std::chrono::steady_clock::now();
     const RuntimeBuild kind = evicted ? RuntimeBuild::Evicted
                               : disk_pipelines.contains(graphics_key.Hash())
@@ -5107,6 +5112,7 @@ ComputePipelineCacheEntry PipelineCache::CreateComputePipeline(const ComputePipe
                                                                std::span<const u64> keep_pointers) {
     const VideoCommon::Nx2Profile::Scope profile_scope{
         VideoCommon::Nx2Profile::Zone::ComputePipelineMiss};
+    const VideoCommon::Nx2PipelineHold hold;
     const auto begin = std::chrono::steady_clock::now();
     const auto report = MakeRuntimePipelineReportGuard([&] {
         ReportRuntimePipeline(RuntimeBuild::Compute, std::chrono::steady_clock::now() - begin,

@@ -1,4 +1,5 @@
 // SPDX-FileCopyrightText: Copyright 2026 Eden Emulator Project
+// SPDX-FileCopyrightText: Copyright 2026 the ScarletNX contributors
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 // SPDX-License-Identifier: GPL-2.0-or-later
@@ -3061,6 +3062,55 @@ void RasterizerVulkan::CollectIndirectTrace() {
     }
 }
 
+bool ClipDrawTexture(DrawTextureState& state, const Region2D& dst, const Maxwell& regs,
+                     bool rescaled) {
+    // A flipped destination has its left or top edge at its end.
+    if (!regs.scissor_test[0].enable && (std::min)(dst.start.x, dst.end.x) >= 0 &&
+        (std::min)(dst.start.y, dst.end.y) >= 0) {
+        return true;
+    }
+    const auto& scale = Settings::values.resolution_info;
+    const auto bounds = GetScissorState(regs, 0, rescaled ? scale.up_scale : 1,
+                                        rescaled ? scale.down_shift : 0);
+    // A reversed guest scissor is empty; its extent is a negative value stored unsigned.
+    if (static_cast<s32>(bounds.extent.width) <= 0 || static_cast<s32>(bounds.extent.height) <= 0) {
+        return false;
+    }
+    return state.Clip(dst, bounds);
+}
+
+s32 ScaleDrawTextureEdge(s32 edge, bool rescaled) {
+    if (!rescaled) {
+        return edge;
+    }
+    const auto& scale = Settings::values.resolution_info;
+    // ScaleUp gives at least 1, which would move an edge left of or above the target inside it.
+    return edge < 0 ? (edge * static_cast<s32>(scale.up_scale)) >> scale.down_shift
+                    : scale.ScaleUp(edge);
+}
+
+void SetDrawTextureBlend(DrawTextureState& state, const Maxwell& regs, bool integer_target) {
+    FixedPipelineState::BlendingAttachment blend;
+    // The blit writes attachment 0, which is target 0 here as in ordinary draws
+    blend.Refresh(regs, 0);
+    if (blend.enable) {
+        using Factor = Maxwell::Blend::Factor;
+        constexpr auto add = Maxwell::Blend::Equation::Add_D3D;
+        const bool copy = blend.EquationRGB() == add && blend.EquationAlpha() == add &&
+                          blend.SourceRGBFactor() == Factor::One_D3D &&
+                          blend.SourceAlphaFactor() == Factor::One_D3D &&
+                          blend.DestRGBFactor() == Factor::Zero_D3D &&
+                          blend.DestAlphaFactor() == Factor::Zero_D3D;
+        if (copy || integer_target) {
+            blend.raw &= 0xf;
+        } else {
+            const auto& c = regs.blend_color;
+            state.blend_constants = {c.r, c.g, c.b, c.a};
+        }
+    }
+    state.blend_attachment = blend.raw;
+}
+
 void RasterizerVulkan::DrawTexture() {
     if (VideoCommon::GpuSplit::Unlends()) {
         VideoCommon::GpuSplit::Get().NoteLent(VideoCommon::GpuSplit::UnlendReason::Texture);
@@ -3098,8 +3148,7 @@ void RasterizerVulkan::DrawTexture() {
     };
 
     const auto ScaleDst = [&](auto dim_f) -> s32 {
-        auto dim = static_cast<s32>(dim_f);
-        return dst_rescaling ? Settings::values.resolution_info.ScaleUp(dim) : dim;
+        return ScaleDrawTextureEdge(static_cast<s32>(dim_f), dst_rescaling);
     };
 
     Region2D dst_region = {Offset2D{.x = ScaleDst(draw_texture_state.dst_x0),
@@ -3122,8 +3171,20 @@ void RasterizerVulkan::DrawTexture() {
         }
         return;
     }
+    // Adapted from ScarletNX src/nx/gpu/vk/render.c at e1ceb819bd2b48d11322bafc7852584c6c0a5c84
+    const auto& regs = maxwell3d->regs;
+    DrawTextureState state;
+    if (!ClipDrawTexture(state, dst_region, regs, dst_rescaling)) {
+        return;
+    }
+    if (regs.alpha_test_enabled) {
+        state.alpha_compare = MaxwellToVK::ComparisonOp(regs.alpha_test_func);
+        state.alpha_reference = regs.alpha_test_ref;
+    }
+    SetDrawTextureBlend(state, regs,
+                        IsPixelFormatInteger(framebuffer->RenderPassKeyBase().color_formats[0]));
     blit_image.BlitColor(framebuffer, texture.RenderTarget(), texture.ImageHandle(),
-                         sampler->Handle(), dst_region, src_region, src_size);
+                         sampler->Handle(), dst_region, src_region, src_size, state);
 }
 
 // A 1-layer depth target bound with a 3D color target limits the framebuffer to one layer, so

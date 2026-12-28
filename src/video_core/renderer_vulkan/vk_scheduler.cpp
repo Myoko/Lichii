@@ -27,6 +27,7 @@
 #include "common/thread.h"
 #include "video_core/gpu_logging/gpu_logging.h"
 #include "video_core/nx2_profile.h"
+#include "video_core/nx2_render_progress.h"
 #include "video_core/renderer_vulkan/upload_batch.h"
 #include "video_core/renderer_vulkan/vk_command_pool.h"
 #include "video_core/renderer_vulkan/vk_graphics_pipeline.h"
@@ -800,6 +801,7 @@ void Scheduler::WorkerThread(std::stop_token stop_token) {
             // before executing.
             const bool has_submit = work->HasSubmit();
             work->ExecuteAll(current_cmdbuf);
+            VideoCommon::g_nx2_render_progress.chunks.fetch_add(1, std::memory_order_relaxed);
 
             // If the chunk was a submission, reallocate the command buffer.
             if (has_submit) {

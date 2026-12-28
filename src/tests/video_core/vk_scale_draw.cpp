@@ -20,6 +20,7 @@
 #include "video_core/renderer_vulkan/blit_image.h"
 #include "video_core/renderer_vulkan/maxwell_to_vk.h"
 #include "video_core/renderer_vulkan/vk_descriptor_pool.h"
+#include "video_core/renderer_vulkan/vk_rasterizer.h"
 #include "video_core/renderer_vulkan/vk_render_pass_cache.h"
 #include "video_core/renderer_vulkan/vk_scheduler.h"
 #include "video_core/renderer_vulkan/vk_staging_buffer_pool.h"
@@ -341,6 +342,113 @@ TEST_CASE("Nothing is recorded for the scaled image of stencil alone, which is n
     CHECK(image.Handle() == original);
     h.Finish();
     CHECK(h.watch.BarrierImages() == images);
+}
+
+TEST_CASE("DrawTexture clips flipped ends and rejects reversed scissors",
+          "[video_core][vulkan][scale_draw][draw_texture_bounds]") {
+    using Regs = Tegra::Engines::Maxwell3D::Regs;
+    Regs regs{};
+    Vulkan::DrawTextureState state;
+    SECTION("disabled scissor still clips either negative end") {
+        const bool flip_x = GENERATE(false, true);
+        const Vulkan::Region2D dst{{32, 32}, {flip_x ? -4 : 8, flip_x ? 8 : -4}};
+        REQUIRE(Vulkan::ClipDrawTexture(state, dst, regs, false));
+        REQUIRE(state.scissor);
+        CHECK(state.scissor->offset.x == (flip_x ? 0 : 8));
+        CHECK(state.scissor->offset.y == (flip_x ? 8 : 0));
+        CHECK(state.scissor->extent.width == (flip_x ? 32 : 24));
+        CHECK(state.scissor->extent.height == (flip_x ? 24 : 32));
+    }
+    SECTION("a reversed guest axis gives an empty intersection") {
+        const bool reverse_x = GENERATE(false, true);
+        const ScopedResolution resolution{Settings::ResolutionSetup::Res1_2X};
+        const bool rescaled = GENERATE(false, true);
+        regs.window_origin.mode.Assign(Regs::WindowOrigin::Mode::UpperLeft);
+        auto& scissor = regs.scissor_test[0];
+        scissor.enable = 1;
+        scissor.min_x.Assign(32);
+        scissor.min_y.Assign(32);
+        scissor.max_x.Assign(reverse_x ? 16 : 48);
+        scissor.max_y.Assign(reverse_x ? 48 : 16);
+        CHECK_FALSE(Vulkan::ClipDrawTexture(state, {{0, 0}, {64, 64}}, regs, rescaled));
+    }
+}
+
+TEST_CASE("DrawTexture scales an edge outside the target without moving it inside",
+          "[video_core][vulkan][scale_draw][draw_texture_bounds]") {
+    SECTION("scaling up") {
+        const ScopedResolution resolution{Settings::ResolutionSetup::Res2X};
+        CHECK(Vulkan::ScaleDrawTextureEdge(-16, false) == -16);
+        CHECK(Vulkan::ScaleDrawTextureEdge(-16, true) == -32);
+        CHECK(Vulkan::ScaleDrawTextureEdge(0, true) == 0);
+        CHECK(Vulkan::ScaleDrawTextureEdge(8, true) == 16);
+
+        const Tegra::Engines::Maxwell3D::Regs regs{};
+        const Vulkan::Region2D dst{
+            {Vulkan::ScaleDrawTextureEdge(-16, true), Vulkan::ScaleDrawTextureEdge(0, true)},
+            {Vulkan::ScaleDrawTextureEdge(8, true), Vulkan::ScaleDrawTextureEdge(8, true)}};
+        Vulkan::DrawTextureState state;
+        REQUIRE(Vulkan::ClipDrawTexture(state, dst, regs, true));
+        REQUIRE(state.scissor);
+        CHECK(state.scissor->offset.x == 0);
+        CHECK(state.scissor->extent.width == 16);
+    }
+    SECTION("scaling down") {
+        const ScopedResolution resolution{Settings::ResolutionSetup::Res1_2X};
+        CHECK(Vulkan::ScaleDrawTextureEdge(-16, true) == -8);
+        CHECK(Vulkan::ScaleDrawTextureEdge(-1, true) == -1);
+        CHECK(Vulkan::ScaleDrawTextureEdge(1, true) == 1);
+    }
+}
+
+TEST_CASE("DrawTexture takes the mask and blending of the target it writes",
+          "[video_core][vulkan][scale_draw][draw_texture_target]") {
+    using Regs = Tegra::Engines::Maxwell3D::Regs;
+    Regs regs{};
+    const u32 mapped = GENERATE(0u, 1u);
+    regs.rt_control.count.Assign(2);
+    regs.rt_control.target0.Assign(mapped);
+    regs.color_mask[0].raw = 0x1111;
+    regs.color_mask[1].raw = 0x0001;
+    regs.blend.enable[0] = 1;
+    regs.blend.enable[1] = 0;
+    regs.blend.color_op = Regs::Blend::Equation::Add_D3D;
+    regs.blend.alpha_op = Regs::Blend::Equation::Add_D3D;
+    regs.blend.color_source = Regs::Blend::Factor::One_D3D;
+    regs.blend.alpha_source = Regs::Blend::Factor::One_D3D;
+    regs.blend.color_dest = Regs::Blend::Factor::One_D3D;
+    regs.blend.alpha_dest = Regs::Blend::Factor::One_D3D;
+    regs.blend_color.r = 0.25f;
+
+    Vulkan::DrawTextureState state;
+    Vulkan::SetDrawTextureBlend(state, regs, false);
+    Vulkan::FixedPipelineState::BlendingAttachment written;
+    written.Refresh(regs, 0);
+    CHECK(state.blend_attachment == written.raw);
+    CHECK((state.blend_attachment & 0xf) == 0xf);
+    CHECK(state.blend_constants[0] == 0.25f);
+}
+
+TEST_CASE("DrawTexture clips the scissor without changing its sampling rectangle",
+          "[video_core][vulkan][scale_draw][draw_texture]") {
+    Vulkan::DrawTextureState state;
+    const VideoCommon::Region2D dst{{24, 24}, {40, 40}};
+    REQUIRE(state.Clip(dst, {{29, 28}, {7, 8}}));
+    REQUIRE(state.scissor);
+    CHECK(state.scissor->offset.x == 29);
+    CHECK(state.scissor->offset.y == 28);
+    CHECK(state.scissor->extent.width == 7);
+    CHECK(state.scissor->extent.height == 8);
+    REQUIRE(state.Clip(dst, {{0, 0}, {64, 64}}));
+    CHECK_FALSE(state.scissor);
+    CHECK_FALSE(state.Clip(dst, {{0, 0}, {24, 40}}));
+    CHECK_FALSE(state.Clip(dst, {{25, 25}, {1, 0}}));
+    REQUIRE(state.Clip({{32, 32}, {-4, -8}}, {{0, 4}, {64, 64}}));
+    REQUIRE(state.scissor);
+    CHECK(state.scissor->offset.x == 0);
+    CHECK(state.scissor->offset.y == 4);
+    CHECK(state.scissor->extent.width == 32);
+    CHECK(state.scissor->extent.height == 28);
 }
 
 TEST_CASE("Images are scaled into framebuffers of their size", "[video_core][vulkan][scale_draw]") {
