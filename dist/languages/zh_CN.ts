@@ -3864,6 +3864,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -22973,6 +23057,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -38717,6 +38885,90 @@ Restore defaults</source>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputAdvanced</name>
@@ -38985,6 +39237,90 @@ Restore defaults</source>
     <message>
         <source>GR</source>
         <translation>GR</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -41015,6 +41351,90 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -69873,6 +70293,90 @@ Install them anyway?</source>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>GameListItemCompat</name>
@@ -70167,6 +70671,90 @@ Install them anyway?</source>
     <message>
         <source>No games in your library yet</source>
         <translation>游戏库中还没有游戏</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -80057,6 +80645,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -93952,6 +94624,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -97780,6 +98536,90 @@ NUP 未被更改。</translation>
     <message>
         <source>Joy-Con 2 Pair (emulated)</source>
         <translation>Joy-Con 2 组合（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -126206,6 +127046,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -145350,6 +146274,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -156915,6 +157923,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -160403,6 +161495,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -164538,6 +165714,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>CropDialog</name>
@@ -166807,6 +168067,90 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>NVN (VTX-HLE)</source>
         <translation>NVN (VTX-HLE)</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -171413,6 +172757,90 @@ NUP 未被更改。</translation>
     <message>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -179194,6 +180622,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -211816,6 +213328,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -292471,6 +294067,90 @@ NUP 未被更改。</translation>
         <source>Contains Vulkan pipeline caches. Generally safe to remove.</source>
         <translation>包含 Vulkan 管线缓存，通常可以安全删除。</translation>
     </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::StoppingOverlay</name>
@@ -301507,6 +303187,90 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
@@ -351512,6 +353276,90 @@ It may be empty or damaged, or contain links that lead outside its folder.</sour
     <message>
         <source>GR</source>
         <translation>GR</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终使用各自的一侧。使用一对时，更改左右手后请重启游戏。按住中键可放置并移动另一个 Joy-Con 2，而第一个保持按下。</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查该文件或文件夹是否存在，以及你是否有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近驱动器根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>请先更改再启动</translation>
+    </message>
+    <message>
+        <source>NVN</source>
+        <translation>NVN</translation>
+    </message>
+    <message>
+        <source>Switch graphics paths for the next game launch.</source>
+        <translation>切换下次游戏启动使用的图形路径。</translation>
+    </message>
+    <message>
+        <source>Change the graphics path before starting a game.</source>
+        <translation>请在启动游戏前更改图形路径。</translation>
+    </message>
+    <message>
+        <source>EDEN_NX2_NVN_HLE=1 forces NVN for this game.</source>
+        <translation>EDEN_NX2_NVN_HLE=1 可为该游戏强制使用 NVN。</translation>
+    </message>
+    <message>
+        <source>NVN could not start.</source>
+        <translation>NVN 无法启动。</translation>
+    </message>
+    <message>
+        <source>NVN is unavailable for this game or GPU.</source>
+        <translation>此游戏或 GPU 无法使用 NVN。</translation>
+    </message>
+    <message>
+        <source>Cannot read this folder. Check its location and permissions.</source>
+        <translation>无法读取此文件夹。请检查其位置和权限。</translation>
+    </message>
+    <message>
+        <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
+        <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
 </context>
 <context>
