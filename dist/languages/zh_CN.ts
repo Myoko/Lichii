@@ -23141,6 +23141,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -29760,6 +29788,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
     </message>
 </context>
 <context>
@@ -80730,6 +80786,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -94707,6 +94791,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
     </message>
 </context>
 <context>
@@ -127130,6 +127242,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -146358,6 +146498,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -158007,6 +158175,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -161579,6 +161775,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
     </message>
 </context>
 <context>
@@ -165797,6 +166021,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
     </message>
 </context>
 <context>
@@ -213412,6 +213664,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
     </message>
 </context>
 <context>
@@ -303272,6 +303552,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Path too long. Shorten a folder name or move the folder closer to the root of the drive.</source>
         <translation>路径过长。请缩短文件夹名称，或将其移动到更靠近驱动器根目录的位置。</translation>
     </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -352060,6 +352368,34 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
     </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
+    </message>
 </context>
 <context>
     <name>GraphicsPage</name>
@@ -367052,6 +367388,37 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lossless Scaling (LSFG 4.0)</source>
         <translation>Lossless Scaling（LSFG 4.0）</translation>
+    </message>
+</context>
+<context>
+    <name>GraphicsStartMessage</name>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用 GPU 的应用并检查可用系统内存，然后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他应用并检查页面文件或交换空间，然后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 找不到兼容的 Vulkan 驱动。请为你的 GPU 安装最新驱动。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 扩展不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动，或在图形设置中选择其他 GPU。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>详情请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形</translation>
     </message>
 </context>
 </TS>
