@@ -23169,6 +23169,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
     </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -29816,6 +29840,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
+    </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
 </context>
 <context>
@@ -80814,6 +80862,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
     </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -94819,6 +94891,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
+    </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
 </context>
 <context>
@@ -127270,6 +127366,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
     </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
 </context>
 <context>
     <name>FlyHighDialog</name>
@@ -146526,6 +146646,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
     </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -158203,6 +158347,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
     </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -166049,6 +166217,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
+    </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
 </context>
 <context>
@@ -213692,6 +213884,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
+    </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
 </context>
 <context>
@@ -303580,6 +303796,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
     </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -352396,6 +352636,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
     </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
 </context>
 <context>
     <name>GraphicsPage</name>
@@ -358616,6 +358880,30 @@ Check that no other program is using them and try again.</source>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::AutomaticReportView</name>
@@ -358970,6 +359258,30 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
 </context>
 <context>
@@ -367419,6 +367731,30 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
+    </message>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>电脑内存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>所需的 Vulkan 特性不可用。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
 </context>
 </TS>
