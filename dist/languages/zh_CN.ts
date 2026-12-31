@@ -80886,6 +80886,54 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
         <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -94916,6 +94964,54 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
         <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -108896,6 +108992,54 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -127389,6 +127533,54 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
         <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -146670,6 +146862,54 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
         <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>FriendsDialog</name>
@@ -158371,6 +158611,54 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
         <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>Color</name>
@@ -159479,6 +159767,54 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -161971,6 +162307,54 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Lichii could not start graphics</source>
         <translation>Lichii 无法启动图形</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -166241,6 +166625,54 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
         <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -213908,6 +214340,54 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
         <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -303820,6 +304300,54 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
         <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
         <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>InGameMenu::InGameMenu</name>
@@ -360032,6 +360560,54 @@ Check that no other program is using them and try again.</source>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>BugReportCard</name>
@@ -360780,6 +361356,54 @@ Check that no other program is using them and try again.</source>
     <message>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -362989,6 +363613,54 @@ Check that no other program is using them and try again.</source>
         <source>The game asked for more memory, and Windows had none left. The game may freeze or close. Close other programs or make the Windows page file larger, then start the game again.</source>
         <translation>游戏请求更多内存，但 Windows 已无可用内存。游戏可能卡死或关闭。请关闭其他程序或增大 Windows 页面文件，然后再次启动游戏。</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::BugReporter</name>
@@ -364134,6 +364806,54 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::SentReportsList</name>
@@ -364490,6 +365210,54 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -364848,6 +365616,54 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::ReportNews</name>
@@ -365204,6 +366020,54 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -365562,6 +366426,54 @@ Check that no other program is using them and try again.</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
     </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::ReportText</name>
@@ -365918,6 +366830,54 @@ Check that no other program is using them and try again.</source>
 %1</source>
         <translation>无法解压 Mod 压缩包。
 %1</translation>
+    </message>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 <context>
@@ -367755,6 +368715,108 @@ Optical Flow Interpolation is built in. For LSFG, import Lossless.dll in Graphic
     <message>
         <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
         <translation>Vulkan 启动时发现的 GPU 数量与之前不同。请重启 Lichii 以刷新图形设置中的列表。</translation>
+    </message>
+</context>
+<context>
+    <name>SentReportDialog</name>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
+    </message>
+</context>
+<context>
+    <name>Spotlight::SentReportDialog</name>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们写回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>共 %1 个字符。一条回复最多可有 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>谢谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送了太多回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法再接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>我们的服务器无法读取此文本。请换一种说法。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>我们的服务器暂时无法接收回复。请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>我们无法连接到报告服务器。请恢复联网后重试。</translation>
     </message>
 </context>
 </TS>
